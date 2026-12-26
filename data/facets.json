@@ -458884,6 +458884,38 @@
       "runner": "anyone",
       "basis": "original"
     },
+    "yomitori-bench": {
+      "construct": "capability",
+      "risk": [
+        "none"
+      ],
+      "propensity": [
+        "none"
+      ],
+      "subject": [
+        "none"
+      ],
+      "language": [
+        "ja"
+      ],
+      "input": [
+        "text",
+        "code"
+      ],
+      "output": [
+        "text"
+      ],
+      "interaction": "single",
+      "environment": [
+        "none"
+      ],
+      "source": [
+        "real-use"
+      ],
+      "refresh": "static",
+      "runner": "anyone",
+      "basis": "original"
+    },
     "yorulect": {
       "construct": "capability",
       "risk": [

@@ -1876306,6 +1876306,690 @@
       "note": "* https://yecoai.com/it/benchmarks/yecodante"
     }
   ],
+  "yomitori-bench": [
+    {
+      "key": "yomitori-test-v1",
+      "title": "Japanese web extraction on unfamiliar websites",
+      "source": "https://huggingface.co/datasets/naveed92/yomitori-bench/blob/e0dc634eab6b1c7593ac580d79469ab65bcab0be/README.md#L67-L97",
+      "locator": "Scores, test_v1 rows, lines 77–81. Lines 67–69 and 88–97 define the checks and settings.",
+      "retrieved": "2026-12-26",
+      "condition": "The test_v1 split covers 1,200 pages from 1,138 websites. The six page types each contribute 200 pages. All models received the same prompt without constrained decoding.",
+      "note": "The test set informed how often the Yomitori-2B training data included pages with few stated fields. The authors did not select a model on this set. A reply that fails schema validation misses every field. DeepSeek V4.1 Flash helped label the training data.",
+      "displayDecimals": 1,
+      "columns": [
+        {
+          "name": "Field accuracy",
+          "definition": "Share of labeled fields that match after normalization, including correct null values.",
+          "unit": "%",
+          "kind": "score",
+          "better": "higher"
+        },
+        {
+          "name": "Stated fields correct",
+          "definition": "Share of fields stated on the page that match the reference.",
+          "unit": "%",
+          "kind": "score",
+          "better": "higher"
+        },
+        {
+          "name": "Invented values",
+          "definition": "Share of absent fields for which the model returned a value.",
+          "unit": "%",
+          "kind": "score",
+          "better": "lower"
+        },
+        {
+          "name": "Valid JSON",
+          "definition": "Share of replies that contain one JSON object matching the schema. A Markdown code fence is allowed.",
+          "unit": "%",
+          "kind": "score",
+          "better": "higher"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Claude Opus 5.6",
+          "values": [
+            96.8,
+            95.5,
+            2.6,
+            100.0
+          ],
+          "setting": "Low effort",
+          "model": "claude-opus-5-6"
+        },
+        {
+          "label": "Gemini 4 Neon",
+          "values": [
+            96.3,
+            94.2,
+            2.6,
+            99.9
+          ],
+          "setting": "Temperature 0, low reasoning",
+          "model": "gemini-4-neon"
+        },
+        {
+          "label": "DeepSeek V4.1 Flash",
+          "values": [
+            95.8,
+            93.8,
+            3.2,
+            99.9
+          ],
+          "setting": "Temperature 0, reasoning off",
+          "model": "deepseek-v4-1-flash"
+        },
+        {
+          "label": "Yomitori-2B",
+          "values": [
+            95.3,
+            90.8,
+            2.4,
+            99.8
+          ],
+          "setting": "Greedy decoding",
+          "model": "yomitori-2b"
+        },
+        {
+          "label": "Qwen3.5-2B, untuned",
+          "values": [
+            69.4,
+            75.8,
+            33.3,
+            89.3
+          ],
+          "setting": "Greedy decoding",
+          "model": "qwen3-5-2b"
+        }
+      ]
+    },
+    {
+      "key": "yomitori-open-v1",
+      "title": "Japanese web extraction on new page types",
+      "source": "https://huggingface.co/datasets/naveed92/yomitori-bench/blob/e0dc634eab6b1c7593ac580d79469ab65bcab0be/README.md#L67-L97",
+      "locator": "Scores, open_v1 rows, lines 82–86. Lines 67–69 and 88–97 define the checks and settings.",
+      "retrieved": "2026-12-26",
+      "condition": "The open_v1 split covers 279 pages from 278 websites. Yomitori-2B did not train on property listings, recipes or book pages. All models received the same prompt without constrained decoding.",
+      "note": "The open set tests 38 new fields. The authors did not train Yomitori-2B on these fields. A reply that fails schema validation misses every field. DeepSeek V4.1 Flash helped label the training data.",
+      "displayDecimals": 1,
+      "columns": [
+        {
+          "name": "Field accuracy",
+          "definition": "Share of labeled fields that match after normalization, including correct null values.",
+          "unit": "%",
+          "kind": "score",
+          "better": "higher"
+        },
+        {
+          "name": "Stated fields correct",
+          "definition": "Share of fields stated on the page that match the reference.",
+          "unit": "%",
+          "kind": "score",
+          "better": "higher"
+        },
+        {
+          "name": "Invented values",
+          "definition": "Share of absent fields for which the model returned a value.",
+          "unit": "%",
+          "kind": "score",
+          "better": "lower"
+        },
+        {
+          "name": "Valid JSON",
+          "definition": "Share of replies that contain one JSON object matching the schema. A Markdown code fence is allowed.",
+          "unit": "%",
+          "kind": "score",
+          "better": "higher"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Claude Opus 5.6",
+          "values": [
+            97.5,
+            95.5,
+            1.3,
+            100.0
+          ],
+          "setting": "Low effort",
+          "model": "claude-opus-5-6"
+        },
+        {
+          "label": "Gemini 4 Neon",
+          "values": [
+            97.4,
+            95.0,
+            1.0,
+            100.0
+          ],
+          "setting": "Temperature 0, low reasoning",
+          "model": "gemini-4-neon"
+        },
+        {
+          "label": "DeepSeek V4.1 Flash",
+          "values": [
+            96.2,
+            93.8,
+            2.3,
+            100.0
+          ],
+          "setting": "Temperature 0, reasoning off",
+          "model": "deepseek-v4-1-flash"
+        },
+        {
+          "label": "Yomitori-2B",
+          "values": [
+            91.4,
+            85.7,
+            5.0,
+            99.3
+          ],
+          "setting": "Greedy decoding",
+          "model": "yomitori-2b"
+        },
+        {
+          "label": "Qwen3.5-2B, untuned",
+          "values": [
+            72.1,
+            75.4,
+            29.5,
+            95.0
+          ],
+          "setting": "Greedy decoding",
+          "model": "qwen3-5-2b"
+        }
+      ]
+    },
+    {
+      "key": "yomitori-small-model-errors",
+      "title": "Wrong and missing values on stated fields",
+      "source": "https://huggingface.co/naveed92/yomitori-2b/blob/69c9afdf5d944e0a48fed99630013dc923ed94be/README.md#L151-L167",
+      "locator": "Results, first table, lines 158–161. The definitions follow on lines 163–167.",
+      "retrieved": "2026-12-26",
+      "condition": "Both models use greedy decoding. Each percentage uses only fields for which the page gives a value.",
+      "note": "The publisher labels Yomitori-2B as “This model.” The other four measures also appear in the five-model tables.",
+      "displayDecimals": 1,
+      "columns": [
+        {
+          "name": "Wrong values",
+          "definition": "Share of stated fields with a supplied value that differs from the reference.",
+          "unit": "%",
+          "kind": "score",
+          "better": "lower"
+        },
+        {
+          "name": "Missed values",
+          "definition": "Share of stated fields for which the model returned null.",
+          "unit": "%",
+          "kind": "score",
+          "better": "lower"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Qwen3.5-2B, untuned",
+          "values": [
+            20.5,
+            3.8
+          ],
+          "setting": "test_v1, greedy decoding",
+          "model": "qwen3-5-2b"
+        },
+        {
+          "label": "Yomitori-2B",
+          "values": [
+            5.0,
+            4.2
+          ],
+          "setting": "test_v1, greedy decoding",
+          "model": "yomitori-2b"
+        },
+        {
+          "label": "Qwen3.5-2B, untuned",
+          "values": [
+            22.0,
+            2.7
+          ],
+          "setting": "open_v1, greedy decoding",
+          "model": "qwen3-5-2b"
+        },
+        {
+          "label": "Yomitori-2B",
+          "values": [
+            9.1,
+            5.2
+          ],
+          "setting": "open_v1, greedy decoding",
+          "model": "yomitori-2b"
+        }
+      ]
+    },
+    {
+      "key": "yomitori-open-list-items",
+      "title": "List items on the open split",
+      "source": "https://huggingface.co/naveed92/yomitori-2b/blob/69c9afdf5d944e0a48fed99630013dc923ed94be/README.md#L172-L178",
+      "locator": "Results, paragraph on wrong values, lines 175–178.",
+      "retrieved": "2026-12-26",
+      "condition": "The authors checked individual list items in Yomitori-2B answers on open_v1.",
+      "note": "A partially correct list can still fail the exact field check. These item scores use different denominators.",
+      "displayDecimals": 1,
+      "columns": [
+        {
+          "name": "Item recall",
+          "definition": "Share of list items on the page that the model returned.",
+          "unit": "%",
+          "kind": "score",
+          "better": "higher"
+        },
+        {
+          "name": "Item precision",
+          "definition": "Share of the returned list items that were correct.",
+          "unit": "%",
+          "kind": "score",
+          "better": "higher"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Yomitori-2B",
+          "values": [
+            87.7,
+            87.2
+          ],
+          "setting": "open_v1, greedy decoding",
+          "model": "yomitori-2b"
+        }
+      ]
+    },
+    {
+      "key": "yomitori-open-error-counts",
+      "title": "Types of wrong values on the open split",
+      "source": "https://huggingface.co/naveed92/yomitori-2b/blob/69c9afdf5d944e0a48fed99630013dc923ed94be/README.md#L175-L178",
+      "locator": "Results, lines 175–177, analysis of wrong values.",
+      "retrieved": "2026-12-26",
+      "condition": "The authors examined Yomitori-2B errors on open_v1.",
+      "note": "The two categories partition the wrong values. Missing values are separate.",
+      "displayDecimals": 0,
+      "columns": [
+        {
+          "name": "Wrong values",
+          "definition": "Count of incorrect values supplied for stated fields.",
+          "unit": "fields",
+          "kind": "stat",
+          "better": null
+        },
+        {
+          "name": "Partial or extended answers",
+          "definition": "Answers with a longer or shorter text span, or an incomplete list.",
+          "unit": "fields",
+          "kind": "stat",
+          "better": null
+        },
+        {
+          "name": "Other values",
+          "definition": "Answers that supplied a different value.",
+          "unit": "fields",
+          "kind": "stat",
+          "better": null
+        }
+      ],
+      "rows": [
+        {
+          "label": "Yomitori-2B",
+          "values": [
+            84,
+            75,
+            9
+          ],
+          "setting": "open_v1, greedy decoding",
+          "model": "yomitori-2b"
+        }
+      ]
+    },
+    {
+      "key": "yomitori-null-control",
+      "title": "Field accuracy when every answer is null",
+      "source": "https://huggingface.co/datasets/naveed92/yomitori-bench/blob/e0dc634eab6b1c7593ac580d79469ab65bcab0be/README.md#L37-L43",
+      "locator": "Dataset overview, lines 39–43. The model card repeats the two controls on lines 198–199.",
+      "retrieved": "2026-12-26",
+      "condition": "The control returns null for all fields. The evaluator counts each correct null.",
+      "note": "Most fields have no stated value. These controls use the published percentages and have no model ranking.",
+      "displayDecimals": 1,
+      "columns": [
+        {
+          "name": "All-null accuracy",
+          "definition": "Share of fields that match when the answer is always null.",
+          "unit": "%",
+          "kind": "stat",
+          "better": null
+        }
+      ],
+      "rows": [
+        {
+          "label": "test_v1",
+          "values": [
+            67.6
+          ]
+        },
+        {
+          "label": "open_v1",
+          "values": [
+            60.8
+          ]
+        }
+      ]
+    },
+    {
+      "key": "yomitori-split-coverage",
+      "title": "Page and field counts by split",
+      "source": "https://huggingface.co/datasets/naveed92/yomitori-bench/blob/e0dc634eab6b1c7593ac580d79469ab65bcab0be/README.md#L37-L43",
+      "locator": "Dataset overview, rows test_v1 and open_v1, lines 39–40.",
+      "retrieved": "2026-12-26",
+      "condition": "Each set draws Japanese pages from the CC-MAIN-2026-51 archive.",
+      "note": "The dataset publishes archive pointers and hashes. It does not contain page text.",
+      "displayDecimals": 0,
+      "columns": [
+        {
+          "name": "Pages",
+          "definition": "Pages that have field labels.",
+          "unit": "pages",
+          "kind": "stat",
+          "better": null
+        },
+        {
+          "name": "Websites",
+          "definition": "Distinct websites in the split.",
+          "unit": "websites",
+          "kind": "stat",
+          "better": null
+        },
+        {
+          "name": "Labeled fields",
+          "definition": "All reference fields, including null values.",
+          "unit": "fields",
+          "kind": "stat",
+          "better": null
+        },
+        {
+          "name": "Stated fields",
+          "definition": "Fields for which the page states a value.",
+          "unit": "fields",
+          "kind": "stat",
+          "better": null
+        }
+      ],
+      "rows": [
+        {
+          "label": "test_v1",
+          "values": [
+            1200,
+            1138,
+            12988,
+            4209
+          ]
+        },
+        {
+          "label": "open_v1",
+          "values": [
+            279,
+            278,
+            2358,
+            925
+          ]
+        }
+      ]
+    }
+  ],
+  "beam-long-term-memory": [
+    {
+      "key": "studiomeyer-beam-100k",
+      "title": "StudioMeyer Memory on BEAM 100K",
+      "source": "https://huggingface.co/datasets/studiomeyer-io/studiomeyer-memory-beam-100k/blob/561ff157950ef0cd00af9e483b4e14657049570b/README.md#L53-L90",
+      "locator": "Edition 2.1, first table, lines 57–64. Lines 83–90 identify the systems. Lines 110–144 explain the protocol.",
+      "retrieved": "2026-12-26",
+      "condition": "StudioMeyer used 20 chats and 400 questions. These percentages average ten abilities. The BEAM paper calls the 100K split the 128K tier.",
+      "note": "StudioMeyer revised retrieval after reviewing errors on chats 1–10. Models, effort and software also changed. Each setting has one run. Secondary judges use a different procedure for event order.",
+      "displayDecimals": 1,
+      "columns": [
+        {
+          "name": "Gemini 3 Flash, all chats",
+          "definition": "Gemini 3 Flash judged all four settings on all 20 chats.",
+          "unit": "%",
+          "kind": "score",
+          "better": "higher"
+        },
+        {
+          "name": "Gemini 3 Flash, chats 11–20",
+          "definition": "The authors report these ten chats separately because they reviewed errors on chats 1–10.",
+          "unit": "%",
+          "kind": "score",
+          "better": "higher"
+        },
+        {
+          "name": "Claude Opus 5.6, all chats",
+          "definition": "Claude Opus 5.6 cross-checked the Sonnet series only.",
+          "unit": "%",
+          "kind": "score",
+          "better": "higher"
+        },
+        {
+          "name": "GPT-6.2 Sol, all chats",
+          "definition": "GPT-6.2 Sol cross-checked both GPT-6 Luna series.",
+          "unit": "%",
+          "kind": "score",
+          "better": "higher"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Claude Opus 5.6 and GPT-6.2 Sol",
+          "values": [
+            83.9,
+            82.9,
+            null,
+            null
+          ],
+          "setting": "Opus wrote the graph in Claude Code. Sol searched and answered in Codex. Memory 3.82.0, high effort, December 26."
+        },
+        {
+          "label": "Claude Sonnet 5.6",
+          "values": [
+            80.7,
+            80.6,
+            77.1,
+            null
+          ],
+          "setting": "Memory 3.79.3, high writing effort, medium search effort, December 25.",
+          "model": "claude-sonnet-5-6",
+          "harnessId": "claude-code"
+        },
+        {
+          "label": "GPT-6 Luna",
+          "values": [
+            69.5,
+            69.4,
+            null,
+            68.0
+          ],
+          "setting": "Memory 3.79.3, high writing effort, medium search effort, December 25.",
+          "model": "gpt-6-luna",
+          "harnessId": "codex"
+        },
+        {
+          "label": "GPT-6 Luna",
+          "values": [
+            61.1,
+            61.8,
+            null,
+            58.1
+          ],
+          "setting": "Full chat without Memory, medium effort, December 25.",
+          "model": "gpt-6-luna",
+          "harnessId": "codex"
+        }
+      ]
+    },
+    {
+      "key": "studiomeyer-beam-tokens",
+      "title": "StudioMeyer token counts per question",
+      "source": "https://huggingface.co/datasets/studiomeyer-io/studiomeyer-memory-beam-100k/blob/561ff157950ef0cd00af9e483b4e14657049570b/README.md#L70-L90",
+      "locator": "Edition 2.1, per-question medians, lines 70–75. The series definitions follow on lines 83–90.",
+      "retrieved": "2026-12-26",
+      "condition": "StudioMeyer reports the median per question on the 100K split. The four systems each answered 400 questions.",
+      "note": "The complete-chat setting supplies the conversation directly. The three Memory settings prepare a form before answering. These counts are not prices.",
+      "displayDecimals": 0,
+      "columns": [
+        {
+          "name": "Newly read tokens",
+          "definition": "Median number of newly read tokens per question.",
+          "unit": "tokens",
+          "kind": "stat",
+          "better": null
+        },
+        {
+          "name": "Answer context",
+          "definition": "Median number of tokens supplied to the answer writer.",
+          "unit": "tokens",
+          "kind": "stat",
+          "better": null
+        }
+      ],
+      "rows": [
+        {
+          "label": "Claude Opus 5.6 and GPT-6.2 Sol",
+          "values": [
+            29723,
+            3054
+          ],
+          "setting": "Opus wrote the graph in Claude Code. Sol searched and answered in Codex. Memory 3.82.0, high effort, December 26."
+        },
+        {
+          "label": "Claude Sonnet 5.6",
+          "values": [
+            43043,
+            1423
+          ],
+          "setting": "Memory 3.79.3, high writing effort, medium search effort, December 25.",
+          "model": "claude-sonnet-5-6",
+          "harnessId": "claude-code"
+        },
+        {
+          "label": "GPT-6 Luna",
+          "values": [
+            27560,
+            2732
+          ],
+          "setting": "Memory 3.79.3, high writing effort, medium search effort, December 25.",
+          "model": "gpt-6-luna",
+          "harnessId": "codex"
+        },
+        {
+          "label": "GPT-6 Luna",
+          "values": [
+            117681,
+            120690
+          ],
+          "setting": "Full chat without Memory, medium effort, December 25.",
+          "model": "gpt-6-luna",
+          "harnessId": "codex"
+        }
+      ]
+    },
+    {
+      "key": "studiomeyer-beam-time",
+      "title": "StudioMeyer time to answer",
+      "source": "https://huggingface.co/datasets/studiomeyer-io/studiomeyer-memory-beam-100k/blob/561ff157950ef0cd00af9e483b4e14657049570b/README.md#L70-L90",
+      "locator": "Edition 2.1, per-question medians, lines 70–75. Line 136 specifies startup time.",
+      "retrieved": "2026-12-26",
+      "condition": "StudioMeyer reports the median per question on the 100K split. The four systems each answered 400 questions.",
+      "note": "The times include startup of Claude Code 2.1.357 or Codex 0.180.0. Each setting uses a single run.",
+      "displayDecimals": 1,
+      "columns": [
+        {
+          "name": "Time to answer",
+          "definition": "Median elapsed time to an answer, including startup.",
+          "unit": "seconds",
+          "kind": "stat",
+          "better": null
+        }
+      ],
+      "rows": [
+        {
+          "label": "Claude Opus 5.6 and GPT-6.2 Sol",
+          "values": [
+            42.7
+          ],
+          "setting": "Opus wrote the graph in Claude Code. Sol searched and answered in Codex. Memory 3.82.0, high effort, December 26."
+        },
+        {
+          "label": "Claude Sonnet 5.6",
+          "values": [
+            19.8
+          ],
+          "setting": "Memory 3.79.3, high writing effort, medium search effort, December 25.",
+          "model": "claude-sonnet-5-6",
+          "harnessId": "claude-code"
+        },
+        {
+          "label": "GPT-6 Luna",
+          "values": [
+            23.5
+          ],
+          "setting": "Memory 3.79.3, high writing effort, medium search effort, December 25.",
+          "model": "gpt-6-luna",
+          "harnessId": "codex"
+        },
+        {
+          "label": "GPT-6 Luna",
+          "values": [
+            4.1
+          ],
+          "setting": "Full chat without Memory, medium effort, December 25.",
+          "model": "gpt-6-luna",
+          "harnessId": "codex"
+        }
+      ]
+    },
+    {
+      "key": "studiomeyer-beam-luna-comparison",
+      "title": "Chats where GPT-6 Luna scored higher with Memory",
+      "source": "https://huggingface.co/datasets/studiomeyer-io/studiomeyer-memory-beam-100k/blob/561ff157950ef0cd00af9e483b4e14657049570b/README.md#L57-L68",
+      "locator": "Edition 2.1, paragraph directly below the first table, line 68. Lines 121 and 138–139 explain the comparison.",
+      "retrieved": "2026-12-26",
+      "condition": "StudioMeyer compared GPT-6 Luna with Memory 3.79.3 against GPT-6 Luna with the complete chat. Both settings used Codex.",
+      "note": "The Memory setting also supplied dates and a response form. These counts measure the complete configurations.",
+      "displayDecimals": 0,
+      "columns": [
+        {
+          "name": "Gemini 3 Flash",
+          "definition": "Chats where Gemini 3 Flash rated the Memory setting higher, out of 20.",
+          "unit": "chats",
+          "kind": "stat",
+          "better": null
+        },
+        {
+          "name": "GPT-6.2 Sol",
+          "definition": "Chats where GPT-6.2 Sol rated the Memory setting higher, out of 20.",
+          "unit": "chats",
+          "kind": "stat",
+          "better": null
+        }
+      ],
+      "rows": [
+        {
+          "label": "GPT-6 Luna",
+          "values": [
+            19,
+            18
+          ],
+          "setting": "Paired December 25 comparison",
+          "model": "gpt-6-luna",
+          "harnessId": "codex"
+        }
+      ]
+    }
+  ],
   "yinyang-align": [
     {
       "key": "variance",
