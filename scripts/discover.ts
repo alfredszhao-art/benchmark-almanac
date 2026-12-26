@@ -169,7 +169,7 @@ if (!DRY && !ONLY?.length) {
 }
 const started = Date.now();
 log(`Discovering benchmarks from ${FROM} to ${TODAY}${DRY ? ' (dry run: nothing is written)' : ''}`);
-const before = new Map([...new Set(byKey.values())].map((c) => [c, JSON.stringify(c)]));
+const before = new Map([...byKey.values()].map((c) => [c, JSON.stringify(c)]));
 const settled = await Promise.allSettled(toRun.map((s) => runReader(s.id, s.name)));
 const results: Result[] = settled.map((s, i) => {
   if (s.status === 'fulfilled') return s.value;
@@ -179,7 +179,7 @@ const results: Result[] = settled.map((s, i) => {
     tally: { read: 0, candidates: 0, known: 0, notes: [] } };
 });
 
-const all = [...new Set(byKey.values())];
+const all = [...byKey.values()];
 if (!DRY) await githubStars(all.filter((c) => c.last === TODAY && !c.stars));
 const items = all
   .filter((c) => !epochFragment(c))

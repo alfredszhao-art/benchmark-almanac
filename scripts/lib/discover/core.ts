@@ -408,9 +408,58 @@ export const seen: Record<string, string[]> = store.seen ?? {};
 export const byKey = new Map<string, Candidate>();
 /** The finds a reader added or confirmed in this run, so a dry run can list every one, unchanged or not. */
 export const touched = new Set<Candidate>();
-for (const c of store.items) {
+// A name can belong to several papers or publishers. Never let a name alias
+// overwrite a stored key, including when the queue reloads in score order.
+const byName = new Map<string, Set<Candidate>>();
+function rememberCandidate(c: Candidate) {
   byKey.set(c.key, c);
-  if (!byKey.has(key(c.name))) byKey.set(key(c.name), c);
+  const name = key(c.name);
+  if (!name) return;
+  const matches = byName.get(name) ?? new Set<Candidate>();
+  matches.add(c);
+  byName.set(name, matches);
+}
+for (const c of store.items) rememberCandidate(c);
+
+function pendingPaper(c: Find) {
+  if (c.arxiv) return { source: 'arxiv', key: c.arxiv.replace(/v\d+$/, '') };
+  const { at } = paperLocation('', c.url);
+  return 'source' in at ? at : undefined;
+}
+
+function pendingMatch(c: Find, how: How): Candidate | undefined {
+  const matches = new Set(byName.get(key(c.name)));
+  const direct = byKey.get(c.key);
+  if (direct) matches.add(direct);
+  const possible: Candidate[] = [];
+  const paper = pendingPaper(c);
+  const repo = repoKey(c.repo);
+  const org = orgKey(c.org);
+  for (const other of matches) {
+    if (byKey.get(other.key) !== other || reviewedFind(other)) continue;
+    const oldPaper = pendingPaper(other);
+    const sameSource = paper && oldPaper && paper.source === oldPaper.source;
+    const oldRepo = repoKey(other.repo);
+    if (sameSource && paper.key !== oldPaper.key) continue;
+    if (repo && oldRepo && repo !== oldRepo) continue;
+    if (c.url === other.url || sameSource || (repo && repo === oldRepo)) return other;
+    // A roundup may name its own publisher. Compare makers only for original
+    // announcements. A different source by itself is useful corroboration.
+    const oldOrg = orgKey(other.org);
+    if (c.introduced && !how.curated && other.feeds.length && org && oldOrg &&
+        !org.includes(oldOrg) && !oldOrg.includes(org)) continue;
+    possible.push(other);
+  }
+  // A bare mention cannot choose between two namesakes.
+  return possible.length === 1 ? possible[0] : undefined;
+}
+
+function availableKey(requested: string): string {
+  const previous = byKey.get(requested);
+  if (!previous || reviewedFind(previous)) return requested;
+  let n = 2;
+  while (byKey.has(requested + ':' + n)) n++;
+  return requested + ':' + n;
 }
 
 /** Adds a find to the queue, or more evidence to a find already there. Names already cataloged are skipped. */
@@ -418,10 +467,8 @@ function upsert(c: Find, how: How): { known: string } | { candidate: Candidate }
   const k = knownFind(c, how);
   if (k) return { known: k };
   const twin = sameNameAs(c, how);
-  // Merging another edition into a reviewed record would retain its old title and URL and hide the new lead.
-  const previous = byKey.get(c.key) ?? byKey.get(key(c.name));
-  const cur: Candidate = previous && !reviewedFind(previous) ? previous : {
-    key: c.key, name: c.name, title: c.title, url: c.url, first: TODAY, last: TODAY,
+  const cur: Candidate = pendingMatch(c, how) ?? {
+    key: availableKey(c.key), name: c.name, title: c.title, url: c.url, first: TODAY, last: TODAY,
     feeds: [], curated: [], registries: [], stageA: 0, general: false, niche: false, score: 0, decision: 'watch',
   };
   cur.last = TODAY;
@@ -454,8 +501,7 @@ function upsert(c: Find, how: How): { known: string } | { candidate: Candidate }
   if (how.feed && !cur.feeds.includes(how.feed)) cur.feeds.push(how.feed);
   if (how.curated && !cur.curated.some((s) => s.url === how.curated!.url)) cur.curated.push(how.curated);
   if (how.registry && !cur.registries.some((s) => s.source === how.registry!.source)) cur.registries.push(how.registry);
-  byKey.set(cur.key, cur);
-  if (key(cur.name) !== cur.key) byKey.set(key(cur.name), cur);
+  rememberCandidate(cur);
   touched.add(cur);
   return { candidate: cur };
 }
