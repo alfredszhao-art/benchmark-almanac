@@ -74955,5 +74955,129 @@
         "section": "capabilities"
       }
     ]
+  },
+  {
+    "id": "naveed92-yomitori-2b-model-card-2026-12-26",
+    "lab": "naveed92",
+    "model": "yomitori-2b",
+    "date": "2026-12-26",
+    "doc": "model card",
+    "title": "Yomitori-2B: Japanese web pages to JSON",
+    "url": "https://huggingface.co/naveed92/yomitori-2b",
+    "notes": "The publisher compared Yomitori-2B with its untuned base, Qwen3.5-2B, using greedy decoding. Field accuracy counts correct null answers. The test split informed one training setting. The open split uses three new page types. Both splits also appear in the dataset comparison.",
+    "results": [
+      {
+        "benchmark": "yomitori-bench",
+        "measure": "test-field-accuracy",
+        "score": 95.3,
+        "unit": "%",
+        "as_written": "Test split, field accuracy, 95.3%",
+        "section": "capabilities"
+      },
+      {
+        "benchmark": "yomitori-bench",
+        "measure": "test-stated-correct",
+        "score": 90.8,
+        "unit": "%",
+        "as_written": "Test split, stated fields correct, 90.8%",
+        "section": "capabilities"
+      },
+      {
+        "benchmark": "yomitori-bench",
+        "measure": "test-wrong-values",
+        "score": 5.0,
+        "unit": "%",
+        "as_written": "Test split, wrong values, 5.0%",
+        "section": "capabilities"
+      },
+      {
+        "benchmark": "yomitori-bench",
+        "measure": "test-missed-values",
+        "score": 4.2,
+        "unit": "%",
+        "as_written": "Test split, missed values, 4.2%",
+        "section": "capabilities"
+      },
+      {
+        "benchmark": "yomitori-bench",
+        "measure": "test-invented-values",
+        "score": 2.4,
+        "unit": "%",
+        "as_written": "Test split, invented values, 2.4%",
+        "section": "capabilities"
+      },
+      {
+        "benchmark": "yomitori-bench",
+        "measure": "test-valid-json",
+        "score": 99.8,
+        "unit": "%",
+        "as_written": "Test split, valid json, 99.8%",
+        "section": "capabilities"
+      },
+      {
+        "benchmark": "yomitori-bench",
+        "measure": "open-field-accuracy",
+        "score": 91.4,
+        "unit": "%",
+        "as_written": "Open split, field accuracy, 91.4%",
+        "section": "capabilities"
+      },
+      {
+        "benchmark": "yomitori-bench",
+        "measure": "open-stated-correct",
+        "score": 85.7,
+        "unit": "%",
+        "as_written": "Open split, stated fields correct, 85.7%",
+        "section": "capabilities"
+      },
+      {
+        "benchmark": "yomitori-bench",
+        "measure": "open-wrong-values",
+        "score": 9.1,
+        "unit": "%",
+        "as_written": "Open split, wrong values, 9.1%",
+        "section": "capabilities"
+      },
+      {
+        "benchmark": "yomitori-bench",
+        "measure": "open-missed-values",
+        "score": 5.2,
+        "unit": "%",
+        "as_written": "Open split, missed values, 5.2%",
+        "section": "capabilities"
+      },
+      {
+        "benchmark": "yomitori-bench",
+        "measure": "open-invented-values",
+        "score": 5.0,
+        "unit": "%",
+        "as_written": "Open split, invented values, 5.0%",
+        "section": "capabilities"
+      },
+      {
+        "benchmark": "yomitori-bench",
+        "measure": "open-valid-json",
+        "score": 99.3,
+        "unit": "%",
+        "as_written": "Open split, valid json, 99.3%",
+        "section": "capabilities"
+      },
+      {
+        "benchmark": "yomitori-bench",
+        "measure": "open-item-recall",
+        "score": 87.7,
+        "unit": "%",
+        "as_written": "Open split, list item recall, 87.7%",
+        "section": "capabilities"
+      },
+      {
+        "benchmark": "yomitori-bench",
+        "measure": "open-item-precision",
+        "score": 87.2,
+        "unit": "%",
+        "as_written": "Open split, list item precision, 87.2%",
+        "section": "capabilities"
+      }
+    ]
   }
 ]

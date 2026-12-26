@@ -36193,13 +36193,16 @@
       "dataset": "https://huggingface.co/datasets/Mohammadta/BEAM-10M"
     },
     "access": "public",
-    "note": "The benchmark has 100 conversations and 2,000 validated questions and was accepted at ICLR 2026. Labs report one length split, for example Beam128K.",
+    "note": "The benchmark has 100 conversations and 2,000 validated questions. The authors call the 100K dataset split the 128K tier. StudioMeyer tested that split with different settings for memory, dates and answer format. ICLR 2026 accepted the original paper.",
     "unit": "score",
     "better": "higher",
     "confidence": "likely",
     "evidence": [
       "https://arxiv.org/abs/2510.27246",
-      "https://github.com/mohammadtavakoli78/BEAM"
+      "https://github.com/mohammadtavakoli78/BEAM",
+      "https://huggingface.co/datasets/Mohammadta/BEAM",
+      "https://huggingface.co/datasets/studiomeyer-io/studiomeyer-memory-beam-100k",
+      "https://huggingface.co/datasets/studiomeyer-io/studiomeyer-memory-beam-100k/blob/561ff157950ef0cd00af9e483b4e14657049570b/README.md#L53-L90"
     ],
     "added": "2026-11-01"
   },
@@ -414409,6 +414412,146 @@
       "https://github.com/benchmark-release/YOMI-Bench"
     ],
     "added": "2026-12-10"
+  },
+  {
+    "id": "yomitori-bench",
+    "name": "Yomitori Bench",
+    "category": "factuality-hallucination",
+    "subcategory": "factuality-grounding",
+    "level": "university",
+    "scoring": "verified",
+    "format": "short-answer",
+    "description": "Models extract fields from Japanese web pages into a JSON object. They return null for information the page omits. The evaluator normalizes each field before comparing it with the reference.",
+    "org": "naveed92",
+    "released": "2026-12-26",
+    "links": {
+      "dataset": "https://huggingface.co/datasets/naveed92/yomitori-bench"
+    },
+    "access": "public",
+    "note": "The test split covers 1,200 pages. The open split covers 279 pages from three new page types. The dataset provides Common Crawl references and hashes. Most labels come from models. The test split informed one Yomitori-2B training setting.",
+    "unit": "%",
+    "better": "higher",
+    "metric": "Field accuracy",
+    "confidence": "verified",
+    "evidence": [
+      "https://huggingface.co/datasets/naveed92/yomitori-bench/blob/e0dc634eab6b1c7593ac580d79469ab65bcab0be/README.md#L28-L43",
+      "https://huggingface.co/datasets/naveed92/yomitori-bench/blob/e0dc634eab6b1c7593ac580d79469ab65bcab0be/README.md#L67-L97",
+      "https://huggingface.co/datasets/naveed92/yomitori-bench/blob/e0dc634eab6b1c7593ac580d79469ab65bcab0be/README.md#L118-L148",
+      "https://huggingface.co/naveed92/yomitori-2b/blob/69c9afdf5d944e0a48fed99630013dc923ed94be/README.md#L151-L201",
+      "https://huggingface.co/datasets/naveed92/yomitori-bench/blob/e0dc634eab6b1c7593ac580d79469ab65bcab0be/README_ja.md#L70-L95",
+      "https://huggingface.co/naveed92/yomitori-2b#results"
+    ],
+    "added": "2026-12-26",
+    "measures": [
+      {
+        "id": "test-field-accuracy",
+        "name": "Test · Field accuracy",
+        "kind": "part",
+        "unit": "%",
+        "better": "higher",
+        "note": "Correct null answers count toward field accuracy."
+      },
+      {
+        "id": "test-stated-correct",
+        "name": "Test · Stated fields correct",
+        "kind": "metric",
+        "unit": "%",
+        "better": "higher",
+        "note": "The denominator includes only fields stated on the page."
+      },
+      {
+        "id": "test-wrong-values",
+        "name": "Test · Wrong values",
+        "kind": "metric",
+        "unit": "%",
+        "better": "lower",
+        "note": "The page states the field and the answer gives a different value."
+      },
+      {
+        "id": "test-missed-values",
+        "name": "Test · Missed values",
+        "kind": "metric",
+        "unit": "%",
+        "better": "lower",
+        "note": "The page states the field and the answer gives null."
+      },
+      {
+        "id": "test-invented-values",
+        "name": "Test · Invented values",
+        "kind": "metric",
+        "unit": "%",
+        "better": "lower",
+        "note": "The denominator includes only fields absent from the page."
+      },
+      {
+        "id": "test-valid-json",
+        "name": "Test · Valid JSON",
+        "kind": "metric",
+        "unit": "%",
+        "better": "higher"
+      },
+      {
+        "id": "open-field-accuracy",
+        "name": "Open · Field accuracy",
+        "kind": "part",
+        "unit": "%",
+        "better": "higher",
+        "note": "Correct null answers count toward field accuracy."
+      },
+      {
+        "id": "open-stated-correct",
+        "name": "Open · Stated fields correct",
+        "kind": "metric",
+        "unit": "%",
+        "better": "higher",
+        "note": "The denominator includes only fields stated on the page."
+      },
+      {
+        "id": "open-wrong-values",
+        "name": "Open · Wrong values",
+        "kind": "metric",
+        "unit": "%",
+        "better": "lower",
+        "note": "The page states the field and the answer gives a different value."
+      },
+      {
+        "id": "open-missed-values",
+        "name": "Open · Missed values",
+        "kind": "metric",
+        "unit": "%",
+        "better": "lower",
+        "note": "The page states the field and the answer gives null."
+      },
+      {
+        "id": "open-invented-values",
+        "name": "Open · Invented values",
+        "kind": "metric",
+        "unit": "%",
+        "better": "lower",
+        "note": "The denominator includes only fields absent from the page."
+      },
+      {
+        "id": "open-valid-json",
+        "name": "Open · Valid JSON",
+        "kind": "metric",
+        "unit": "%",
+        "better": "higher"
+      },
+      {
+        "id": "open-item-recall",
+        "name": "Open · List item recall",
+        "kind": "metric",
+        "unit": "%",
+        "better": "higher"
+      },
+      {
+        "id": "open-item-precision",
+        "name": "Open · List item precision",
+        "kind": "metric",
+        "unit": "%",
+        "better": "higher"
+      }
+    ]
   },
   {
     "id": "yorulect",

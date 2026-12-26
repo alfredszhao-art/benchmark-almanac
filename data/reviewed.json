@@ -61736,6 +61736,11 @@
       "via": "Registry backfill (benchmarklist)"
     },
     {
+      "id": "yomitori-bench",
+      "date": "2026-12-26",
+      "via": "The publisher reports field accuracy and three other measures for five named models on each split of Yomitori Bench. https://huggingface.co/datasets/naveed92/yomitori-bench/blob/e0dc634eab6b1c7593ac580d79469ab65bcab0be/README.md#L71-L97"
+    },
+    {
       "id": "yorulect",
       "date": "2026-11-20",
       "via": "A reference in the NaijaVoices paper led to regional Yorùbá dialect recordings and an independent AfriHuBERT model comparison."

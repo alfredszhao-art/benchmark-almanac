@@ -26273,6 +26273,17 @@
     ]
   },
   {
+    "id": "yomitori-2b",
+    "name": "Yomitori-2B",
+    "lab": "naveed92",
+    "released": "2026-12-26",
+    "weights": "open",
+    "card": "https://huggingface.co/naveed92/yomitori-2b",
+    "aliases": [
+      "naveed92/yomitori-2b"
+    ]
+  },
+  {
     "id": "embeddinggemma-biomed",
     "name": "EmbeddingGemma for Biomedicine",
     "lab": "google",
