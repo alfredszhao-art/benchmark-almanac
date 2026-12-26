@@ -1011346,6 +1011346,151 @@
       "note": "The paper documents sample and coverage restrictions by setting."
     }
   ],
+  "footmr-bench": [
+    {
+      "key": "footmr-test",
+      "title": "Football event retrieval across 100 test matches",
+      "source": "https://github.com/alexandrumapostu/FootMR-Bench/blob/c4f24da56ff4988ac58f097176e5b3a02f8f4154/README.md#L61-L88",
+      "locator": "README, Main results, test split. The paper configurations give the selected checkpoints.",
+      "condition": "The authors tested four models before and after fine-tuning. In the third setting, a reranker adjusted the order for queries about event sequence.",
+      "note": "Each query ranks candidate events from a single match. Scores range from 0 to 1. The table covers all test queries, including the five categories absent from training.",
+      "retrieved": "2026-12-26",
+      "displayDecimals": 3,
+      "columns": [
+        {
+          "name": "Recall@1",
+          "definition": "Fraction of queries with a relevant event ranked first.",
+          "unit": "score",
+          "kind": "score",
+          "better": "higher"
+        },
+        {
+          "name": "mAP",
+          "definition": "Average precision for each query, averaged over all test queries. This is the main metric.",
+          "unit": "score",
+          "kind": "score",
+          "better": "higher"
+        },
+        {
+          "name": "ROC AUC",
+          "definition": "Area under the receiver operating characteristic curve for each query, averaged across queries.",
+          "unit": "score",
+          "kind": "score",
+          "better": "higher"
+        }
+      ],
+      "rows": [
+        {
+          "label": "CLIP4Clip",
+          "setting": "Zero-shot",
+          "values": [
+            0.056,
+            0.179,
+            0.651
+          ]
+        },
+        {
+          "label": "CLIP4Clip",
+          "setting": "LoRA fine-tuning",
+          "values": [
+            0.18,
+            0.438,
+            0.901
+          ]
+        },
+        {
+          "label": "CLIP4Clip",
+          "setting": "LoRA with ordinal reranking",
+          "values": [
+            0.207,
+            0.463,
+            0.904
+          ]
+        },
+        {
+          "label": "X-CLIP",
+          "setting": "Zero-shot",
+          "values": [
+            0.024,
+            0.108,
+            0.567
+          ]
+        },
+        {
+          "label": "X-CLIP",
+          "setting": "LoRA fine-tuning",
+          "values": [
+            0.176,
+            0.44,
+            0.905
+          ]
+        },
+        {
+          "label": "X-CLIP",
+          "setting": "LoRA with ordinal reranking",
+          "values": [
+            0.208,
+            0.469,
+            0.908
+          ]
+        },
+        {
+          "label": "SigLIP",
+          "setting": "Zero-shot",
+          "values": [
+            0.03,
+            0.11,
+            0.539
+          ]
+        },
+        {
+          "label": "SigLIP",
+          "setting": "LoRA fine-tuning",
+          "values": [
+            0.212,
+            0.486,
+            0.918
+          ]
+        },
+        {
+          "label": "SigLIP",
+          "setting": "LoRA with ordinal reranking",
+          "values": [
+            0.232,
+            0.503,
+            0.92
+          ]
+        },
+        {
+          "label": "MetaCLIP",
+          "setting": "Zero-shot",
+          "values": [
+            0.039,
+            0.142,
+            0.589
+          ]
+        },
+        {
+          "label": "MetaCLIP",
+          "setting": "LoRA fine-tuning",
+          "values": [
+            0.167,
+            0.418,
+            0.894
+          ]
+        },
+        {
+          "label": "MetaCLIP",
+          "setting": "LoRA with ordinal reranking",
+          "values": [
+            0.194,
+            0.443,
+            0.896
+          ]
+        }
+      ]
+    }
+  ],
   "lovr": [
     {
       "key": "text-to-video-retrieval",

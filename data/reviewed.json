@@ -19911,6 +19911,11 @@
       "via": "Figure 6 of arXiv 2612.15836 gives ten named policy ratings for simulated Open Play. Eight are learned policies and two are scripted."
     },
     {
+      "id": "footmr-bench",
+      "date": "2026-12-26",
+      "via": "The alphaXiv discovery entry links the authors’ repository. Its README reports three test metrics for each of three settings."
+    },
+    {
       "id": "foqa",
       "date": "2026-11-19",
       "via": "EuroEval documents the evaluation in its Faroese dataset list."

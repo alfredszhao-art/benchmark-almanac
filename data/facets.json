@@ -464171,6 +464171,39 @@
       "runner": "host",
       "basis": "original"
     },
+    "footmr-bench": {
+      "construct": "capability",
+      "risk": [
+        "none"
+      ],
+      "propensity": [
+        "none"
+      ],
+      "subject": [
+        "none"
+      ],
+      "language": [
+        "en"
+      ],
+      "input": [
+        "video",
+        "text"
+      ],
+      "output": [
+        "text"
+      ],
+      "interaction": "single",
+      "environment": [
+        "none"
+      ],
+      "source": [
+        "derived",
+        "synthetic"
+      ],
+      "refresh": "static",
+      "runner": "anyone",
+      "basis": "original"
+    },
     "histogym": {
       "construct": "capability",
       "risk": [
