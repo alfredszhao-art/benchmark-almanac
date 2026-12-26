@@ -71914,6 +71914,38 @@
       "runner": "anyone",
       "basis": "original"
     },
+    "cmdbench-elemental-boss-arena": {
+      "construct": "capability",
+      "risk": [
+        "none"
+      ],
+      "propensity": [
+        "none"
+      ],
+      "subject": [
+        "1.2"
+      ],
+      "language": [
+        "unknown"
+      ],
+      "input": [
+        "text"
+      ],
+      "output": [
+        "code",
+        "action"
+      ],
+      "interaction": "agentic",
+      "environment": [
+        "terminal"
+      ],
+      "source": [
+        "unknown"
+      ],
+      "refresh": "static",
+      "runner": "host",
+      "basis": "original"
+    },
     "cmdbench-kanban-filters-v1": {
       "construct": "capability",
       "risk": [

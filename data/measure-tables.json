@@ -389075,6 +389075,215 @@
       ]
     }
   ],
+  "cmdbench-elemental-boss-arena": [
+    {
+      "key": "one-vs-ten-agents",
+      "title": "One agent versus ten agents",
+      "source": "https://cmdbench.com/gaming/elemental-boss-arena/",
+      "locator": "All four builds, Tokens & cost and the four linked build summaries",
+      "retrieved": "2026-12-26",
+      "descriptive": true,
+      "condition": "CmdBench used a frozen task on December 26, 2026. Each team had one lead and nine children. Codex ran the children in waves because its four active threads included the lead.",
+      "note": "CmdBench left the code untouched. It reported four playable builds and did not verify touch controls on physical phones. Team totals are unknown. The lead columns exclude child agents. Codex cost ranges use short and long context list prices because the logs omit per-request input counts.",
+      "columns": [
+        {
+          "name": "Agents",
+          "definition": "Agents in the published build, including the lead.",
+          "unit": "agents",
+          "kind": "stat",
+          "better": null
+        },
+        {
+          "name": "Build time",
+          "definition": "Elapsed build time. CmdBench prints minutes and seconds.",
+          "unit": "s",
+          "kind": "stat",
+          "better": null
+        },
+        {
+          "name": "Code",
+          "definition": "Size of the generated code.",
+          "unit": "KB",
+          "kind": "stat",
+          "better": null
+        },
+        {
+          "name": "Files",
+          "definition": "Files in the generated build.",
+          "unit": "files",
+          "kind": "stat",
+          "better": null
+        },
+        {
+          "name": "Wide FPS",
+          "definition": "Frame rate in the wide 1080p test on an RTX 3090.",
+          "unit": "FPS",
+          "kind": "stat",
+          "better": null
+        },
+        {
+          "name": "Portrait FPS",
+          "definition": "Median frame rate in the 1080×1920 portrait test on an RTX 3090.",
+          "unit": "FPS",
+          "kind": "stat",
+          "better": null
+        },
+        {
+          "name": "Portrait errors",
+          "definition": "Errors that CmdBench recorded in the portrait test.",
+          "unit": "errors",
+          "kind": "stat",
+          "better": null
+        },
+        {
+          "name": "Solo output",
+          "definition": "Output tokens for the single agent.",
+          "unit": "tokens",
+          "kind": "stat",
+          "better": null
+        },
+        {
+          "name": "Solo cost",
+          "definition": "Estimated list price for a single agent when CmdBench reports one amount.",
+          "unit": "USD",
+          "kind": "stat",
+          "better": null
+        },
+        {
+          "name": "Solo cost low",
+          "definition": "Lower list price estimate for a single agent when CmdBench gives a range.",
+          "unit": "USD",
+          "kind": "stat",
+          "better": null
+        },
+        {
+          "name": "Solo cost high",
+          "definition": "Upper list price estimate for a single agent when CmdBench gives a range.",
+          "unit": "USD",
+          "kind": "stat",
+          "better": null
+        },
+        {
+          "name": "Lead output",
+          "definition": "Output tokens for the team lead alone.",
+          "unit": "tokens",
+          "kind": "stat",
+          "better": null
+        },
+        {
+          "name": "Lead cost",
+          "definition": "Estimated list price for the team lead alone when CmdBench reports one amount.",
+          "unit": "USD",
+          "kind": "stat",
+          "better": null
+        },
+        {
+          "name": "Lead cost low",
+          "definition": "Lower list price estimate for the team lead alone when CmdBench gives a range.",
+          "unit": "USD",
+          "kind": "stat",
+          "better": null
+        },
+        {
+          "name": "Lead cost high",
+          "definition": "Upper list price estimate for the team lead alone when CmdBench gives a range.",
+          "unit": "USD",
+          "kind": "stat",
+          "better": null
+        }
+      ],
+      "rows": [
+        {
+          "label": "Gemini 4 Neon",
+          "harnessId": "antigravity",
+          "setting": "Antigravity CLI 1.6.4 · Extra high effort · 1 agent · 0 delegation calls",
+          "values": [
+            1,
+            901,
+            244.7,
+            15,
+            290.2,
+            357.0,
+            0,
+            142009,
+            3.38,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": "Gemini 4 Neon",
+          "harnessId": "antigravity",
+          "setting": "Antigravity CLI 1.6.4 · Extra high effort · 10 agents (/swarm)",
+          "values": [
+            10,
+            1550,
+            704.8,
+            14,
+            121.5,
+            179.4,
+            0,
+            null,
+            null,
+            null,
+            null,
+            62304,
+            2.11,
+            null,
+            null
+          ]
+        },
+        {
+          "label": "GPT-6.3 Astra",
+          "harnessId": "codex",
+          "setting": "Codex CLI 0.180.0 · Max effort · 1 agent",
+          "values": [
+            1,
+            1971,
+            110.7,
+            11,
+            409.2,
+            409.9,
+            0,
+            71090,
+            null,
+            3.92,
+            6.42,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "label": "GPT-6.3 Astra",
+          "harnessId": "codex",
+          "setting": "Codex CLI 0.180.0 · Max effort · 10 agents (--subagents) · 4 active threads at most",
+          "values": [
+            10,
+            1607,
+            198.1,
+            15,
+            453.6,
+            612.8,
+            0,
+            null,
+            null,
+            null,
+            null,
+            25813,
+            null,
+            2.71,
+            4.9
+          ]
+        }
+      ]
+    }
+  ],
   "cmdbench-kanban-filters-v1": [
     {
       "key": "review-status",
