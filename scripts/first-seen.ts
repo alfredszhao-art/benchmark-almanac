@@ -439,6 +439,7 @@ correctedBoards.add('helmet');
 correctedBoards.add('persian-ifeval');
 correctedBoards.add('robocasa365');
 correctedBoards.add('spreadsheetbench-2-verified');
+correctedBoards.add('gtfs-semantics');
 
 function restoredLabelMoves(prev: Snapshot, cur: Snapshot, moved: Map<string, string>, candidates: Set<string>) {
   for (const [board, url, feed, model, label, setting, harness, score, release, run, count, info] of restoredLabels) {
@@ -1248,7 +1249,30 @@ function persianEffortMoves(prev: Snapshot, cur: Snapshot, moved: Map<string, st
   }
 }
 
+// Section 3.2 of arXiv:2308.02618v2 clarifies the sample behind the two
+// abstract scores. Only the complete, undated pair moved to the corrected label.
+function gtfsSettingMoves(prev: Snapshot, cur: Snapshot, moved: Map<string, string>) {
+  const id = 'gtfs-semantics';
+  const journal = 'https://link.springer.com/article/10.1007/s12469-024-00354-x';
+  const paper = 'https://arxiv.org/html/2308.02618v2';
+  if (prev.perBoard.get(id) !== 2 || cur.perBoard.get(id) !== 2 ||
+      !sameSource(prev.boards[id], { url: journal, feed: journal }) ||
+      !sameSource(cur.boards[id], { url: paper + '#S3.SS2', feed: paper })) return;
+
+  const before = 'Original multiple-choice options', after = 'Zero-shot, 975 questions including variants';
+  const pair = new Map<string, string>();
+  for (const [label, score] of [['GPT-3.5 Turbo (snapshot unspecified)', 59.7], ['GPT-4 (snapshot unspecified)', 73.3]] as const) {
+    const old = rowKey(id, '~' + label, before, null), key = rowKey(id, '~' + label, after, null);
+    if (!prev.entries.get(old) || !cur.entries.get(key) ||
+        !isDeepStrictEqual(prev.annotated.get(old), [id, label, before, null, score, null, null, null]) ||
+        !isDeepStrictEqual(cur.annotated.get(key), [id, label, after, null, score, null, null, null])) return;
+    pair.set(key, old);
+  }
+  for (const [key, old] of pair) moved.set(key, old);
+}
+
 function annotationMoves(prev: Snapshot, cur: Snapshot, moved: Map<string, string>, candidates: Set<string>) {
+  gtfsSettingMoves(prev, cur, moved);
   restoredLabelMoves(prev, cur, moved, candidates);
   helmetMoves(prev, cur, moved, candidates);
   mistralMoves(prev, cur, moved, candidates);

@@ -4,7 +4,7 @@ import type { Leaderboard, LeaderboardRow } from './types.ts';
 import { fetchText } from '../lib/util.ts';
 import { parseHtmlTables } from '../lib/boards/np-r2-tables.ts';
 
-const feed = 'https://inkmind-ai.github.io/Dyn-3D/';
+const feed = 'https://jiayuding031020.github.io/Dyn-3D/';
 const columns = ['Kinematic', 'Spatial', 'Trajectory', 'Overall'];
 const keys = ['kinematic', 'spatial', 'trajectory', 'overall'];
 const backbones = ['InternVL-3.5-8B', 'Qwen3-VL-8B-Instruct'];
