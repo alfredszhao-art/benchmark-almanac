@@ -65679,6 +65679,40 @@
     "added": "2026-12-10"
   },
   {
+    "id": "cmdbench-elemental-boss-arena",
+    "name": "Elemental Boss Arena",
+    "org": "J&L Serverid OÜ",
+    "category": "coding",
+    "subcategory": "coding-frontend",
+    "format": "agent-task",
+    "harnessScope": "agent-harness",
+    "descriptiveHarnesses": [
+      "antigravity",
+      "codex"
+    ],
+    "released": "2026-12-26",
+    "added": "2026-12-26",
+    "access": "public",
+    "confidence": "verified",
+    "description": "CmdBench asked Gemini 4 Neon in Antigravity CLI and GPT-6.3 Astra in Codex CLI to build the same browser game. Each model ran once alone and once in a team of ten. Its effort setting stayed the same across both runs.",
+    "note": "CmdBench lists these four builds separately from its scored benchmarks. Each CLI used a different model. Team costs and token counts cover only the lead agent.",
+    "links": {
+      "site": "https://cmdbench.com/gaming/elemental-boss-arena/"
+    },
+    "evidence": [
+      "https://cmdbench.com/gaming/elemental-boss-arena/",
+      "https://cmdbench.com/gaming/elemental-boss-arena/gemini-4-neon-xhigh-1/",
+      "https://cmdbench.com/gaming/elemental-boss-arena/gemini-4-neon-xhigh-10/",
+      "https://cmdbench.com/gaming/elemental-boss-arena/gpt-6-3-astra-max-1/",
+      "https://cmdbench.com/gaming/elemental-boss-arena/gpt-6-3-astra-max-10/",
+      "https://cmdbench.com/feed.xml",
+      "https://cmdbench.com/about/",
+      "https://cmdbench.com/llms.txt",
+      "https://cmdbench.com/index.json"
+    ],
+    "level": "university"
+  },
+  {
     "id": "cmdbench-kanban-filters-v1",
     "name": "CmdBench (Kanban filters v1)",
     "category": "coding",

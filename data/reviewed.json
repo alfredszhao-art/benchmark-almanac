@@ -9356,6 +9356,11 @@
       "via": "arXiv full-abstract scan"
     },
     {
+      "id": "cmdbench-elemental-boss-arena",
+      "date": "2026-12-26",
+      "via": "CmdBench compared Antigravity CLI and Codex CLI on one shared coding task. It published four unscored builds with measurements for single agents and teams of ten. https://cmdbench.com/gaming/elemental-boss-arena/"
+    },
+    {
       "id": "cmdbench-kanban-filters-v1",
       "date": "2026-12-23",
       "via": "CmdBench version page and task contract"
