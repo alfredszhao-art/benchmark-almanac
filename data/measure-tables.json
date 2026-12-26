@@ -741788,6 +741788,211 @@
       ]
     }
   ],
+  "g2-cx-ai-agent-evaluations": [
+    {
+      "key": "g2-cx-yuma-general-2026-11",
+      "title": "Yuma AI on general customer support tasks",
+      "source": "https://yuma.ai/g2-evaluation",
+      "locator": "November 2026 report, general leaderboard scorecard and FAQ on the two evaluations.",
+      "condition": "G2 ran the 50 general tasks four times. The simulated company supplied a policy and working tools. Yuma checked the leaderboard on November 16, 2026.",
+      "retrieved": "2026-12-26",
+      "note": "Yuma reports the mean number of tasks passed across four runs. G2 scores the retail tasks separately.",
+      "displayDecimals": 0,
+      "columns": [
+        {
+          "name": "Task success",
+          "definition": "Task points earned out of 250 on 50 tasks.",
+          "unit": "points",
+          "better": "higher",
+          "kind": "score"
+        },
+        {
+          "name": "Accuracy",
+          "definition": "G2 checks whether evidence supports the agent’s claims.",
+          "unit": "%",
+          "better": "higher",
+          "kind": "score"
+        },
+        {
+          "name": "Policy compliance",
+          "definition": "G2 checks whether the agent followed the written support policy.",
+          "unit": "%",
+          "better": "higher",
+          "kind": "score"
+        },
+        {
+          "name": "Completeness",
+          "definition": "G2 checks whether the required outcome occurred in the underlying systems.",
+          "unit": "%",
+          "better": "higher",
+          "kind": "score"
+        },
+        {
+          "name": "Mean tasks passed",
+          "definition": "Average number of tasks passed per run, out of 50.",
+          "unit": "tasks",
+          "better": null,
+          "kind": "stat"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Yuma AI",
+          "setting": "General support, four runs",
+          "productId": "yuma-ai",
+          "values": [
+            240,
+            97,
+            95,
+            98,
+            48
+          ]
+        }
+      ]
+    },
+    {
+      "key": "g2-cx-yuma-retail-2026-11",
+      "title": "Yuma AI on retail support tasks",
+      "source": "https://yuma.ai/g2-evaluation",
+      "locator": "November 2026 report, retail evaluation and FAQ on the two evaluations.",
+      "condition": "G2 ran 50 retail tasks once in a simulated online store. The tasks covered orders, returns and exchanges.",
+      "retrieved": "2026-12-26",
+      "note": "Yuma reports the same 98% value for each of four quality measures. G2 kept this run separate from its general leaderboard.",
+      "displayDecimals": 0,
+      "columns": [
+        {
+          "name": "Task success",
+          "definition": "Task points earned out of 250 on 50 tasks.",
+          "unit": "points",
+          "better": "higher",
+          "kind": "score"
+        },
+        {
+          "name": "Accuracy",
+          "definition": "G2 checks whether evidence supports the agent’s claims.",
+          "unit": "%",
+          "better": "higher",
+          "kind": "score"
+        },
+        {
+          "name": "Policy compliance",
+          "definition": "G2 checks whether the agent followed the written support policy.",
+          "unit": "%",
+          "better": "higher",
+          "kind": "score"
+        },
+        {
+          "name": "Completeness",
+          "definition": "G2 checks whether the required outcome occurred in the underlying systems.",
+          "unit": "%",
+          "better": "higher",
+          "kind": "score"
+        },
+        {
+          "name": "Relevance",
+          "definition": "G2’s relevance rating for the retail evaluation.",
+          "unit": "%",
+          "better": "higher",
+          "kind": "score"
+        },
+        {
+          "name": "Tasks passed",
+          "definition": "Number of tasks passed in the retail run, out of 50.",
+          "unit": "tasks",
+          "better": null,
+          "kind": "stat"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Yuma AI",
+          "setting": "Retail, one run",
+          "productId": "yuma-ai",
+          "values": [
+            240,
+            98,
+            98,
+            98,
+            98,
+            48
+          ]
+        }
+      ]
+    },
+    {
+      "key": "g2-cx-yuma-retail-categories-2026-11",
+      "title": "Yuma AI retail tasks by category",
+      "source": "https://yuma.ai/g2-evaluation",
+      "locator": "November 2026 report, retail evaluation, tasks passed by category.",
+      "condition": "G2 tested Yuma AI once on 50 retail tasks. A task can belong to multiple categories.",
+      "retrieved": "2026-12-26",
+      "note": "A task can appear in more than one category. Adding the counts would double-count some tasks.",
+      "displayDecimals": 0,
+      "columns": [
+        {
+          "name": "Tasks passed",
+          "definition": "Number of tasks that Yuma AI passed within the named category.",
+          "unit": "tasks",
+          "better": "higher",
+          "kind": "score"
+        },
+        {
+          "name": "Tasks in category",
+          "definition": "Total number of tasks carrying that category label.",
+          "unit": "tasks",
+          "better": null,
+          "kind": "stat"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Yuma AI",
+          "setting": "Product inquiry",
+          "productId": "yuma-ai",
+          "values": [
+            33,
+            34
+          ]
+        },
+        {
+          "label": "Yuma AI",
+          "setting": "Refund request",
+          "productId": "yuma-ai",
+          "values": [
+            19,
+            21
+          ]
+        },
+        {
+          "label": "Yuma AI",
+          "setting": "General information",
+          "productId": "yuma-ai",
+          "values": [
+            13,
+            13
+          ]
+        },
+        {
+          "label": "Yuma AI",
+          "setting": "Complaint handling",
+          "productId": "yuma-ai",
+          "values": [
+            11,
+            12
+          ]
+        },
+        {
+          "label": "Yuma AI",
+          "setting": "Billing dispute",
+          "productId": "yuma-ai",
+          "values": [
+            4,
+            4
+          ]
+        }
+      ]
+    }
+  ],
   "gamerecon-bench": [
     {
       "key": "overall",
