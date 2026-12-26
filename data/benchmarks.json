@@ -138963,7 +138963,7 @@
     "level": "university",
     "scoring": "verified",
     "format": "agent-task",
-    "description": "Customer support products chat with simulated buyers in a software marketplace. They use 38 business tools to complete 50 tasks under a shared policy.",
+    "description": "Support agents chat with simulated buyers under a shared policy. They use 38 business tools. G2 checks the answers and verifies the resulting changes in business systems.",
     "org": "G2",
     "released": "2026-07",
     "links": {
@@ -138971,7 +138971,7 @@
       "leaderboard": "https://ai.g2.com/evaluations/categories/customer-experience?metric=all&view=leaderboard"
     },
     "access": "private",
-    "note": "G2 averages task points over comparable runs, with 250 available points. It checks the final system state and reports model judgments of response quality separately. This test uses text chat.",
+    "note": "G2 tests hosted products and two general-purpose model baselines in text chat. It averages task points across comparable runs. Model judges score accuracy, policy compliance and relevance. Automated checks verify the final state.",
     "unit": "score",
     "better": "higher",
     "confidence": "verified",
@@ -138979,10 +138979,12 @@
       "https://ai.g2.com/build-notes",
       "https://ai.g2.com/evaluations/categories/customer-experience/methodology",
       "https://ai.g2.com/build-notes/elevenlabs-tops-g2-s-cx-ai-agent-leaderboard",
-      "https://ai.g2.com/evaluations/categories/customer-experience?metric=all&view=leaderboard"
+      "https://ai.g2.com/evaluations/categories/customer-experience?metric=all&view=leaderboard",
+      "https://yuma.ai/g2-evaluation",
+      "https://yuma.ai/blogs/yuma-ai-g2-ai-agent-evaluations-accuracy-compliance"
     ],
     "added": "2026-12-16",
-    "productScope": "product-only"
+    "productScope": "mixed"
   },
   {
     "id": "g2-voice-ai-agent-platform-evaluations",
