@@ -12085,7 +12085,7 @@
       {
         "benchmark": "mr-niah-minimax",
         "score": null,
-        "unit": "%",
+        "unit": "score",
         "as_written": "MR-NIAH English and Chinese, adjusted recall curves without printed values (Figure 15)",
         "section": "capabilities"
       },

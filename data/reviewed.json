@@ -10771,6 +10771,11 @@
       "via": "We checked the publisher’s evaluation sources for this audit."
     },
     {
+      "id": "contextual-source-based-instructions",
+      "date": "2026-12-26",
+      "via": "Figure 2 compares the source-based task across at least five named rerankers, including bge-v2-m3, jina-v2-base-multilingual, cohere-v3.5, voyage-v2.5 and voyage-v2.5-lite. https://contextual.ai/blog/rerank-v2"
+    },
+    {
       "id": "contextual-ucla",
       "date": "2026-12-10",
       "via": "Registry backfill (awesome-ai-leaderboard)"
@@ -75427,12 +75432,6 @@
     },
     {
       "name": "Contextual Reranker Finance Benchmark",
-      "url": "https://contextual.ai/blog/introducing-instruction-following-reranker",
-      "reason": "criteria: The available sources do not establish an inclusion test.",
-      "date": "2026-11-20"
-    },
-    {
-      "name": "Contextual Source-Based Instruction-Following Retrieval",
       "url": "https://contextual.ai/blog/introducing-instruction-following-reranker",
       "reason": "criteria: The available sources do not establish an inclusion test.",
       "date": "2026-11-20"

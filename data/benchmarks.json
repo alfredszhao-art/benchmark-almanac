@@ -74811,23 +74811,27 @@
     "format": "short-answer",
     "description": "Retrievers rank passages under instructions about multiple requirements. The public dataset contains 271 examples in its train split.",
     "org": "Contextual AI",
-    "released": "2025-03",
+    "released": "2025-08",
     "links": {
       "paper": "https://contextual.ai/blog/rerank-v2",
-      "site": "https://contextual.ai/blog/introducing-instruction-following-reranker",
+      "site": "https://huggingface.co/collections/ContextualAI/contextual-ai-instruction-following-retrieval-evals",
       "dataset": "https://huggingface.co/datasets/ContextualAI/complex-instructions"
     },
     "access": "public",
-    "note": "The dataset card specifies mean reciprocal rank.",
+    "note": "Contextual AI announced the public dataset on August 27, 2025. Figure 2 plots mean reciprocal rank without exact point labels. The March comparison used 500 queries per task and nDCG@1.",
     "unit": "score",
     "better": "higher",
     "confidence": "verified",
     "evidence": [
       "https://contextual.ai/blog/introducing-instruction-following-reranker",
       "https://huggingface.co/datasets/ContextualAI/complex-instructions",
-      "https://huggingface.co/datasets/ContextualAI/complex-instructions/raw/a07975ede5481d0c71ff21ab8c928acf66e96a04/README.md"
+      "https://huggingface.co/datasets/ContextualAI/complex-instructions/raw/a07975ede5481d0c71ff21ab8c928acf66e96a04/README.md",
+      "https://contextual.ai/blog/rerank-v2",
+      "https://huggingface.co/collections/ContextualAI/contextual-ai-instruction-following-retrieval-evals",
+      "https://huggingface.co/api/datasets/ContextualAI/complex-instructions"
     ],
-    "added": "2026-11-20"
+    "added": "2026-11-20",
+    "metric": "Mean reciprocal rank"
   },
   {
     "id": "contextual-earnings-22",
@@ -74915,23 +74919,27 @@
     "format": "short-answer",
     "description": "Retrievers rank passages under instructions about recency. The public dataset contains 268 examples in its train split.",
     "org": "Contextual AI",
-    "released": "2025-03",
+    "released": "2025-08",
     "links": {
       "paper": "https://contextual.ai/blog/rerank-v2",
-      "site": "https://contextual.ai/blog/introducing-instruction-following-reranker",
+      "site": "https://huggingface.co/collections/ContextualAI/contextual-ai-instruction-following-retrieval-evals",
       "dataset": "https://huggingface.co/datasets/ContextualAI/recency-based-instructions"
     },
     "access": "public",
-    "note": "The dataset card specifies mean reciprocal rank.",
+    "note": "Contextual AI announced the public dataset on August 27, 2025. Figure 2 plots mean reciprocal rank without exact point labels. The March comparison used 500 queries per task and nDCG@1.",
     "unit": "score",
     "better": "higher",
     "confidence": "verified",
     "evidence": [
       "https://contextual.ai/blog/introducing-instruction-following-reranker",
       "https://huggingface.co/datasets/ContextualAI/recency-based-instructions",
-      "https://huggingface.co/datasets/ContextualAI/recency-based-instructions/raw/6440bc27ac29c7c3ea587205f185ce92e9b359c7/README.md"
+      "https://huggingface.co/datasets/ContextualAI/recency-based-instructions/raw/6440bc27ac29c7c3ea587205f185ce92e9b359c7/README.md",
+      "https://contextual.ai/blog/rerank-v2",
+      "https://huggingface.co/collections/ContextualAI/contextual-ai-instruction-following-retrieval-evals",
+      "https://huggingface.co/api/datasets/ContextualAI/recency-based-instructions"
     ],
-    "added": "2026-11-20"
+    "added": "2026-11-20",
+    "metric": "Mean reciprocal rank"
   },
   {
     "id": "contextual-reranker-technical-documentation",
@@ -74956,6 +74964,38 @@
       "https://contextual.ai/blog/introducing-instruction-following-reranker"
     ],
     "added": "2026-11-20"
+  },
+  {
+    "id": "contextual-source-based-instructions",
+    "name": "Contextual Source-Based Instruction-Following Retrieval",
+    "category": "instruction-following-chat",
+    "subcategory": "chat-instructions",
+    "level": "everyday",
+    "scoring": "verified",
+    "format": "short-answer",
+    "description": "A retriever ranks copies of the same passage with different source information. It must favor the source the user requested. The public evaluation uses 270 queries in the train split.",
+    "org": "Contextual AI",
+    "released": "2025-08",
+    "links": {
+      "paper": "https://contextual.ai/blog/rerank-v2",
+      "site": "https://huggingface.co/collections/ContextualAI/contextual-ai-instruction-following-retrieval-evals",
+      "dataset": "https://huggingface.co/datasets/ContextualAI/source-based-instructions"
+    },
+    "access": "public",
+    "note": "The publisher supplies the instructions and metadata. The evaluation script retrieves each passage from its original corpus. Figure 2 of the August report plots mean reciprocal rank without exact point labels.",
+    "unit": "score",
+    "better": "higher",
+    "confidence": "verified",
+    "evidence": [
+      "https://contextual.ai/blog/rerank-v2",
+      "https://huggingface.co/collections/ContextualAI/contextual-ai-instruction-following-retrieval-evals",
+      "https://huggingface.co/datasets/ContextualAI/source-based-instructions",
+      "https://huggingface.co/datasets/ContextualAI/source-based-instructions/raw/e2cf27f473ab864b931aa54a055f91cf368bb97e/README.md",
+      "https://huggingface.co/api/datasets/ContextualAI/source-based-instructions",
+      "https://contextual.ai/blog/introducing-instruction-following-reranker"
+    ],
+    "added": "2026-12-26",
+    "metric": "Mean reciprocal rank"
   },
   {
     "id": "prompt-injection-contextual-security-google",
@@ -243330,19 +243370,19 @@
     "category": "long-context",
     "subcategory": "long-retrieval",
     "level": "everyday",
-    "scoring": "model-judged",
+    "scoring": "verified",
     "format": "open-ended",
     "description": "Models repeat one earlier response in a dialogue of 2K to 1M tokens. Adjusted recall measures how many of three key components they reproduce.",
     "org": "MiniMax",
-    "released": "2025-01",
+    "released": "2025-01-14",
     "links": {
       "paper": "https://arxiv.org/abs/2501.08313",
       "repo": "https://github.com/MiniMax-AI/MiniMax-01/tree/main/evaluation/MR-NIAH",
       "dataset": "https://huggingface.co/datasets/MiniMaxAI/MR-NIAH"
     },
     "access": "public",
-    "note": "MiniMax built this open alternative to MRCR with 23 context lengths each for English and Chinese. It places the target at 25%, 50% or 75% of the dialogue.",
-    "unit": "%",
+    "note": "MiniMax built this open alternative to MRCR with 23 context lengths each for English and Chinese. It places the target at 25%, 50% or 75% of the dialogue. The scorer checks which phrases match and gives specified refusals zero credit. Figure 15 shows adjusted recall from 0 to 1. MiniMax released the code on March 6, 2025.",
+    "unit": "score",
     "better": "higher",
     "confidence": "verified",
     "evidence": [
@@ -243352,7 +243392,10 @@
       "https://huggingface.co/datasets/MiniMaxAI/MR-NIAH/tree/58c3f063fa137278ff35d83424296136def3d2e9",
       "https://filecdn.minimax.chat/_Arxiv_MiniMax_01_Report.pdf",
       "https://arxiv.org/html/2501.08313v1#S5.SS7.SSS2.P1",
-      "https://arxiv.org/html/2501.08313v1#S5.F15"
+      "https://arxiv.org/html/2501.08313v1#S5.F15",
+      "https://arxiv.org/abs/2501.08313v1",
+      "https://github.com/MiniMax-AI/MiniMax-01/commit/5e17571119838311503344ad8d84021bf31fd029",
+      "https://github.com/MiniMax-AI/MiniMax-01/blob/57cf223b177e99636c7711a0f179e9fdc9c38e8a/evaluation/MR-NIAH/score.py#L54-L85"
     ],
     "metric": "Adjusted recall"
   },
