@@ -777997,6 +777997,222 @@
       "note": "TP and GA require explicit 3D output. The paper omits these scores for four methods."
     }
   ],
+  "gtfs-retrieval": [
+    {
+      "key": "transit-pulse-gtfs-programming",
+      "title": "Transit Pulse · programming with and without retrieval",
+      "source": "https://arxiv.org/html/2410.15016v1#S4.SS3.SSS2",
+      "locator": "Section 4.3.2, text accompanying Figure 11(b). Sections 4.1 and 4.2 describe the dataset and model.",
+      "retrieved": "2026-12-26",
+      "condition": "Llama 3 8B answered 87 programming questions. Retrieval-augmented generation (RAG) supplied passages from the GTFS documentation.",
+      "note": "The paper gives no exact checkpoint. This study uses 87 questions. The earlier GTFS Retrieval experiment used 88.",
+      "columns": [
+        {
+          "name": "Accuracy",
+          "definition": "Percentage of correct answers across the 87 programming questions.",
+          "unit": "%",
+          "better": "higher",
+          "kind": "score"
+        },
+        {
+          "name": "Correct answers",
+          "definition": "Correct answers across the 87 programming questions.",
+          "unit": "count",
+          "better": null,
+          "kind": "stat"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Llama 3 8B",
+          "setting": "Without RAG",
+          "values": [
+            24.14,
+            21
+          ]
+        },
+        {
+          "label": "Llama 3 8B",
+          "setting": "With RAG",
+          "values": [
+            52.87,
+            46
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gtfs-program-synthesis-errors-v2",
+      "title": "GTFS Retrieval · program synthesis errors",
+      "source": "https://arxiv.org/html/2308.02618v2#S4.SS2.p3",
+      "locator": "Section 4.2, error analysis following Figure 5.",
+      "retrieved": "2026-12-26",
+      "condition": "GPT-3.5-Turbo used program synthesis on 88 retrieval questions. The authors report 47 simple and 41 complex questions.",
+      "note": "The authors attribute the remaining failures to data structure errors without specifying a count.",
+      "columns": [
+        {
+          "name": "Failed questions",
+          "definition": "Retrieval questions that program synthesis failed to answer.",
+          "unit": "count",
+          "better": null,
+          "kind": "stat"
+        },
+        {
+          "name": "Attribute mapping errors",
+          "definition": "Failed questions that the authors attributed to attribute mapping errors.",
+          "unit": "count",
+          "better": null,
+          "kind": "stat"
+        },
+        {
+          "name": "Logic or coding errors",
+          "definition": "Failed questions that the authors attributed to logical or coding errors.",
+          "unit": "count",
+          "better": null,
+          "kind": "stat"
+        }
+      ],
+      "rows": [
+        {
+          "label": "GPT-3.5-Turbo",
+          "setting": "Program synthesis",
+          "values": [
+            29,
+            18,
+            8
+          ]
+        }
+      ]
+    }
+  ],
+  "gtfs-semantics": [
+    {
+      "key": "transit-pulse-gtfs-multiple-choice",
+      "title": "Transit Pulse · multiple choice with and without retrieval",
+      "source": "https://arxiv.org/html/2410.15016v1#S4.SS3.SSS2",
+      "locator": "Section 4.3.2, text accompanying Figure 11(a). Sections 4.1 and 4.2 describe the dataset and model.",
+      "retrieved": "2026-12-26",
+      "condition": "Llama 3 8B answered 195 multiple choice questions. Retrieval-augmented generation (RAG) supplied passages from the GTFS documentation.",
+      "note": "The paper gives no exact checkpoint. The authors report counts for one category and accuracy across six.",
+      "columns": [
+        {
+          "name": "Accuracy",
+          "definition": "Percentage of correct answers across the 195 multiple choice questions.",
+          "unit": "%",
+          "better": "higher",
+          "kind": "score"
+        },
+        {
+          "name": "Categorical Mapping correct",
+          "definition": "Correct answers on the Categorical Mapping subset only.",
+          "unit": "count",
+          "better": "higher",
+          "kind": "score"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Llama 3 8B",
+          "setting": "Without RAG",
+          "values": [
+            57.43,
+            27
+          ]
+        },
+        {
+          "label": "Llama 3 8B",
+          "setting": "With RAG",
+          "values": [
+            73.85,
+            51
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gtfs-augmented-consistency-v2",
+      "title": "GTFS Semantics · joint agreement on correctness",
+      "source": "https://arxiv.org/html/2308.02618v2#S3.SS2.p1",
+      "locator": "Section 3.2, discussion of Figure 3. Section 3.1 defines the augmented set.",
+      "retrieved": "2026-12-26",
+      "displayDecimals": 1,
+      "condition": "The authors compared the two models under zero-shot prompting. The augmented set includes 195 original questions and 780 variants.",
+      "note": "The models agree on correctness when both answer correctly or both answer incorrectly. This statistic belongs to the pair.",
+      "columns": [
+        {
+          "name": "Consistency",
+          "definition": "Percentage of questions on which the two models agree on correctness.",
+          "unit": "%",
+          "better": null,
+          "kind": "stat"
+        }
+      ],
+      "rows": [
+        {
+          "label": "GPT-3.5-Turbo and GPT-4",
+          "setting": "Zero-shot, augmented set of 975 questions",
+          "values": [
+            66.3
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gtfs-original-question-counts",
+      "title": "GTFS Understanding · original questions",
+      "source": "https://arxiv.org/html/2308.02618v2#S3.T1",
+      "locator": "Table 1, original questions by category.",
+      "retrieved": "2026-12-26",
+      "condition": "The authors counted the 195 original questions before adding the 780 variants.",
+      "columns": [
+        {
+          "name": "Number of questions",
+          "definition": "Original multiple-choice questions in this category.",
+          "unit": "count",
+          "better": null,
+          "kind": "stat"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Term Definitions",
+          "values": [
+            14
+          ]
+        },
+        {
+          "label": "Common Reasoning",
+          "values": [
+            28
+          ]
+        },
+        {
+          "label": "File Structure",
+          "values": [
+            17
+          ]
+        },
+        {
+          "label": "Attribute Mapping",
+          "values": [
+            32
+          ]
+        },
+        {
+          "label": "Data Structure",
+          "values": [
+            30
+          ]
+        },
+        {
+          "label": "Categorical Mapping",
+          "values": [
+            74
+          ]
+        }
+      ]
+    }
+  ],
   "gtbench-math-research": [
     {
       "key": "definitions",

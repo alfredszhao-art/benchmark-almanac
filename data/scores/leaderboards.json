@@ -223127,11 +223127,11 @@
       }
     },
     "dyn-3d": {
-      "url": "https://inkmind-ai.github.io/Dyn-3D/",
-      "feed": "https://inkmind-ai.github.io/Dyn-3D/",
+      "url": "https://jiayuding031020.github.io/Dyn-3D/",
+      "feed": "https://jiayuding031020.github.io/Dyn-3D/",
       "terms": "InkMind-AI publishes the Dyn-3D results and ablations on the project page and in arXiv:2609.01059.",
       "static": "paper",
-      "retrieved": "2026-12-13",
+      "retrieved": "2026-12-26",
       "rows": 6,
       "unmatched": [
         "InternVL-3.5-8B + TempoVista",
@@ -223202,10 +223202,6 @@
           "better": "higher",
           "note": "Sampling ablation under non-linear trajectories."
         }
-      },
-      "failed": {
-        "date": "2026-12-25",
-        "error": "404 https://inkmind-ai.github.io/Dyn-3D/"
       }
     },
     "dyn-vqa": {
@@ -320460,21 +320456,17 @@
       }
     },
     "gtfs-semantics": {
-      "url": "https://link.springer.com/article/10.1007/s12469-024-00354-x",
-      "feed": "https://link.springer.com/article/10.1007/s12469-024-00354-x",
-      "terms": "Springer Nature publishes the abstract in Public Transport. https://link.springer.com/termsandconditions",
-      "headline": "The abstract reports accuracy on the original GTFS Semantics multiple-choice questions.",
+      "url": "https://arxiv.org/html/2308.02618v2#S3.SS2",
+      "feed": "https://arxiv.org/html/2308.02618v2",
+      "terms": "The authors report accuracy for GTFS Understanding in sections 3.1 and 3.2 of arXiv:2308.02618v2.",
+      "headline": "Zero-shot accuracy on 195 original questions and 780 variants. Each variant replaces one option with “None of these”.",
       "static": "paper",
-      "retrieved": "2026-12-13",
+      "retrieved": "2026-12-26",
       "rows": 0,
       "unmatched": [
         "GPT-3.5 Turbo (snapshot unspecified)",
         "GPT-4 (snapshot unspecified)"
-      ],
-      "failed": {
-        "date": "2026-12-22",
-        "error": "GTFS Semantics abstract changed"
-      }
+      ]
     },
     "gto-wizard-benchmark": {
       "url": "https://benchmark.gtowizard.com/",

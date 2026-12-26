@@ -105814,9 +105814,9 @@
     "released": "2026-08",
     "links": {
       "paper": "https://arxiv.org/abs/2609.01059",
-      "repo": "https://github.com/InkMind-AI/Dyn-3D",
-      "site": "https://inkmind-ai.github.io/Dyn-3D/",
-      "leaderboard": "https://inkmind-ai.github.io/Dyn-3D/",
+      "repo": "https://github.com/JiayuDing031020/Dyn-3D",
+      "site": "https://jiayuding031020.github.io/Dyn-3D/",
+      "leaderboard": "https://jiayuding031020.github.io/Dyn-3D/",
       "dataset": "https://huggingface.co/datasets/Lzdong/Dyn3D"
     },
     "access": "public",
@@ -105825,12 +105825,12 @@
     "confidence": "verified",
     "metric": "Overall accuracy",
     "evidence": [
-      "https://inkmind-ai.github.io/Dyn-3D/",
-      "https://github.com/InkMind-AI/Dyn-3D",
+      "https://jiayuding031020.github.io/Dyn-3D/",
+      "https://github.com/JiayuDing031020/Dyn-3D",
       "https://arxiv.org/abs/2609.01059"
     ],
     "added": "2026-11-24",
-    "note": "The Almanac records 10 overall scores from the published results. Only 2 include a value for “Uniform sampling”."
+    "note": "The main results use eight frames per video. Only the two TempoVista runs include uniform sampling results. The project also reports VSI-Bench separately."
   },
   {
     "id": "dyn-vqa",
@@ -151368,7 +151368,7 @@
       "dataset": "https://github.com/UTEL-UIUC/GTFS_LLM/blob/main/GTFS%20understanding.xlsx"
     },
     "access": "public",
-    "note": "University of Toronto researchers independently tested Llama 3 on the 195 questions, with and without access to the transit specification.",
+    "note": "The authors call the task GTFS Understanding in their preprint. Section 3.2 reports accuracy on all 975 questions, including 780 variants. University of Toronto researchers independently tested Llama 3 on the 195 questions, with and without access to the transit specification.",
     "unit": "%",
     "better": "higher",
     "confidence": "verified",
@@ -151377,9 +151377,12 @@
       "https://arxiv.org/html/2308.02618",
       "https://github.com/UTEL-UIUC/GTFS_LLM/tree/518ed9ca57084073755dc13b6977672978d3bb12",
       "https://github.com/UTEL-UIUC/GTFS_LLM/blob/main/GTFS%20understanding.xlsx",
-      "https://arxiv.org/html/2410.15016v1"
+      "https://arxiv.org/html/2410.15016v1",
+      "https://arxiv.org/html/2308.02618v2#S3.SS1",
+      "https://arxiv.org/html/2308.02618v2#S3.SS2"
     ],
-    "added": "2026-11-20"
+    "added": "2026-11-20",
+    "metric": "Zero-shot multiple-choice accuracy"
   },
   {
     "id": "gto-wizard-benchmark",

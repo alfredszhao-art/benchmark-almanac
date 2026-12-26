@@ -137,3 +137,29 @@ test('L-CiteEval carries Qwen’s first day across the reviewed article pin only
     assert.equal(newPosts(before, snap(changed), new Set()).rows.length, 1);
   }
 });
+
+test('GTFS changes the setting on the same two paper results without dating them as new runs', () => {
+  const id = 'gtfs-semantics', journal = 'https://link.springer.com/article/10.1007/s12469-024-00354-x';
+  const paper = 'https://arxiv.org/html/2308.02618v2';
+  const initial = 'Original multiple-choice options', corrected = 'Zero-shot, 975 questions including variants';
+  const old: Row[] = ['GPT-4', 'GPT-3.5 Turbo'].map((m, i) =>
+    [id, m + ' (snapshot unspecified)', initial, null, i ? 59.7 : 73.3, null, null, null]);
+  const next = old.map(r => r.with(2, corrected) as Row);
+  const view = (others: Row[], url = paper + '#S3.SS2', feed = paper) =>
+    snapshot({ boards: { [id]: { url, feed } }, rows: [], others }, []);
+  const a = view(old, journal, journal), b = view(next.toReversed());
+  assert.deepEqual(newPosts(a, b, new Set()).rows, []);
+  const entry = '~' + old[0][1];
+  const data = ledger([id, entry, initial, null, first]);
+  assert.deepEqual(updateLedger(data, a, b, today).rows, []);
+  assert.deepEqual(data.rows.slice(1), [[id, entry, corrected, null, first]]);
+  const key = rowKey(id, entry, corrected, null);
+  for (const changed of [
+    view(next, journal), view(next, paper + '#S3.SS2', paper + '0'), view([next[0]]),
+    view([...next, next[1]]), view([...next, old[0]]), view([next[0], [...next[1], { n: 1 }] as Row]),
+    ...[[1, 'GPT-3.5 Turbo'], [2, 'One-shot'], [3, 'agent'], [4, 58], [5, today], [6, 2]]
+      .map(([i, value]) => view([next[0], next[1].with(Number(i), value) as Row])),
+  ]) assert.ok(newPosts(a, changed, new Set()).rows.includes(key));
+  for (const prior of [view(old, journal, paper), view(old.slice(1), journal, journal), view([...old, old[1]], journal, journal)])
+    assert.ok(newPosts(prior, b, new Set()).rows.includes(key));
+});
