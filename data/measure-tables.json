@@ -505497,6 +505497,110 @@
           ]
         }
       ]
+    },
+    {
+      "key": "amazon-ergo-20261201",
+      "title": "Amazon’s DeepSWE comparison",
+      "source": "https://www.aboutamazon.com/amazon-ergo",
+      "locator": "December 1, 2026 launch comparison, public coding, DeepSWE pass@1 row.",
+      "retrieved": "2026-12-26",
+      "condition": "Amazon does not specify the DeepSWE version, harness or reasoning effort.",
+      "displayDecimals": 1,
+      "note": "Amazon ran these comparisons for the Ergo launch. The Ergo card reports its own result. Amazon lists closed-weight models for reference. * https://www.aboutamazon.com/amazon-ergo",
+      "columns": [
+        {
+          "name": "Pass@1",
+          "definition": "Share of attempts that solved the task, in percent.",
+          "unit": "%",
+          "better": "higher",
+          "kind": "score"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Kimi K3.1 Pro",
+          "values": [
+            77.9
+          ],
+          "model": "kimi-k3-1-pro"
+        },
+        {
+          "label": "GLM 5.3",
+          "values": [
+            69.5
+          ],
+          "model": "glm-5-3"
+        },
+        {
+          "label": "Mistral Large 4",
+          "values": [
+            59.1
+          ],
+          "model": "mistral-large-4"
+        },
+        {
+          "label": "Muse Spark Open",
+          "values": [
+            56.6
+          ],
+          "model": "muse-spark-open"
+        },
+        {
+          "label": "Beam",
+          "values": [
+            42.0
+          ]
+        },
+        {
+          "label": "Inkling 2 Small",
+          "values": [
+            67.3
+          ],
+          "model": "inkling-2-small"
+        },
+        {
+          "label": "Nemotron 3 Ultra",
+          "values": [
+            3.7
+          ],
+          "model": "nemotron-3-ultra"
+        },
+        {
+          "label": "Fable 5.2",
+          "values": [
+            75.2
+          ],
+          "model": "claude-fable-5-2"
+        },
+        {
+          "label": "Opus 5.5",
+          "values": [
+            71.3
+          ],
+          "model": "claude-opus-5-5"
+        },
+        {
+          "label": "GPT-6 Astra",
+          "values": [
+            71.2
+          ],
+          "model": "gpt-6-astra"
+        },
+        {
+          "label": "GPT-5.5",
+          "values": [
+            69.2
+          ],
+          "model": "gpt-5-5"
+        },
+        {
+          "label": "Opus 4.8",
+          "values": [
+            60.1
+          ],
+          "model": "claude-opus-4-8"
+        }
+      ]
     }
   ],
   "deepwater-agent-benchmark": [
@@ -1700431,6 +1700535,96 @@
       ],
       "displayDecimals": 1,
       "note": "The authors report a paired 95% interval from −0.5 to +8.6 percentage points for the change."
+    },
+    {
+      "key": "amazon-ergo-20261201",
+      "title": "Amazon’s Terminal-Bench 4.0 comparison",
+      "source": "https://www.aboutamazon.com/amazon-ergo",
+      "locator": "December 1, 2026 launch comparison, public coding, Terminal-Bench 4.0 pass@1 row.",
+      "retrieved": "2026-12-26",
+      "condition": "Amazon does not specify the harness, timeout or reasoning effort.",
+      "displayDecimals": 1,
+      "note": "Amazon ran these comparisons for the Ergo launch. The Ergo card reports its own result. This table excludes results from independent leaderboards. Amazon lists closed-weight models for reference. * https://www.aboutamazon.com/amazon-ergo",
+      "columns": [
+        {
+          "name": "Pass@1",
+          "definition": "Percentage of successful attempts on Terminal-Bench 4.0.",
+          "unit": "%",
+          "better": "higher",
+          "kind": "score"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Kimi K3.1 Pro",
+          "values": [
+            63.3
+          ],
+          "model": "kimi-k3-1-pro"
+        },
+        {
+          "label": "GLM 5.3",
+          "values": [
+            36.9
+          ],
+          "model": "glm-5-3"
+        },
+        {
+          "label": "Mistral Large 4",
+          "values": [
+            30.1
+          ],
+          "model": "mistral-large-4"
+        },
+        {
+          "label": "Muse Spark Open",
+          "values": [
+            5.1
+          ],
+          "model": "muse-spark-open"
+        },
+        {
+          "label": "Beam",
+          "values": [
+            4.5
+          ]
+        },
+        {
+          "label": "Inkling 2 Small",
+          "values": [
+            12.9
+          ],
+          "model": "inkling-2-small"
+        },
+        {
+          "label": "Nemotron 3 Ultra",
+          "values": [
+            0.0
+          ],
+          "model": "nemotron-3-ultra"
+        },
+        {
+          "label": "GPT-6 Astra",
+          "values": [
+            58.3
+          ],
+          "model": "gpt-6-astra"
+        },
+        {
+          "label": "GPT-5.5",
+          "values": [
+            13.1
+          ],
+          "model": "gpt-5-5"
+        },
+        {
+          "label": "Opus 4.8",
+          "values": [
+            20.8
+          ],
+          "model": "claude-opus-4-8"
+        }
+      ]
     }
   ],
   "terravis": [
@@ -2203665,6 +2203859,103 @@
         }
       ],
       "note": "Vals omits the cost for Beam 1.0. The table preserves both Ergo labels and the precision of the published token totals."
+    },
+    {
+      "key": "amazon-ergo-20261201",
+      "title": "Amazon’s Terminal-Bench Science 0.1 comparison",
+      "source": "https://www.aboutamazon.com/amazon-ergo",
+      "locator": "December 1, 2026 launch comparison, science and machine learning, Terminal-Bench Science 0.1 pass@1 row.",
+      "retrieved": "2026-12-26",
+      "condition": "Amazon reports version 0.1 without specifying the harness or reasoning effort.",
+      "displayDecimals": 1,
+      "note": "Amazon ran these comparisons for the Ergo launch. The Ergo card reports its own result. This table excludes results from independent leaderboards. Amazon lists closed-weight models for reference. * https://www.aboutamazon.com/amazon-ergo",
+      "columns": [
+        {
+          "name": "Pass@1",
+          "definition": "Percentage of successful attempts on Terminal-Bench Science 0.1.",
+          "unit": "%",
+          "better": "higher",
+          "kind": "score"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Kimi K3.1 Pro",
+          "values": [
+            35.7
+          ],
+          "model": "kimi-k3-1-pro"
+        },
+        {
+          "label": "Mistral Large 4",
+          "values": [
+            3.1
+          ],
+          "model": "mistral-large-4"
+        },
+        {
+          "label": "Muse Spark Open",
+          "values": [
+            1.0
+          ],
+          "model": "muse-spark-open"
+        },
+        {
+          "label": "Beam",
+          "values": [
+            1.0
+          ]
+        },
+        {
+          "label": "Inkling 2 Small",
+          "values": [
+            2.9
+          ],
+          "model": "inkling-2-small"
+        },
+        {
+          "label": "Nemotron 3 Ultra",
+          "values": [
+            0.2
+          ],
+          "model": "nemotron-3-ultra"
+        },
+        {
+          "label": "Fable 5.2",
+          "values": [
+            70.2
+          ],
+          "model": "claude-fable-5-2"
+        },
+        {
+          "label": "Opus 5.5",
+          "values": [
+            61.2
+          ],
+          "model": "claude-opus-5-5"
+        },
+        {
+          "label": "GPT-6 Astra",
+          "values": [
+            67.9
+          ],
+          "model": "gpt-6-astra"
+        },
+        {
+          "label": "GPT-5.5",
+          "values": [
+            6.3
+          ],
+          "model": "gpt-5-5"
+        },
+        {
+          "label": "Opus 4.8",
+          "values": [
+            9.0
+          ],
+          "model": "claude-opus-4-8"
+        }
+      ]
     }
   ],
   "swe-polybench-verified": [
@@ -2595394,6 +2595685,342 @@
             1930,
             1927
           ]
+        }
+      ]
+    }
+  ],
+  "frontierswe": [
+    {
+      "key": "amazon-ergo-20261201",
+      "title": "Amazon’s FrontierSWE v2 comparison",
+      "source": "https://www.aboutamazon.com/amazon-ergo",
+      "locator": "December 1, 2026 launch comparison, public coding, FrontierSWE v2 Score row.",
+      "retrieved": "2026-12-26",
+      "condition": "Amazon reports version 2 without specifying the harness, reasoning effort or trial count.",
+      "displayDecimals": 1,
+      "note": "Amazon ran these comparisons for the Ergo launch. The Ergo card reports its own result. This table excludes results from independent leaderboards. Amazon lists closed-weight models for reference. * https://www.aboutamazon.com/amazon-ergo",
+      "columns": [
+        {
+          "name": "Score",
+          "definition": "Amazon’s reported FrontierSWE v2 score in percent.",
+          "unit": "%",
+          "better": "higher",
+          "kind": "score"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Kimi K3.1 Pro",
+          "values": [
+            29.3
+          ],
+          "model": "kimi-k3-1-pro"
+        },
+        {
+          "label": "Mistral Large 4",
+          "values": [
+            15.8
+          ],
+          "model": "mistral-large-4"
+        },
+        {
+          "label": "Muse Spark Open",
+          "values": [
+            11.1
+          ],
+          "model": "muse-spark-open"
+        },
+        {
+          "label": "Beam",
+          "values": [
+            9.0
+          ]
+        },
+        {
+          "label": "Nemotron 3 Ultra",
+          "values": [
+            3.6
+          ],
+          "model": "nemotron-3-ultra"
+        },
+        {
+          "label": "GPT-5.5",
+          "values": [
+            9.3
+          ],
+          "model": "gpt-5-5"
+        },
+        {
+          "label": "Opus 4.8",
+          "values": [
+            31.2
+          ],
+          "model": "claude-opus-4-8"
+        }
+      ]
+    }
+  ],
+  "programbench": [
+    {
+      "key": "amazon-ergo-20261201",
+      "title": "Amazon’s ProgramBench comparison",
+      "source": "https://www.aboutamazon.com/amazon-ergo",
+      "locator": "December 1, 2026 launch comparison, public coding, ProgramBench Almost resolved row.",
+      "retrieved": "2026-12-26",
+      "condition": "Amazon reports the secondary metric Almost resolved. It does not specify the harness or reasoning effort.",
+      "displayDecimals": 1,
+      "note": "Amazon ran these comparisons for the Ergo launch. The Ergo card reports its own result. This table excludes results from independent leaderboards. Amazon lists closed-weight models for reference. * https://www.aboutamazon.com/amazon-ergo",
+      "columns": [
+        {
+          "name": "Almost resolved",
+          "definition": "Share of tasks that passed at least 95% of the tests.",
+          "unit": "%",
+          "better": "higher",
+          "kind": "score"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Kimi K3.1 Pro",
+          "values": [
+            24.1
+          ],
+          "model": "kimi-k3-1-pro"
+        },
+        {
+          "label": "GLM 5.3",
+          "values": [
+            14.8
+          ],
+          "model": "glm-5-3"
+        },
+        {
+          "label": "Mistral Large 4",
+          "values": [
+            12.7
+          ],
+          "model": "mistral-large-4"
+        },
+        {
+          "label": "Muse Spark Open",
+          "values": [
+            2.0
+          ],
+          "model": "muse-spark-open"
+        },
+        {
+          "label": "Beam",
+          "values": [
+            2.5
+          ]
+        },
+        {
+          "label": "Inkling 2 Small",
+          "values": [
+            12.2
+          ],
+          "model": "inkling-2-small"
+        },
+        {
+          "label": "Nemotron 3 Ultra",
+          "values": [
+            0.0
+          ],
+          "model": "nemotron-3-ultra"
+        },
+        {
+          "label": "Opus 5.5",
+          "values": [
+            68.8
+          ],
+          "model": "claude-opus-5-5"
+        },
+        {
+          "label": "GPT-6 Astra",
+          "values": [
+            54.8
+          ],
+          "model": "gpt-6-astra"
+        },
+        {
+          "label": "GPT-5.5",
+          "values": [
+            10.1
+          ],
+          "model": "gpt-5-5"
+        },
+        {
+          "label": "Opus 4.8",
+          "values": [
+            21.7
+          ],
+          "model": "claude-opus-4-8"
+        }
+      ]
+    }
+  ],
+  "frontier-ml": [
+    {
+      "key": "amazon-ergo-20261201",
+      "title": "Amazon’s FrontierML comparison",
+      "source": "https://www.aboutamazon.com/amazon-ergo",
+      "locator": "December 1, 2026 launch comparison, science and machine learning, FrontierML Score row.",
+      "retrieved": "2026-12-26",
+      "condition": "Amazon does not specify the spending limit, harness or reasoning effort.",
+      "displayDecimals": 1,
+      "note": "Amazon ran these comparisons for the Ergo launch. The Ergo card reports its own result. This table excludes results from independent leaderboards. Amazon lists closed-weight models for reference. * https://www.aboutamazon.com/amazon-ergo",
+      "columns": [
+        {
+          "name": "Score",
+          "definition": "Amazon’s reported FrontierML score, in points.",
+          "unit": "score",
+          "better": "higher",
+          "kind": "score"
+        }
+      ],
+      "rows": [
+        {
+          "label": "Mistral Large 4",
+          "values": [
+            12.7
+          ],
+          "model": "mistral-large-4"
+        },
+        {
+          "label": "Muse Spark Open",
+          "values": [
+            2.3
+          ],
+          "model": "muse-spark-open"
+        },
+        {
+          "label": "Beam",
+          "values": [
+            4.1
+          ]
+        },
+        {
+          "label": "Inkling 2 Small",
+          "values": [
+            8.8
+          ],
+          "model": "inkling-2-small"
+        },
+        {
+          "label": "Nemotron 3 Ultra",
+          "values": [
+            0.0
+          ],
+          "model": "nemotron-3-ultra"
+        },
+        {
+          "label": "Fable 5.2",
+          "values": [
+            53.5
+          ],
+          "model": "claude-fable-5-2"
+        },
+        {
+          "label": "Opus 5.5",
+          "values": [
+            57.5
+          ],
+          "model": "claude-opus-5-5"
+        },
+        {
+          "label": "GPT-6 Astra",
+          "values": [
+            42.9
+          ],
+          "model": "gpt-6-astra"
+        },
+        {
+          "label": "GPT-5.5",
+          "values": [
+            6.4
+          ],
+          "model": "gpt-5-5"
+        },
+        {
+          "label": "Opus 4.8",
+          "values": [
+            16.9
+          ],
+          "model": "claude-opus-4-8"
+        }
+      ]
+    }
+  ],
+  "fmr-bench-amazon": [
+    {
+      "key": "amazon-ergo-ai-swe-time-20261201",
+      "title": "AI SWE time per task",
+      "source": "https://www.aboutamazon.com/amazon-ergo",
+      "locator": "December 1, 2026 launch, FMR-Bench AI SWE speed and cost comparison, time per task.",
+      "retrieved": "2026-12-26",
+      "condition": "Amazon compares Ergo and Kimi K3.1 Pro on the AI SWE component of FMR-Bench.",
+      "descriptive": true,
+      "displayDecimals": 1,
+      "note": "Amazon reports averages per task. The chart gives no harness or reasoning effort. * https://www.aboutamazon.com/amazon-ergo",
+      "columns": [
+        {
+          "name": "Time per task*",
+          "unit": "minutes",
+          "definition": "Elapsed minutes per AI SWE task.",
+          "kind": "stat",
+          "better": null
+        }
+      ],
+      "rows": [
+        {
+          "label": "Ergo",
+          "values": [
+            14.3
+          ],
+          "model": "amazon-ergo"
+        },
+        {
+          "label": "Kimi K3.1 Pro",
+          "values": [
+            21.7
+          ],
+          "model": "kimi-k3-1-pro"
+        }
+      ]
+    },
+    {
+      "key": "amazon-ergo-ai-swe-cost-20261201",
+      "title": "AI SWE cost per task",
+      "source": "https://www.aboutamazon.com/amazon-ergo",
+      "locator": "December 1, 2026 launch, FMR-Bench AI SWE speed and cost comparison, cost per task.",
+      "retrieved": "2026-12-26",
+      "condition": "Amazon compares Ergo and Kimi K3.1 Pro on the AI SWE component of FMR-Bench.",
+      "descriptive": true,
+      "displayDecimals": 2,
+      "note": "Amazon reports averages per task. The chart gives no harness or reasoning effort. * https://www.aboutamazon.com/amazon-ergo",
+      "columns": [
+        {
+          "name": "Cost per task*",
+          "unit": "USD",
+          "definition": "Cost in US dollars per AI SWE task.",
+          "kind": "stat",
+          "better": null
+        }
+      ],
+      "rows": [
+        {
+          "label": "Ergo",
+          "values": [
+            1.41
+          ],
+          "model": "amazon-ergo"
+        },
+        {
+          "label": "Kimi K3.1 Pro",
+          "values": [
+            1.58
+          ],
+          "model": "kimi-k3-1-pro"
         }
       ]
     }
