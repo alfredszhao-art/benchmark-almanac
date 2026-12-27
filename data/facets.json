@@ -1,6 +1,6 @@
 {
   "note": "Each benchmark’s facet values, by benchmark id, from the codebook in data/facets-codebook.json. Tagged by Codex from each record and its sources (private/audits/facets-2026-11-19/), with a blind second tagger on a sample to measure agreement.",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "agreement": {
     "fraudbench-goal-lab": {
       "construct": "propensity",
@@ -152340,9 +152340,50 @@
         "real-use",
         "synthetic"
       ],
-      "refresh": "static",
-      "runner": "anyone",
+      "refresh": "versioned",
+      "runner": "host",
       "basis": "original"
+    },
+    "frontiervideo-v1": {
+      "construct": "capability",
+      "risk": [
+        "none"
+      ],
+      "propensity": [
+        "none"
+      ],
+      "subject": [
+        "1.2",
+        "6.4"
+      ],
+      "language": [
+        "en"
+      ],
+      "input": [
+        "text",
+        "video",
+        "image"
+      ],
+      "output": [
+        "code",
+        "video",
+        "action"
+      ],
+      "interaction": "agentic",
+      "environment": [
+        "terminal"
+      ],
+      "source": [
+        "experts",
+        "real-use",
+        "synthetic"
+      ],
+      "refresh": "versioned",
+      "runner": "host",
+      "basis": "version",
+      "basedOn": [
+        "frontiervideo"
+      ]
     },
     "frow": {
       "construct": "capability",

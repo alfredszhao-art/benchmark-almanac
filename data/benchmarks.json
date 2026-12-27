@@ -137328,7 +137328,7 @@
     "level": "expert",
     "scoring": "verified",
     "format": "agent-task",
-    "description": "Coding agents attempt the same 62 terminal tasks with each of five models. Verifiers check whether each attempt succeeds.",
+    "description": "Runta tests 22 agent harness configurations on 62 terminal tasks in Harbor. Verifiers check whether each attempt succeeds.",
     "org": "Runta",
     "released": "2026-11-17",
     "links": {
@@ -137337,7 +137337,7 @@
       "repo": "https://github.com/frontier-harness-eval/eval/tree/release/v1.1"
     },
     "access": "public",
-    "note": "Runta tests 22 harness configurations on 45 Terminal-Bench 2.1 tasks and 17 Terminal-Bench 4 tasks in Harbor. Each model gets four attempts per task. Each five-model average covers 1,240 attempts.",
+    "note": "The five Baseten models each get four attempts on 45 Terminal-Bench 2.1 tasks and 17 Terminal-Bench 4 tasks. Each pooled result covers 1,240 attempts. Runta reports DeepSeek V4.1 Flash 1214 separately with one attempt per task through MiniMax. Runta excludes one infrastructure failure from the Antigravity CLI result.",
     "better": "higher",
     "unit": "%",
     "metric": "Pass rate",
@@ -138027,8 +138027,8 @@
     "scoring": "verified",
     "format": "agent-task",
     "description": "Coding agents build editable video source projects and rendered outputs across 100 professional production tasks spanning visual recreation, footage editing, motion fusion, 3D camerawork, and script realization. Reconstruction tasks are verified automatically against object-level contracts, while script realization shots are scored by a vision-language judge.",
-    "org": "Hong Kong University of Science and Technology, Hong Kong University of Science and Technology(GuangZhou)",
-    "released": "2026-11",
+    "org": "Hong Kong University of Science and Technology and Hong Kong University of Science and Technology (Guangzhou)",
+    "released": "2026-11-27",
     "links": {
       "paper": "https://arxiv.org/abs/2611.39988",
       "repo": "https://github.com/FrontierVideo/FrontierVideo",
@@ -138036,8 +138036,8 @@
       "leaderboard": "https://frontiervideo.github.io/#leaderboard",
       "site": "https://frontiervideo.github.io/"
     },
-    "access": "public",
-    "note": "Paper evaluates 7 models. 241 GitHub stars. 23 Hugging Face upvotes.",
+    "access": "public+private-holdout",
+    "note": "The November preview covers seven systems. The authors later added MiniMax M4. The report requested high effort with search off, using Codex 0.166.0 for GPT-6.1 Sol and Claude Code 2.1.316 for the other six. Providers may handle effort differently. Figure 1 identifies DeepSeek Flash 1017. The combined GLM-5.3 row uses GLM 5.3 Flash for Script Realization. The public development set has 20 Harbor tasks.",
     "unit": "%",
     "better": "higher",
     "confidence": "verified",
@@ -138046,9 +138046,52 @@
       "https://github.com/FrontierVideo/FrontierVideo",
       "https://frontiervideo.github.io/#leaderboard",
       "https://frontiervideo.github.io/",
-      "https://huggingface.co/datasets/FrontierVideo/frontiervideo-media-public"
+      "https://huggingface.co/datasets/FrontierVideo/frontiervideo-media-public",
+      "https://github.com/FrontierVideo/FrontierVideo/blob/bf5e2e91201c952be743c51de87e7c6b32974af5/README.md",
+      "https://github.com/FrontierVideo/frontiervideo.github.io/blob/c380e8753b81d594590df8a42d364c4a69e1502a/assets/data/leaderboard/forms.json",
+      "https://github.com/FrontierVideo/frontiervideo.github.io/blob/c380e8753b81d594590df8a42d364c4a69e1502a/assets/data/plot-creation/scores.json"
     ],
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "family": "frontiervideo",
+    "version": "0.1",
+    "successor": "frontiervideo-v1",
+    "metric": "Overall score",
+    "envId": "harbor",
+    "gymScope": "built-on"
+  },
+  {
+    "id": "frontiervideo-v1",
+    "name": "FrontierVideo v1.0",
+    "category": "audio-video",
+    "subcategory": "video-generation",
+    "level": "everyday",
+    "scoring": "verified",
+    "format": "agent-task",
+    "family": "frontiervideo",
+    "version": "1.0",
+    "description": "Coding agents make editable videos across 100 tasks. The official edition changes the verifiers for reconstruction and the multimodal judge for Script Realization. Each of the five forms contributes 20% of the overall score.",
+    "org": "Hong Kong University of Science and Technology and Hong Kong University of Science and Technology (Guangzhou)",
+    "released": "2026-12-26",
+    "links": {
+      "site": "https://frontiervideo.github.io/",
+      "leaderboard": "https://frontiervideo.github.io/#leaderboard",
+      "repo": "https://github.com/FrontierVideo/FrontierVideo"
+    },
+    "access": "public+private-holdout",
+    "note": "Each system gets one six-hour attempt per task. Failed submissions score zero. The authors exclude evaluator faults from each form’s denominator. They disclose four of the 20 tasks in each form.",
+    "unit": "%",
+    "better": "higher",
+    "confidence": "verified",
+    "evidence": [
+      "https://frontiervideo.github.io/#leaderboard",
+      "https://frontiervideo.github.io/",
+      "https://github.com/FrontierVideo/frontiervideo.github.io/blob/c380e8753b81d594590df8a42d364c4a69e1502a/assets/data/leaderboard/forms-v1.json",
+      "https://github.com/FrontierVideo/frontiervideo.github.io/blob/c380e8753b81d594590df8a42d364c4a69e1502a/assets/data/plot-creation/scores-v1.json",
+      "https://github.com/FrontierVideo/frontiervideo.github.io/commit/d57a6879764292c955d12ed4af331943553e4e83",
+      "https://github.com/FrontierVideo/FrontierVideo"
+    ],
+    "added": "2026-12-27",
+    "metric": "Overall score"
   },
   {
     "id": "frow",

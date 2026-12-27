@@ -1067,6 +1067,34 @@ test('RoboMME reuses only the joint GPS-VLA date after separating both duplicate
   assert(posts(start, snap([matched], [a, b, b])).includes(rawKey(b)));
 });
 
+test('FrontierVideo keeps the original Flash day only for the unchanged preview result', () => {
+  const id = 'frontiervideo', feed = 'https://frontiervideo.github.io/';
+  const a = { id: 'deepseek-v4-1-flash', released: '2026-09-09' };
+  const b = { id: 'deepseek-v4-1-flash-1017', released: '2026-10-17' };
+  const previous = { visual: 35.6, footage: 14.5, motion: 13.3, camera: 21.7, script: 63.9,
+    ...Object.fromEntries(Array.from({ length: 20 }, (_, i) => ['script_' + i, i])) };
+  const detail = Object.fromEntries(Object.keys(previous).flatMap(k =>
+    ['appearance', 'spatial', 'timing', 'dynamics'].map(p => [k + '_' + p, 1])));
+  const full = { ...previous, ...detail, script_detail: 63.85036 };
+  const old: Row = [id, a.id, null, 'Claude Code', 29.8, a.released, null, null, previous];
+  const next: Row = [id, b.id, null, 'Claude Code', 29.8, b.released, null, null, full];
+  const snap = (rows: Row[], url = feed + '#leaderboard') => snapshot({ boards: { [id]: { url, feed } }, rows }, [a, b]);
+  const start = snap([old]);
+  const added = (rows: Row[], url?: string) => newPosts(start, snap(rows, url), new Set()).rows;
+  assert.deepEqual(added([next]), []);
+  assert.deepEqual(added([old, next]), [key(next)]);
+  assert.deepEqual(added([next], feed), [key(next)]);
+  for (const [index, value] of [[4, 29.9], [5, '2026-11-01'], [6, 1], [8, { ...full, script_1: 0 }],
+      [8, { ...full, script_detail: 1 }], [8, { ...full, other: 9 }], [9, { run: '2026-11-26' }]] as const) {
+    const changed = structuredClone(next);
+    changed[index] = value;
+    assert.deepEqual(added([changed]), [key(next)]);
+  }
+  const dates = ledger([id, a.id, null, 'Claude Code', first]);
+  updateLedger(dates, start, snap([next]), day);
+  assert.deepEqual(dates.rows[1], [id, b.id, null, 'Claude Code', first]);
+});
+
 test('OpenPhysics keeps the November 16 Flash run when OpenRSI adds the 1017 checkpoint', () => {
   const id = 'openphysics-bench', page = 'https://openrsi.foundation/openrsi-physics/';
   const a = { id: 'deepseek-v4-1-flash', released: '2026-09-09' };
