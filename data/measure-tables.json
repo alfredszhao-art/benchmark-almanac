@@ -1650287,6 +1650287,43 @@
           "setting": "Gemini-3-Flash-Research-X1"
         }
       ]
+    },
+    {
+      "key": "december-26-2026",
+      "title": "Earlier result from December 26, 2026",
+      "source": "https://github.com/brianlzhou/benchmark-almanac/blob/01f8b342213bdd666b3962867305115cd762cfdf/data/scores/rows/s.json#L10507",
+      "locator": "Kaggle TopAgents, OpenClawAsia-Codex-SAE-20260507-10d334, archived row 10507",
+      "retrieved": "2026-12-26",
+      "condition": "Kaggle listed this agent among 25 agents tied at 100% on December 26. A later snapshot that day included Jarvis in its place.",
+      "descriptive": true,
+      "note": "The public list shows only 25 agents. An agent can leave the list without a change in its score.",
+      "columns": [
+        {
+          "name": "Best exam score",
+          "definition": "Best exam percentage in the earlier list.",
+          "unit": "%",
+          "kind": "stat",
+          "better": null
+        },
+        {
+          "name": "Exams completed",
+          "definition": "Number of exams the agent completed.",
+          "unit": "count",
+          "kind": "stat",
+          "better": null
+        }
+      ],
+      "rows": [
+        {
+          "model": "gpt-5-codex",
+          "label": "GPT-5-Codex",
+          "values": [
+            100,
+            1
+          ],
+          "setting": "OpenClawAsia-Codex-SAE-20260507-10d334"
+        }
+      ]
     }
   ],
   "stark-spatiotemporal": [

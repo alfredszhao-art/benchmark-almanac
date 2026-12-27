@@ -161,6 +161,9 @@
     "logickor": {
       "mistralai/mistral-7b-instruct-v0.3": "mistral-7b-instruct-v0-3"
     },
+    "mermaidseqbench": {
+      "Qwen 2.5-3B-Instruct": "qwen2-5-3b-instruct"
+    },
     "mhpp": {
       "Mistral 7B v03": "mistral-7b-instruct-v0-3"
     },
@@ -202,11 +205,17 @@
     "new-measure-open-weight-index-2026-12-16": {
       "Aion-1.0-2.3B": "aion-1-0-instruct-2-3b"
     },
+    "nphardeval": {
+      "mosaicml/mpt-30b-instruct": "mpt-30b-instruct"
+    },
     "omni-interactscope-explicit-request": {
       "Qwen3-VL": "qwen3-vl-8b-instruct"
     },
     "omnigaia": {
       "Qwen-3-Omni 30B": "qwen3-omni-30b-a3b-thinking"
+    },
+    "open-llm-leaderboard-v1": {
+      "mosaicml/mpt-30b-instruct": "mpt-30b-instruct"
     },
     "open-universal-arabic-asr-leaderboard": {
       "omnilingual-asr/omniASR_CTC_300M": "omniasr-ctc-300m",
@@ -315,6 +324,9 @@
     },
     "vntl-leaderboard": {
       "mistralai/mistral-7b-instruct-v0.3": "mistral-7b-instruct-v0-3"
+    },
+    "when2call": {
+      "Qwen 2.5 3B Instruct": "qwen2-5-3b-instruct"
     }
   }
 }

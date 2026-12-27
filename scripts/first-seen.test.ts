@@ -697,6 +697,41 @@ test('a blend keeps the same participants in order when its primary model resolv
   assert.deepEqual(posts(start, view([b, b], [], src, models)), [key(b)]);
 });
 
+test('CUET_clashing keeps its submission date when only Qwen gains a catalog ID', () => {
+  const id = 'mwahaha', model = 'qwen2-5-3b-instruct', name = 'Qwen2.5-3B-Instruct';
+  const other = '~Salamandra-2B-Instruct', team = 'CUET_clashing', released = '2024-09-19';
+  const site = 'https://pln-fing-udelar.github.io/semeval-2026-humor-gen/';
+  const src = { url: site + 'results.html', feed: site + 'scores/a-en.json' };
+  const catalog = [{ id: model, name, released }];
+  const a: Row = [id, name, null, team, 871.39, null, null, null, { 'a-en': 966.49 },
+    { submitter: team, models: ['~' + name, other] }];
+  const b: Row = [id, model, null, team, 871.39, released, null, null, { 'a-en': 966.49 },
+    { submitter: team, models: [model, other] }];
+  const start = view([], [a], src, catalog);
+  const end = view([b], [], src, catalog);
+  const state = ledger([id, '~' + name, null, team, first]);
+  assert.deepEqual(updateLedger(state, start, end, day).rows, []);
+  assert.deepEqual(state.rows.at(-1), [id, model, null, team, first]);
+  assert.deepEqual(posts(start, end), []);
+  const changes: [number, unknown][] = [
+    [3, 'other team'], [4, 871.4], [5, day], [8, { 'a-en': 950 }],
+    [9, { submitter: team, models: [other, model] }],
+    [9, { submitter: team, models: [model] }],
+    [9, { submitter: team, models: [model, '~Other'] }],
+    [9, { submitter: 'other team', models: [model, other] }],
+  ];
+  for (const [index, value] of changes) {
+    const row = structuredClone(b);
+    row[index] = value;
+    assert.deepEqual(posts(start, view([row], [], src, catalog)), [key(row)]);
+  }
+  for (const details of [{ ...src, feed: 'other' }, { ...src, url: 'other' }]) {
+    assert.deepEqual(posts(view([], [a], details, catalog), view([b], [], details, catalog)), [key(b)]);
+  }
+  assert.deepEqual(posts(view([], [a, a], src, catalog), end), [key(b)]);
+  assert.deepEqual(posts(start, view([b, b], [], src, catalog)), [key(b)]);
+});
+
 test('a stored participant rematch preserves order and requires distinct catalog members', () => {
   const ids = new Set(['learner', 'player']);
   const rematch = (list: string[]) => rematchedParticipants(list, 'Learner', 'learner', ids);
