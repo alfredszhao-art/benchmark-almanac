@@ -1,88 +1,40 @@
-// FrontierVideo: official leaderboard table on frontiervideo.github.io/#leaderboard.
-import type { Leaderboard, LeaderboardRow } from './types.ts';
-import { fetchText } from '../lib/util.ts';
-import { num, tables, text } from '../lib/html.ts';
-import { guardSnapshot } from '../lib/boards/lb-w3-weba-util.ts';
+// FrontierVideo v0.1 Preview Archive. Figure 1 and forms.json identify
+// the 29.8 result as the October DeepSeek checkpoint. The combined table
+// calls its GLM row GLM-5.3, but credits the Flash run for the Script form.
+import { videoBoard, type Edition } from '../lib/boards/frontiervideo.ts';
 
-const URL = 'https://frontiervideo.github.io/#leaderboard';
-const FEED = 'https://frontiervideo.github.io/';
+const systems: Edition['systems'] = new Map([
+  ['Claude Opus 5.5', ['claude-opus-5-5-cc', 'claude-opus', 'Claude Code', 'claude-opus-5-5']],
+  ['GPT-6.1 Sol', ['azure.gpt-6.1-sol', 'gpt', 'Codex', 'gpt-6-1-sol']],
+  ['MiniMax M4', ['minimax-m4', 'minimax', 'Claude Code', 'minimax-m4']],
+  ['DeepSeek V4.1 Flash', ['deepseek-flash', 'deepseek', 'Claude Code', 'deepseek-v4-1-flash-1017']],
+  ['MiMo V2.6 Pro', ['mimo-v2.6-pro', 'mimo', 'Claude Code', 'mimo-v2-6-pro']],
+  ['Kimi K3', ['kimi-k3', 'kimi-k3', 'Claude Code', 'kimi-k3']],
+  ['GLM-5.3', ['glm-5.3-flash', 'glm', 'Claude Code', 'glm-5-3']],
+  ['Step 5 Preview', ['step-5', 'step', 'Claude Code', 'step-5-preview']],
+]);
 
-const board: Leaderboard = {
-  benchmark: 'frontiervideo',
-  url: URL,
-  feed: FEED,
-  harnesses: 'system',
-  terms: 'Public leaderboard published by the FrontierVideo authors on GitHub Pages. Retain attribution and follow upstream repository terms.',
-  parts: {
-    visual: { name: 'Visual recreation', group: 'Form' },
-    footage: { name: 'Footage editing', group: 'Form' },
-    motion: { name: 'Motion fusion', group: 'Form' },
-    camera: { name: '3D camerawork', group: 'Form' },
-    script: { name: 'Script realization', group: 'Form' },
-  },
-  async fetch() {
-    const html = await fetchText(FEED);
-    const ts = tables(html);
-    const t = ts.find((tbl) => tbl[0]?.some((c) => /^Visual$/i.test(c.text)) && tbl[0]?.some((c) => /^Footage$/i.test(c.text)));
-    if (!t) throw new Error('FrontierVideo: overall leaderboard table not found');
+const tasks = [
+  'Moon Missing a Corner',
+  'Sweet Tooth',
+  'LLM Progression',
+  'Cat & Coffee',
+  'CLAUDE · Motion Loop',
+  'THIS IS MATH',
+  'CLAUDE · Graphic Reel',
+  'ABYSSAL',
+  'Scarf Bird',
+  'CLAUDE · Six Chapters',
+  'The Heat of 2026',
+  'Full Circle',
+  'Training Ground Spell Showcase',
+  'I Make Things Move',
+  'A Light Left On',
+  'Murmuration',
+  'Sahi Single-Screen Trading',
+  'Before paying, take a clear look at the offer letter',
+  '10 Illusions',
+  'AI IN PUBLIC Motion Promo Reel',
+];
 
-    // The Script Realization table is transposed. Its model order differs from
-    // the main board. A label must name one column and one leaderboard entry.
-    const tasks = ts.find((tbl) => tbl[0]?.[0]?.text === 'Task' && tbl[0]?.some((c) => c.text === 'Step 5 Preview'));
-    if (!tasks) throw new Error('FrontierVideo: Script Realization tasks missing');
-    const columns = tasks[0].map((c) => c.text);
-    if (new Set(columns).size !== columns.length) throw new Error('FrontierVideo: ambiguous task column');
-    const seen = new Set<string>();
-    const taskKeys = new Set<string>();
-    const slices = tasks.slice(1).map((cells) => {
-      const name = cells[0].text;
-      const key = 'script_' + name.toLowerCase().replace(/[^a-z0-9]+/g, '_');
-      if (!name || taskKeys.has(key) || cells.length !== columns.length) throw new Error('FrontierVideo: invalid task ' + name);
-      taskKeys.add(key);
-      return { key, name, cells };
-    });
-    board.parts = {
-      ...board.parts,
-      ...Object.fromEntries(slices.map(({ key, name }) => [key, { name, unit: 'score', group: 'Script Realization tasks' }])),
-    };
-    const keys = ['visual', 'footage', 'motion', 'camera', 'script'] as const;
-    const rows: LeaderboardRow[] = [];
-    for (const r of t.slice(1)) {
-      if (r.length < 7) continue;
-      const cellHtml = r[0].html;
-      const nameMatch = cellHtml.match(/<span[^>]*class="plot-model-name"[^>]*>([\s\S]*?)<\/span>\s*<span[^>]*class="plot-harness"/i);
-      const rawName = text((nameMatch?.[1] ?? r[0].text).replace(/<span[^>]*class="sr-only"[^>]*>[\s\S]*?<\/span>/gi, ''));
-      const harnessMatch = cellHtml.match(/<span[^>]*class="plot-harness"[^>]*>[\s\S]*?<span>([\s\S]*?)<\/span>/i);
-      const harness = harnessMatch ? text(harnessMatch[1]) : undefined;
-      const overall = num(r[1].text);
-      if (!rawName || overall === undefined) continue;
-      const metrics: Record<string, number> = {};
-      const column = columns.indexOf(rawName);
-      if (column > 0) {
-        if (seen.has(rawName)) throw new Error('FrontierVideo: ambiguous harness for ' + rawName);
-        seen.add(rawName);
-        for (const { key, cells } of slices) {
-          const value = cells[column].text;
-          if (!/^\d+(?:\.\d+)?$/.test(value) || Number(value) > 100)
-            throw new Error('FrontierVideo: invalid script task score for ' + rawName + ' / ' + key);
-          metrics[key] = Number(value);
-        }
-      }
-      for (let i = 0; i < keys.length; i++) {
-        const v = num(r[2 + i]?.text);
-        if (v !== undefined) metrics[keys[i]] = v;
-      }
-      rows.push({
-        model: guardSnapshot(rawName),
-        ...(harness ? { harness } : {}),
-        score: overall,
-        metrics,
-      });
-    }
-    if (seen.size !== columns.length - 1) throw new Error('FrontierVideo: unmatched task header');
-    if (!rows.length) throw new Error('FrontierVideo: no valid rows');
-    return rows;
-  },
-};
-
-export default board;
+export default videoBoard({ version: 'v0.1', systems, tasks });

@@ -20396,6 +20396,11 @@
       "via": "arXiv full-abstract scan, HF Daily Papers, alphaXiv"
     },
     {
+      "id": "frontiervideo-v1",
+      "date": "2026-12-27",
+      "via": "The authors added an official leaderboard with updated verifiers and retained the November preview as a separate archive."
+    },
+    {
       "id": "frow",
       "date": "2026-12-10",
       "via": "arXiv full-abstract scan"

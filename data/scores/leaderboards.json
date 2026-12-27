@@ -292813,9 +292813,9 @@
       "url": "https://frontierharness.org/leaderboard/v1.1/",
       "feed": "https://frontierharness.org/api/live",
       "terms": "Runta publishes the completed trials and the scoring rules on its public leaderboard.",
-      "headline": "Each model and harness ran four attempts per task. The five-model averages combine 1,240 attempts each. Runta counts flagged attempts as failures.",
-      "retrieved": "2026-12-26",
-      "rows": 110,
+      "headline": "The five Baseten models ran four attempts per task. Each pooled result covers 1,240 attempts. DeepSeek-V4.1-Flash-1214 ran separately on MiniMax with one attempt per task. Runta counts flagged attempts as failures and excludes infrastructure errors.",
+      "retrieved": "2026-12-27",
+      "rows": 132,
       "unmatched": [
         "Five-model average"
       ],
@@ -292833,7 +292833,7 @@
           "unit": "%",
           "better": "higher"
         },
-        "note": "Runta averages the priced attempts for each task, then gives all 62 tasks equal weight."
+        "note": "Runta averages the priced attempts for each task, then weights the scored tasks equally."
       },
       "harnesses": "system",
       "parts": {
@@ -293096,6 +293096,11 @@
           "name": "Scored attempts",
           "unit": "count"
         },
+        "infrastructure": {
+          "name": "Infrastructure failures",
+          "unit": "count",
+          "note": "Runta excludes these attempts from the pass rate."
+        },
         "priced": {
           "name": "Attempts with a reported cost",
           "unit": "count"
@@ -293130,10 +293135,6 @@
           "unit": "count",
           "better": "lower"
         }
-      },
-      "failed": {
-        "date": "2026-12-26",
-        "error": "FrontierHarness 1.1: model setup changed"
       }
     },
     "frontiermath": {
@@ -293719,7 +293720,8 @@
       "url": "https://frontiervideo.github.io/#leaderboard",
       "feed": "https://frontiervideo.github.io/",
       "terms": "Public leaderboard published by the FrontierVideo authors on GitHub Pages. Retain attribution and follow upstream repository terms.",
-      "retrieved": "2026-12-26",
+      "headline": "The November preview contains seven systems from the technical report and a later MiniMax M4 result.",
+      "retrieved": "2026-12-27",
       "rows": 8,
       "unmatched": [],
       "harnesses": "system",
@@ -293843,11 +293845,768 @@
           "name": "AI IN PUBLIC Motion Promo Reel",
           "unit": "score",
           "group": "Script Realization tasks"
+        },
+        "script_detail": {
+          "name": "Overall (detail table)",
+          "unit": "score",
+          "group": "Script realization",
+          "note": "The archive rounds each form to one decimal. The Script study publishes the underlying score."
+        },
+        "visual_appearance": {
+          "name": "Appearance",
+          "unit": "score",
+          "group": "Visual recreation"
+        },
+        "visual_spatial": {
+          "name": "Spatial",
+          "unit": "score",
+          "group": "Visual recreation"
+        },
+        "visual_timing": {
+          "name": "Timing",
+          "unit": "score",
+          "group": "Visual recreation"
+        },
+        "visual_dynamics": {
+          "name": "Dynamics",
+          "unit": "score",
+          "group": "Visual recreation"
+        },
+        "footage_appearance": {
+          "name": "Appearance",
+          "unit": "score",
+          "group": "Footage editing"
+        },
+        "footage_spatial": {
+          "name": "Spatial",
+          "unit": "score",
+          "group": "Footage editing"
+        },
+        "footage_timing": {
+          "name": "Timing",
+          "unit": "score",
+          "group": "Footage editing"
+        },
+        "footage_dynamics": {
+          "name": "Dynamics",
+          "unit": "score",
+          "group": "Footage editing"
+        },
+        "motion_appearance": {
+          "name": "Appearance",
+          "unit": "score",
+          "group": "Motion fusion"
+        },
+        "motion_spatial": {
+          "name": "Spatial",
+          "unit": "score",
+          "group": "Motion fusion"
+        },
+        "motion_timing": {
+          "name": "Timing",
+          "unit": "score",
+          "group": "Motion fusion"
+        },
+        "motion_dynamics": {
+          "name": "Dynamics",
+          "unit": "score",
+          "group": "Motion fusion"
+        },
+        "camera_appearance": {
+          "name": "Appearance",
+          "unit": "score",
+          "group": "3D camerawork"
+        },
+        "camera_spatial": {
+          "name": "Spatial",
+          "unit": "score",
+          "group": "3D camerawork"
+        },
+        "camera_timing": {
+          "name": "Timing",
+          "unit": "score",
+          "group": "3D camerawork"
+        },
+        "camera_dynamics": {
+          "name": "Dynamics",
+          "unit": "score",
+          "group": "3D camerawork"
+        },
+        "script_appearance": {
+          "name": "Appearance",
+          "unit": "score",
+          "group": "Script realization"
+        },
+        "script_spatial": {
+          "name": "Spatial",
+          "unit": "score",
+          "group": "Script realization"
+        },
+        "script_timing": {
+          "name": "Timing",
+          "unit": "score",
+          "group": "Script realization"
+        },
+        "script_dynamics": {
+          "name": "Dynamics",
+          "unit": "score",
+          "group": "Script realization"
+        },
+        "script_moon_missing_a_corner_appearance": {
+          "name": "Appearance",
+          "unit": "score",
+          "group": "Moon Missing a Corner"
+        },
+        "script_moon_missing_a_corner_spatial": {
+          "name": "Spatial",
+          "unit": "score",
+          "group": "Moon Missing a Corner"
+        },
+        "script_moon_missing_a_corner_timing": {
+          "name": "Timing",
+          "unit": "score",
+          "group": "Moon Missing a Corner"
+        },
+        "script_moon_missing_a_corner_dynamics": {
+          "name": "Dynamics",
+          "unit": "score",
+          "group": "Moon Missing a Corner"
+        },
+        "script_sweet_tooth_appearance": {
+          "name": "Appearance",
+          "unit": "score",
+          "group": "Sweet Tooth"
+        },
+        "script_sweet_tooth_spatial": {
+          "name": "Spatial",
+          "unit": "score",
+          "group": "Sweet Tooth"
+        },
+        "script_sweet_tooth_timing": {
+          "name": "Timing",
+          "unit": "score",
+          "group": "Sweet Tooth"
+        },
+        "script_sweet_tooth_dynamics": {
+          "name": "Dynamics",
+          "unit": "score",
+          "group": "Sweet Tooth"
+        },
+        "script_llm_progression_appearance": {
+          "name": "Appearance",
+          "unit": "score",
+          "group": "LLM Progression"
+        },
+        "script_llm_progression_spatial": {
+          "name": "Spatial",
+          "unit": "score",
+          "group": "LLM Progression"
+        },
+        "script_llm_progression_timing": {
+          "name": "Timing",
+          "unit": "score",
+          "group": "LLM Progression"
+        },
+        "script_llm_progression_dynamics": {
+          "name": "Dynamics",
+          "unit": "score",
+          "group": "LLM Progression"
+        },
+        "script_cat_coffee_appearance": {
+          "name": "Appearance",
+          "unit": "score",
+          "group": "Cat & Coffee"
+        },
+        "script_cat_coffee_spatial": {
+          "name": "Spatial",
+          "unit": "score",
+          "group": "Cat & Coffee"
+        },
+        "script_cat_coffee_timing": {
+          "name": "Timing",
+          "unit": "score",
+          "group": "Cat & Coffee"
+        },
+        "script_cat_coffee_dynamics": {
+          "name": "Dynamics",
+          "unit": "score",
+          "group": "Cat & Coffee"
+        },
+        "script_claude_motion_loop_appearance": {
+          "name": "Appearance",
+          "unit": "score",
+          "group": "CLAUDE · Motion Loop"
+        },
+        "script_claude_motion_loop_spatial": {
+          "name": "Spatial",
+          "unit": "score",
+          "group": "CLAUDE · Motion Loop"
+        },
+        "script_claude_motion_loop_timing": {
+          "name": "Timing",
+          "unit": "score",
+          "group": "CLAUDE · Motion Loop"
+        },
+        "script_claude_motion_loop_dynamics": {
+          "name": "Dynamics",
+          "unit": "score",
+          "group": "CLAUDE · Motion Loop"
+        },
+        "script_this_is_math_appearance": {
+          "name": "Appearance",
+          "unit": "score",
+          "group": "THIS IS MATH"
+        },
+        "script_this_is_math_spatial": {
+          "name": "Spatial",
+          "unit": "score",
+          "group": "THIS IS MATH"
+        },
+        "script_this_is_math_timing": {
+          "name": "Timing",
+          "unit": "score",
+          "group": "THIS IS MATH"
+        },
+        "script_this_is_math_dynamics": {
+          "name": "Dynamics",
+          "unit": "score",
+          "group": "THIS IS MATH"
+        },
+        "script_claude_graphic_reel_appearance": {
+          "name": "Appearance",
+          "unit": "score",
+          "group": "CLAUDE · Graphic Reel"
+        },
+        "script_claude_graphic_reel_spatial": {
+          "name": "Spatial",
+          "unit": "score",
+          "group": "CLAUDE · Graphic Reel"
+        },
+        "script_claude_graphic_reel_timing": {
+          "name": "Timing",
+          "unit": "score",
+          "group": "CLAUDE · Graphic Reel"
+        },
+        "script_claude_graphic_reel_dynamics": {
+          "name": "Dynamics",
+          "unit": "score",
+          "group": "CLAUDE · Graphic Reel"
+        },
+        "script_abyssal_appearance": {
+          "name": "Appearance",
+          "unit": "score",
+          "group": "ABYSSAL"
+        },
+        "script_abyssal_spatial": {
+          "name": "Spatial",
+          "unit": "score",
+          "group": "ABYSSAL"
+        },
+        "script_abyssal_timing": {
+          "name": "Timing",
+          "unit": "score",
+          "group": "ABYSSAL"
+        },
+        "script_abyssal_dynamics": {
+          "name": "Dynamics",
+          "unit": "score",
+          "group": "ABYSSAL"
+        },
+        "script_scarf_bird_appearance": {
+          "name": "Appearance",
+          "unit": "score",
+          "group": "Scarf Bird"
+        },
+        "script_scarf_bird_spatial": {
+          "name": "Spatial",
+          "unit": "score",
+          "group": "Scarf Bird"
+        },
+        "script_scarf_bird_timing": {
+          "name": "Timing",
+          "unit": "score",
+          "group": "Scarf Bird"
+        },
+        "script_scarf_bird_dynamics": {
+          "name": "Dynamics",
+          "unit": "score",
+          "group": "Scarf Bird"
+        },
+        "script_claude_six_chapters_appearance": {
+          "name": "Appearance",
+          "unit": "score",
+          "group": "CLAUDE · Six Chapters"
+        },
+        "script_claude_six_chapters_spatial": {
+          "name": "Spatial",
+          "unit": "score",
+          "group": "CLAUDE · Six Chapters"
+        },
+        "script_claude_six_chapters_timing": {
+          "name": "Timing",
+          "unit": "score",
+          "group": "CLAUDE · Six Chapters"
+        },
+        "script_claude_six_chapters_dynamics": {
+          "name": "Dynamics",
+          "unit": "score",
+          "group": "CLAUDE · Six Chapters"
+        },
+        "script_the_heat_of_2026_appearance": {
+          "name": "Appearance",
+          "unit": "score",
+          "group": "The Heat of 2026"
+        },
+        "script_the_heat_of_2026_spatial": {
+          "name": "Spatial",
+          "unit": "score",
+          "group": "The Heat of 2026"
+        },
+        "script_the_heat_of_2026_timing": {
+          "name": "Timing",
+          "unit": "score",
+          "group": "The Heat of 2026"
+        },
+        "script_the_heat_of_2026_dynamics": {
+          "name": "Dynamics",
+          "unit": "score",
+          "group": "The Heat of 2026"
+        },
+        "script_full_circle_appearance": {
+          "name": "Appearance",
+          "unit": "score",
+          "group": "Full Circle"
+        },
+        "script_full_circle_spatial": {
+          "name": "Spatial",
+          "unit": "score",
+          "group": "Full Circle"
+        },
+        "script_full_circle_timing": {
+          "name": "Timing",
+          "unit": "score",
+          "group": "Full Circle"
+        },
+        "script_full_circle_dynamics": {
+          "name": "Dynamics",
+          "unit": "score",
+          "group": "Full Circle"
+        },
+        "script_training_ground_spell_showcase_appearance": {
+          "name": "Appearance",
+          "unit": "score",
+          "group": "Training Ground Spell Showcase"
+        },
+        "script_training_ground_spell_showcase_spatial": {
+          "name": "Spatial",
+          "unit": "score",
+          "group": "Training Ground Spell Showcase"
+        },
+        "script_training_ground_spell_showcase_timing": {
+          "name": "Timing",
+          "unit": "score",
+          "group": "Training Ground Spell Showcase"
+        },
+        "script_training_ground_spell_showcase_dynamics": {
+          "name": "Dynamics",
+          "unit": "score",
+          "group": "Training Ground Spell Showcase"
+        },
+        "script_i_make_things_move_appearance": {
+          "name": "Appearance",
+          "unit": "score",
+          "group": "I Make Things Move"
+        },
+        "script_i_make_things_move_spatial": {
+          "name": "Spatial",
+          "unit": "score",
+          "group": "I Make Things Move"
+        },
+        "script_i_make_things_move_timing": {
+          "name": "Timing",
+          "unit": "score",
+          "group": "I Make Things Move"
+        },
+        "script_i_make_things_move_dynamics": {
+          "name": "Dynamics",
+          "unit": "score",
+          "group": "I Make Things Move"
+        },
+        "script_a_light_left_on_appearance": {
+          "name": "Appearance",
+          "unit": "score",
+          "group": "A Light Left On"
+        },
+        "script_a_light_left_on_spatial": {
+          "name": "Spatial",
+          "unit": "score",
+          "group": "A Light Left On"
+        },
+        "script_a_light_left_on_timing": {
+          "name": "Timing",
+          "unit": "score",
+          "group": "A Light Left On"
+        },
+        "script_a_light_left_on_dynamics": {
+          "name": "Dynamics",
+          "unit": "score",
+          "group": "A Light Left On"
+        },
+        "script_murmuration_appearance": {
+          "name": "Appearance",
+          "unit": "score",
+          "group": "Murmuration"
+        },
+        "script_murmuration_spatial": {
+          "name": "Spatial",
+          "unit": "score",
+          "group": "Murmuration"
+        },
+        "script_murmuration_timing": {
+          "name": "Timing",
+          "unit": "score",
+          "group": "Murmuration"
+        },
+        "script_murmuration_dynamics": {
+          "name": "Dynamics",
+          "unit": "score",
+          "group": "Murmuration"
+        },
+        "script_sahi_single_screen_trading_appearance": {
+          "name": "Appearance",
+          "unit": "score",
+          "group": "Sahi Single-Screen Trading"
+        },
+        "script_sahi_single_screen_trading_spatial": {
+          "name": "Spatial",
+          "unit": "score",
+          "group": "Sahi Single-Screen Trading"
+        },
+        "script_sahi_single_screen_trading_timing": {
+          "name": "Timing",
+          "unit": "score",
+          "group": "Sahi Single-Screen Trading"
+        },
+        "script_sahi_single_screen_trading_dynamics": {
+          "name": "Dynamics",
+          "unit": "score",
+          "group": "Sahi Single-Screen Trading"
+        },
+        "script_before_paying_take_a_clear_look_at_the_offer_letter_appearance": {
+          "name": "Appearance",
+          "unit": "score",
+          "group": "Before paying, take a clear look at the offer letter"
+        },
+        "script_before_paying_take_a_clear_look_at_the_offer_letter_spatial": {
+          "name": "Spatial",
+          "unit": "score",
+          "group": "Before paying, take a clear look at the offer letter"
+        },
+        "script_before_paying_take_a_clear_look_at_the_offer_letter_timing": {
+          "name": "Timing",
+          "unit": "score",
+          "group": "Before paying, take a clear look at the offer letter"
+        },
+        "script_before_paying_take_a_clear_look_at_the_offer_letter_dynamics": {
+          "name": "Dynamics",
+          "unit": "score",
+          "group": "Before paying, take a clear look at the offer letter"
+        },
+        "script_10_illusions_appearance": {
+          "name": "Appearance",
+          "unit": "score",
+          "group": "10 Illusions"
+        },
+        "script_10_illusions_spatial": {
+          "name": "Spatial",
+          "unit": "score",
+          "group": "10 Illusions"
+        },
+        "script_10_illusions_timing": {
+          "name": "Timing",
+          "unit": "score",
+          "group": "10 Illusions"
+        },
+        "script_10_illusions_dynamics": {
+          "name": "Dynamics",
+          "unit": "score",
+          "group": "10 Illusions"
+        },
+        "script_ai_in_public_motion_promo_reel_appearance": {
+          "name": "Appearance",
+          "unit": "score",
+          "group": "AI IN PUBLIC Motion Promo Reel"
+        },
+        "script_ai_in_public_motion_promo_reel_spatial": {
+          "name": "Spatial",
+          "unit": "score",
+          "group": "AI IN PUBLIC Motion Promo Reel"
+        },
+        "script_ai_in_public_motion_promo_reel_timing": {
+          "name": "Timing",
+          "unit": "score",
+          "group": "AI IN PUBLIC Motion Promo Reel"
+        },
+        "script_ai_in_public_motion_promo_reel_dynamics": {
+          "name": "Dynamics",
+          "unit": "score",
+          "group": "AI IN PUBLIC Motion Promo Reel"
+        }
+      }
+    },
+    "frontiervideo-v1": {
+      "url": "https://frontiervideo.github.io/#leaderboard",
+      "feed": "https://frontiervideo.github.io/",
+      "terms": "Public leaderboard published by the FrontierVideo authors on GitHub Pages. Retain attribution and follow upstream repository terms.",
+      "headline": "Each form counts for 20%. The authors exclude evaluator faults and score unsuccessful submissions as zero.",
+      "retrieved": "2026-12-27",
+      "rows": 8,
+      "unmatched": [],
+      "harnesses": "system",
+      "parts": {
+        "visual": {
+          "name": "Visual recreation",
+          "group": "Form"
+        },
+        "footage": {
+          "name": "Footage editing",
+          "group": "Form"
+        },
+        "motion": {
+          "name": "Motion fusion",
+          "group": "Form"
+        },
+        "camera": {
+          "name": "3D camerawork",
+          "group": "Form"
+        },
+        "script": {
+          "name": "Script realization",
+          "group": "Form"
+        },
+        "script_cat_coffee": {
+          "name": "Cat & Coffee",
+          "unit": "score",
+          "group": "Public Script Realization tasks"
+        },
+        "script_claude_motion_loop": {
+          "name": "CLAUDE · Motion Loop",
+          "unit": "score",
+          "group": "Public Script Realization tasks"
+        },
+        "script_murmuration": {
+          "name": "Murmuration",
+          "unit": "score",
+          "group": "Public Script Realization tasks"
+        },
+        "script_this_is_math": {
+          "name": "This is Math",
+          "unit": "score",
+          "group": "Public Script Realization tasks"
+        },
+        "visual_appearance": {
+          "name": "Appearance",
+          "unit": "score",
+          "group": "Visual recreation"
+        },
+        "visual_spatial": {
+          "name": "Spatial",
+          "unit": "score",
+          "group": "Visual recreation"
+        },
+        "visual_timing": {
+          "name": "Timing",
+          "unit": "score",
+          "group": "Visual recreation"
+        },
+        "visual_dynamics": {
+          "name": "Dynamics",
+          "unit": "score",
+          "group": "Visual recreation"
+        },
+        "footage_appearance": {
+          "name": "Appearance",
+          "unit": "score",
+          "group": "Footage editing"
+        },
+        "footage_spatial": {
+          "name": "Spatial",
+          "unit": "score",
+          "group": "Footage editing"
+        },
+        "footage_timing": {
+          "name": "Timing",
+          "unit": "score",
+          "group": "Footage editing"
+        },
+        "footage_dynamics": {
+          "name": "Dynamics",
+          "unit": "score",
+          "group": "Footage editing"
+        },
+        "motion_appearance": {
+          "name": "Appearance",
+          "unit": "score",
+          "group": "Motion fusion"
+        },
+        "motion_spatial": {
+          "name": "Spatial",
+          "unit": "score",
+          "group": "Motion fusion"
+        },
+        "motion_timing": {
+          "name": "Timing",
+          "unit": "score",
+          "group": "Motion fusion"
+        },
+        "motion_dynamics": {
+          "name": "Dynamics",
+          "unit": "score",
+          "group": "Motion fusion"
+        },
+        "camera_appearance": {
+          "name": "Appearance",
+          "unit": "score",
+          "group": "3D camerawork"
+        },
+        "camera_spatial": {
+          "name": "Spatial",
+          "unit": "score",
+          "group": "3D camerawork"
+        },
+        "camera_timing": {
+          "name": "Timing",
+          "unit": "score",
+          "group": "3D camerawork"
+        },
+        "camera_dynamics": {
+          "name": "Dynamics",
+          "unit": "score",
+          "group": "3D camerawork"
+        },
+        "script_appearance": {
+          "name": "Appearance",
+          "unit": "score",
+          "group": "Script realization"
+        },
+        "script_spatial": {
+          "name": "Spatial",
+          "unit": "score",
+          "group": "Script realization"
+        },
+        "script_timing": {
+          "name": "Timing",
+          "unit": "score",
+          "group": "Script realization"
+        },
+        "script_dynamics": {
+          "name": "Dynamics",
+          "unit": "score",
+          "group": "Script realization"
+        },
+        "script_cat_coffee_appearance": {
+          "name": "Appearance",
+          "unit": "score",
+          "group": "Cat & Coffee"
+        },
+        "script_cat_coffee_spatial": {
+          "name": "Spatial",
+          "unit": "score",
+          "group": "Cat & Coffee"
+        },
+        "script_cat_coffee_timing": {
+          "name": "Timing",
+          "unit": "score",
+          "group": "Cat & Coffee"
+        },
+        "script_cat_coffee_dynamics": {
+          "name": "Dynamics",
+          "unit": "score",
+          "group": "Cat & Coffee"
+        },
+        "script_claude_motion_loop_appearance": {
+          "name": "Appearance",
+          "unit": "score",
+          "group": "CLAUDE · Motion Loop"
+        },
+        "script_claude_motion_loop_spatial": {
+          "name": "Spatial",
+          "unit": "score",
+          "group": "CLAUDE · Motion Loop"
+        },
+        "script_claude_motion_loop_timing": {
+          "name": "Timing",
+          "unit": "score",
+          "group": "CLAUDE · Motion Loop"
+        },
+        "script_claude_motion_loop_dynamics": {
+          "name": "Dynamics",
+          "unit": "score",
+          "group": "CLAUDE · Motion Loop"
+        },
+        "script_murmuration_appearance": {
+          "name": "Appearance",
+          "unit": "score",
+          "group": "Murmuration"
+        },
+        "script_murmuration_spatial": {
+          "name": "Spatial",
+          "unit": "score",
+          "group": "Murmuration"
+        },
+        "script_murmuration_timing": {
+          "name": "Timing",
+          "unit": "score",
+          "group": "Murmuration"
+        },
+        "script_murmuration_dynamics": {
+          "name": "Dynamics",
+          "unit": "score",
+          "group": "Murmuration"
+        },
+        "script_this_is_math_appearance": {
+          "name": "Appearance",
+          "unit": "score",
+          "group": "This is Math"
+        },
+        "script_this_is_math_spatial": {
+          "name": "Spatial",
+          "unit": "score",
+          "group": "This is Math"
+        },
+        "script_this_is_math_timing": {
+          "name": "Timing",
+          "unit": "score",
+          "group": "This is Math"
+        },
+        "script_this_is_math_dynamics": {
+          "name": "Dynamics",
+          "unit": "score",
+          "group": "This is Math"
         }
       },
-      "failed": {
-        "date": "2026-12-26",
-        "error": "FrontierVideo: unmatched task header"
+      "stats": {
+        "scored": {
+          "name": "Tasks scored",
+          "unit": "count",
+          "note": "Excludes tasks withheld for evaluator faults."
+        },
+        "visual_scored": {
+          "name": "Visual recreation tasks scored",
+          "unit": "count"
+        },
+        "footage_scored": {
+          "name": "Footage editing tasks scored",
+          "unit": "count"
+        },
+        "motion_scored": {
+          "name": "Motion fusion tasks scored",
+          "unit": "count"
+        },
+        "camera_scored": {
+          "name": "3D camerawork tasks scored",
+          "unit": "count"
+        }
       }
     },
     "frow": {

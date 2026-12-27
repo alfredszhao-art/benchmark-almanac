@@ -3052,7 +3052,10 @@
       "task_details": "wired"
     },
     "frontiervideo": {
-      "Step 5 Preview": "wired"
+      "Step 5 Preview": "wired",
+      "aspects.step": "wired",
+      "properties.step": "wired",
+      "scores.step": "wired"
     },
     "frow": {
       "Gemini 1.5 pro Team et al. (2024)": "wired",

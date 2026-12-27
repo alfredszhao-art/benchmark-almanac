@@ -293,8 +293,11 @@ corrections.push(['robomme-plus', 'https://robomme.github.io/data/plus.json',
 // The same RPent submission now includes its team name.
 corrections.push(['robodojo', 'https://robodojo-benchmark.com/data/leaderboard.generated.json (sim, average score)',
   ['~HarnessVLA', null, null], ['~RPent-HarnessVLA', null, null]]);
-// Miðeind already linked the October checkpoint. Its two settings are separate runs.
 const flash = 'deepseek-v4-1-flash', october = 'deepseek-v4-1-flash-1017';
+// FrontierVideo Figure 1 identifies the preview run, not the later official edition.
+const video = 'https://frontiervideo.github.io/';
+corrections.push(['frontiervideo', video, [flash, null, 'Claude Code'], [october, null, 'Claude Code'], 29.8]);
+// Miðeind already linked the October checkpoint. Its two settings are separate runs.
 const icelandicBoards = [
   'icelandic-llm-leaderboard-v2', 'icelandic-wikiqa',
   ...['case-government', 'gec', 'generative-quality', 'idioms', 'popular-culture', 'terminology'].map(part => 'mideind-icelandic-' + part),
@@ -988,6 +991,27 @@ function correctionMoves(prev: Snapshot, cur: Snapshot, moved: Map<string, strin
     if (cur.entries.has(old) || prev.entries.has(key) || candidates.has(key)) continue;
     if (!prev.entries.get(old) || !cur.entries.get(key)) continue;
     const a = prev.annotated.get(old), b = cur.annotated.get(key);
+    if (id === 'frontiervideo') {
+      // The archive now includes the Script detail and four properties for
+      // each of the original five forms and twenty tasks. All old cells must match.
+      const prior = a?.[8] as Record<string, number> | undefined;
+      const current = b?.[8] as Record<string, number> | undefined;
+      if (!a || !b || !prior || !current || cur.boards[id].url !== video + '#leaderboard' ||
+          prev.released.get(flash) !== '2026-09-09' || cur.released.get(october) !== '2026-10-17' ||
+          !isDeepStrictEqual(a.slice(4), [score, '2026-09-09', null, null, prior]) ||
+          !isDeepStrictEqual(b.slice(4), [score, '2026-10-17', null, null, current])) continue;
+      const keys = Object.keys(prior);
+      if (keys.length !== 25 || keys.filter(k => k.startsWith('script_')).length !== 20 ||
+          !['visual', 'footage', 'motion', 'camera', 'script'].every(k => k in prior) ||
+          !keys.every(k => prior[k] === current[k])) continue;
+      const extra = ['script_detail', ...keys.flatMap(k =>
+        ['appearance', 'spatial', 'timing', 'dynamics'].map(property => k + '_' + property))];
+      if (isDeepStrictEqual(prior, current) ||
+          (Object.keys(current).length === 126 && extra.every(k => Number.isFinite(current[k]) &&
+           current[k] >= 0 && current[k] <= 100) && Math.abs(current.script_detail - current.script) <= 0.050001))
+        moved.set(key, old);
+      continue;
+    }
     if (id === 'openphysics-bench') {
       const metrics = { fullRuns: 50, runningRuns: 0, lite: 23.11, nL2: 30, nL3: 11, nL4: 4,
         quantum: 19.87, condensed: 26.67, geometry: 13.04, classical: 25.73, fluids: 15.58, atomic: 12.11 };
