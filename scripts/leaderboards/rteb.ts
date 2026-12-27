@@ -130,6 +130,16 @@ function readView(spec: typeof main, body: string) {
   return entries;
 }
 
+export function rtebScoresAgree(view: string, task: string, local: number | null | undefined,
+  full: number | null | undefined) {
+  if (task === 'CUREv1' && (view === 'eng' || view === 'fra')) {
+    // Models can submit the English slice without completing all three languages.
+    if (view === 'eng' && score(local) && full == null) return true;
+    return score(local) === score(full);
+  }
+  return (local ?? null) === (full ?? null);
+}
+
 const stat = (name: string, definition: string, unit: string, better: 'lower' | null = null): MeasureColumn =>
   ({ name, definition, unit, kind: 'stat', better });
 const result = (name: string, definition: string, unit = 'nDCG@10'): MeasureColumn =>
@@ -146,9 +156,7 @@ function table(spec: typeof main, entries: Map<string, Entry>, retrieved: string
       check(!!row === spec.tasks.some(t => score(ref.scoresByTask[t])), spec.name + ' roster');
       if (!row) continue;
       for (const t of spec.tasks) {
-        const a = row.scoresByTask[t], b = ref.scoresByTask[t];
-        check(localized && t === 'CUREv1' ? score(a) === score(b) : (a ?? null) === (b ?? null),
-          spec.name + ' shared tasks');
+        check(rtebScoresAgree(spec.key, t, row.scoresByTask[t], ref.scoresByTask[t]), spec.name + ' shared tasks');
       }
     }
     check([...entries.keys()].every(label => reference.has(label)), spec.name + ' label');
