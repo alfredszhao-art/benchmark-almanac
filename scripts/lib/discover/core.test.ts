@@ -257,3 +257,87 @@ test('only the reviewed Harbor edition resolves the saved Rapidbench v0 abbrevia
     { feeds: ['Other'] }, { curated: [registry] }, { site: 'other' }, { arxiv: '2701.99999' },
   ]) assert.equal(knownFind({ ...saved, ...extra }), undefined);
 });
+
+test('a paper key must not replace the paper or repository of a namesake', t => {
+  const reader = makeReader('papers', new AbortController().signal);
+  const first = { name: 'Example-AIR', key: 'exampleair', title: 'Retrieval',
+    url: 'https://aclanthology.org/2025.acl-long.99999/', repo: 'https://github.com/example/search' };
+  const peer = { name: 'ExampleAIR', key: '9912.98765', title: 'Peer review', arxiv: '9912.98765',
+    url: 'https://huggingface.co/papers/9912.98765', repo: 'https://github.com/example/review' };
+  const other = { ...peer, key: '9912.98766', arxiv: '9912.98766', url: 'https://arxiv.org/abs/9912.98766' };
+  for (const c of [first, peer, other]) assert(!byKey.has(c.key));
+  t.after(() => {
+    for (const c of [first, peer, other]) {
+      const row = byKey.get(c.key);
+      if (row) touched.delete(row);
+      byKey.delete(c.key);
+    }
+    reader.close(false);
+  });
+  reader.add(first, { feed: 'ACL' });
+  const saved = structuredClone(byKey.get(first.key));
+  reader.add(peer, { feed: 'hf' });
+  reader.add(other, { feed: 'arxiv' });
+  reader.add({ ...peer, url: 'https://arxiv.org/abs/9912.98765v2', arxiv: '9912.98765v2',
+    repo: 'https://github.com/EXAMPLE/review.git' }, { feed: 'arxiv' });
+  assert.deepEqual(byKey.get(first.key), saved);
+  assert.deepEqual(byKey.get(peer.key)?.feeds, ['hf', 'arxiv']);
+  assert.deepEqual(byKey.get(other.key)?.feeds, ['arxiv']);
+  assert.equal(byKey.get(peer.key)?.url, peer.url);
+  assert.equal(byKey.get(other.key)?.url, other.url);
+});
+
+test('a reused name key preserves both publishers, their evidence and any ambiguous mention', t => {
+  const reader = makeReader('sites', new AbortController().signal);
+  const key = 'exampletastebench';
+  const visual = { key, name: 'ExampleTasteBench', title: 'Web design', org: 'Design Lab',
+    url: 'https://design.example.org/bench', introduced: true, stageA: 5 };
+  const ads = { ...visual, name: 'Example TASTE BENCH', title: 'Advertising', org: 'Example Ads',
+    url: 'https://ads.example.org/benchmark', stageA: 6 };
+  const mention = { key, name: visual.name, title: 'Roundup', url: 'https://news.example.org/issue' };
+  const rows = () => [...byKey.values()].filter(c => c.key === key || c.key.startsWith(key + ':'));
+  assert.equal(rows().length, 0);
+  t.after(() => {
+    reader.close(false);
+    for (const c of rows()) {
+      touched.delete(c);
+      byKey.delete(c.key);
+    }
+  });
+  reader.add(visual, { feed: 'Design' });
+  const first = structuredClone(byKey.get(key));
+  reader.add(ads, { feed: 'Ads' });
+  assert.deepEqual(byKey.get(key), first);
+  reader.add(ads, { feed: 'Ads update' });
+  reader.add(visual, { feed: 'Design' });
+  reader.add(mention, { feed: 'Unattributed' });
+  reader.add(mention, { feed: 'Unattributed' });
+  assert.equal(rows().length, 3);
+  assert.deepEqual(rows().map(c => [c.url, c.org, c.feeds]), [
+    [visual.url, visual.org, ['Design']], [ads.url, ads.org, ['Ads', 'Ads update']],
+    [mention.url, undefined, ['Unattributed']],
+  ]);
+  assert.equal(new Set(rows().map(c => c.key)).size, 3);
+  for (const c of rows()) assert.equal(byKey.get(c.key), c);
+});
+
+test('two proceedings papers stay separate when no repository is available', t => {
+  const reader = makeReader('proceedings', new AbortController().signal);
+  const key = 'exampleproceedingsbench';
+  const paper = { key, name: 'Example Proceedings Bench', title: 'A study', url: 'https://aclanthology.org/2025.acl-long.88888/' };
+  const next = { ...paper, title: 'Another study', url: 'https://aclanthology.org/2026.acl-long.88888/' };
+  assert(!byKey.has(key) && !byKey.has(key + ':2'));
+  t.after(() => {
+    reader.close(false);
+    for (const id of [key, key + ':2']) {
+      const c = byKey.get(id);
+      if (c) touched.delete(c);
+      byKey.delete(id);
+    }
+  });
+  reader.add(paper, { feed: 'ACL 2025' });
+  reader.add(next, { feed: 'ACL 2026' });
+  reader.add({ ...next, url: next.url.slice(0, -1) + '.pdf' }, { feed: 'Proceedings' });
+  assert.deepEqual(byKey.get(key)?.feeds, ['ACL 2025']);
+  assert.deepEqual(byKey.get(key + ':2')?.feeds, ['ACL 2026', 'Proceedings']);
+});
