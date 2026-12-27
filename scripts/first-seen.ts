@@ -1346,7 +1346,15 @@ function sameBlend(prev: Snapshot, cur: Snapshot, old: string, key: string) {
   const info = a[9] as Info;
   if (!info.models || (info.run && info.run !== a[5]) || (a[5] != null &&
       (typeof a[5] !== 'string' || !/^\d{4}-\d\d-\d\d$/.test(a[5])))) return false;
-  const models = rematchedParticipants(info.models, a[1], b[1], cur.catalog);
+  // The organizers list two models for CUET_clashing. Only Qwen gained a catalog ID.
+  // Keep the other participant verbatim for this submission, including its unlisted status.
+  const site = 'https://pln-fing-udelar.github.io/semeval-2026-humor-gen/';
+  const cuet = old === rowKey('mwahaha', '~Qwen2.5-3B-Instruct', null, 'CUET_clashing') &&
+    key === rowKey('mwahaha', 'qwen2-5-3b-instruct', null, 'CUET_clashing') &&
+    sameSource(cur.boards.mwahaha, { url: site + 'results.html', feed: site + 'scores/a-en.json' }) &&
+    a[4] === 871.39 && a[5] === null && b[5] === '2024-09-19' && info.submitter === 'CUET_clashing' &&
+    isDeepStrictEqual(info.models, ['~Qwen2.5-3B-Instruct', '~Salamandra-2B-Instruct']);
+  const models = cuet ? info.models.with(0, b[1]) : rematchedParticipants(info.models, a[1], b[1], cur.catalog);
   return !!models && isDeepStrictEqual({ ...info, models, ...(a[5] ? { run: a[5] } : {}) }, b[9]);
 }
 

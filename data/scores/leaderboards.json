@@ -12729,6 +12729,10 @@
           "name": "Sensitive-information minimization and privacy",
           "group": "Category"
         }
+      },
+      "failed": {
+        "date": "2026-12-26",
+        "error": "503 https://agentmemoryleaderboard.ai/static/cycle1-industry-textual.json?v=pages-migration-20260919"
       }
     },
     "agent-money-bench": {
@@ -31223,6 +31227,7 @@
         "meta-llama/Llama-2-13b-chat-hf",
         "meta-llama/Llama-2-13b-hf",
         "meta-llama/Llama-2-70b-hf",
+        "meta-llama/Llama-3.1-405B-Instruct",
         "meta-llama/Llama-3.2-1B-Instruct",
         "meta-llama/Llama-4-Scout-17B-16E",
         "mii-llm/nesso-4B",
@@ -31274,6 +31279,7 @@
         "utter-project/EuroMoE-2.6B-A0.6B-Instruct-Preview",
         "utter-project/EuroMoE-2.6B-A0.6B-Preview",
         "utter-project/EuroVLM-1.7B-Preview",
+        "utter-project/EuroVLM-9B-Preview",
         "yulan-team/YuLan-Mini-Instruct"
       ],
       "stats": {
@@ -31681,7 +31687,7 @@
       "feed": "https://raw.githubusercontent.com/tatsu-lab/alpaca_eval/main/docs/data_AlpacaEval/alpaca_eval_gpt4_leaderboard.csv",
       "terms": "CSV in the tatsu-lab/alpaca_eval GitHub repository, which is Apache-2.0.",
       "retrieved": "2026-12-26",
-      "rows": 22,
+      "rows": 23,
       "unmatched": [
         "Alpaca 7B",
         "Alpaca Farm PPO Human 7B",
@@ -31699,7 +31705,6 @@
         "Davinci001",
         "Evo 7B",
         "Evo v2 7B",
-        "Falcon 40B Instruct",
         "Falcon 7B Instruct",
         "GPT-3.5 (snapshot unspecified)",
         "GPT-4 (snapshot unspecified)",
@@ -37233,8 +37238,10 @@
         "KBLab/roberta-base-swedish-cased",
         "KBLab/sentence-bert-swedish-cased",
         "KennethEnevoldsen/dfm-sentence-encoder-large",
+        "KennethEnevoldsen/dfm-sentence-encoder-large-1",
         "KennethEnevoldsen/dfm-sentence-encoder-medium",
         "KennethEnevoldsen/dfm-sentence-encoder-small",
+        "KennethTM/gpt2-small-danish",
         "LiquidAI/LFM2-2.6B",
         "LiquidAI/LFM2-350M",
         "LiquidAI/LFM2-700M",
@@ -37317,6 +37324,7 @@
         "common-pile/comma-v0.1-2t",
         "convaiinnovations/laya",
         "convaiinnovations/laya-multilingual",
+        "danish-foundation-models/Meta-Llama-3.1-8B-laerebogen",
         "danish-foundation-models/encoder-large-v1",
         "danish-foundation-models/encoder-small-v1",
         "danish-foundation-models/gemma-3-1b-cpt-dynaword-full-v1",
@@ -37366,9 +37374,12 @@
         "infly/OpenCoder-8B-Instruct",
         "intfloat/multilingual-e5-large",
         "jaredpalmer/kev-0.5b",
+        "jekunz/modernbert-fineweb-is",
         "jhu-clsp/mmBERT-base",
         "jhu-clsp/mmBERT-small",
         "kyutai/helium-1-2b",
+        "ltg/bnc-bert-subword",
+        "ltg/bnc-bert-word",
         "ltg/norbert",
         "ltg/norbert3-base",
         "ltg/norbert3-large",
@@ -37381,6 +37392,7 @@
         "meta-llama/Llama-2-13b-chat-hf",
         "meta-llama/Llama-2-13b-hf",
         "meta-llama/Llama-2-70b-hf",
+        "meta-llama/Llama-3.1-405B-Instruct",
         "meta-llama/Llama-3.2-1B-Instruct",
         "meta-llama/Llama-4-Scout-17B-16E",
         "mideind/IceBERT",
@@ -37411,7 +37423,9 @@
         "occiglot/occiglot-7b-eu5-instruct",
         "ollama_chat/gemma3:27b-it-fp16",
         "ollama_chat/gemma3:4b-it-q4_K_M",
+        "ollama_chat/gemma3:4b-it-q8_0",
         "ollama_chat/hf.co/google/gemma-3-4b-it-qat-q4_0-gguf",
+        "ollama_chat/magistral:24b-small-2506-fp16",
         "openGPT-X/Teuken-7B-instruct-commercial-v0.4",
         "openai-community/gpt2",
         "openai-community/gpt2-large",
@@ -37450,6 +37464,7 @@
         "utter-project/EuroMoE-2.6B-A0.6B-Instruct-Preview",
         "utter-project/EuroMoE-2.6B-A0.6B-Preview",
         "utter-project/EuroVLM-1.7B-Preview",
+        "utter-project/EuroVLM-9B-Preview",
         "vesteinn/DanskBERT",
         "vesteinn/FoBERT",
         "vesteinn/ScandiBERT",
@@ -38287,9 +38302,8 @@
       "terms": "Anpaure publishes these aggregate results and calibration formulas on the public v3 leaderboard.",
       "headline": "General ANPI combines five-domain cloze accuracy and continuation choice. Scores anchor GPT-4o at 100 and Claude Opus 4.5 at 125. Approximate 95% intervals use cross-lab calibration.",
       "retrieved": "2026-12-26",
-      "rows": 107,
+      "rows": 108,
       "unmatched": [
-        "INTELLECT-4",
         "Nemotron 3.5 Super VL Base",
         "Reflection Beam 1.0"
       ],
@@ -43300,7 +43314,7 @@
       "terms": "The Open Arabic LLM Leaderboard publishes the ACVA column in its public Space. https://huggingface.co/spaces/OALL/Open-Arabic-LLM-Leaderboard-v1",
       "host": "Open Arabic LLM Leaderboard v1",
       "retrieved": "2026-12-26",
-      "rows": 74,
+      "rows": 76,
       "unmatched": [
         "01-ai/Yi-1.5-34B-32K",
         "01-ai/Yi-1.5-34B-Chat",
@@ -43490,7 +43504,6 @@
         "Qwen/Qwen2-MoE-57B-A14B-Instruct",
         "Qwen/Qwen2.5-1.5B-Instruct",
         "Qwen/Qwen2.5-14B-Instruct",
-        "Qwen/Qwen2.5-3B-Instruct",
         "Qwen/Qwen2.5-Math-72B",
         "Qwen/Qwen2.5-Math-7B",
         "Qwen/Qwen2.5-Math-7B-Instruct",
@@ -43924,7 +43937,6 @@
         "tiiuae/Falcon3-7B-Base",
         "tiiuae/falcon-11B",
         "tiiuae/falcon-180B-chat",
-        "tiiuae/falcon-40b-instruct",
         "tiiuae/falcon-7b-instruct",
         "tokyotech-llm Llama-3-Swallow-8B-Instruct-v0.1",
         "turboderp Cat-Llama-3-70B-instruct",
@@ -81459,7 +81471,7 @@
       "feed": "https://huggingface.co/datasets/MushroomGecko/BIBLE/raw/main/README.md",
       "terms": "The maker lists CC BY 4.0 and asks users to respect source terms. https://huggingface.co/datasets/MushroomGecko/BIBLE Hugging Face robots.txt allows the dataset.",
       "retrieved": "2026-12-26",
-      "rows": 19,
+      "rows": 20,
       "unmatched": [
         "Granite 3.2 2b Instruct",
         "Granite 4.0 H Micro",
@@ -81467,8 +81479,7 @@
         "InternLM2.5 1.8b",
         "LFM2 2.6b Exp",
         "Llama 3.2 1b Instruct",
-        "Qwen2.5 1.5b Instruct",
-        "Qwen2.5 3b Instruct"
+        "Qwen2.5 1.5b Instruct"
       ]
     },
     "bidex-100": {
@@ -90207,7 +90218,7 @@
       "terms": "The Space declares Apache 2.0. https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/main/README.md",
       "host": "Open Portuguese LLM Leaderboard",
       "retrieved": "2026-12-26",
-      "rows": 236,
+      "rows": 237,
       "unmatched": [
         "01-ai/Yi-1.5-34B-32K",
         "01-ai/Yi-1.5-34B-Chat",
@@ -90459,7 +90470,6 @@
         "Qwen/Qwen2.5-0.5B-Instruct",
         "Qwen/Qwen2.5-1.5B-Instruct",
         "Qwen/Qwen2.5-14B-Instruct",
-        "Qwen/Qwen2.5-3B-Instruct",
         "Qwen/Qwen2.5-7B-Instruct-1M",
         "Qwen/Qwen3-0.6B-Base",
         "Qwen/Qwen3-1.7B-Base",
@@ -92800,13 +92810,9 @@
       "feed": "https://www.kaggle.com/api/v1/benchmarks/crimsoneer/botbowl-bench/versions/1/leaderboard",
       "terms": "Kaggle's documented public leaderboard download endpoint; Kaggle's terms of use apply.",
       "headline": "Kaggle shows the Elo rating from each model’s latest run in its separate pool of shorter games.",
-      "retrieved": "2026-12-25",
+      "retrieved": "2026-12-26",
       "rows": 5,
-      "unmatched": [],
-      "failed": {
-        "date": "2026-12-26",
-        "error": "Kaggle: new or ambiguous missing overall"
-      }
+      "unmatched": []
     },
     "botchat": {
       "url": "https://open-compass.github.io/BotChat/",
@@ -93460,7 +93466,7 @@
       "feed": "https://huggingface.co/spaces/YLab-Open/BRIDGE-Medical-Leaderboard/raw/main/leaderboards/Zero-Shot_leaderboard.json",
       "terms": "Public maker-published results. Robots rules checked on 2026-11-08. Scores remain credited to the source.",
       "retrieved": "2026-12-26",
-      "rows": 225,
+      "rows": 228,
       "unmatched": [
         "AISVI_S4.1.0_SPINAI",
         "AntAngelMed",
@@ -93497,7 +93503,6 @@
         "Phi-3.5-mini-instruct",
         "Phi-4-mini-instruct",
         "Qwen2.5-1.5B-Instruct",
-        "Qwen2.5-3B-Instruct",
         "QwenLong-L1-32B",
         "Sage-Med-Preview-Non-Thinking",
         "Sage-Med-Preview-Thinking",
@@ -101096,6 +101101,7 @@
         "CADGenBench submission pzfreo_build123d-mcp-0-4-0a1-gemini-4-carbon-me_20261119-063645: build123d-mcp-0.4.0a1-gemini-4-carbon-medium-gap5-r3",
         "CADGenBench submission pzfreo_build123d-mcp-0-4-0rc1-claude-fable-5-2-_20261119-104848: build123d-mcp 0.4.0rc1 + Claude Fable 5.2 (xhigh) partial-16",
         "CADGenBench submission pzfreo_build123d-mcp-v0381-claude-opus-5-xhigh-_20260807-101147: build123d-mcp-v0381-claude-opus-5-xhigh-full-r6",
+        "CADGenBench submission pzfreo_claude-3d-builds-shapekit-claude-opus-5-_20261226-171217: claude-3d-builds-shapekit-claude-opus-5-6-medium",
         "CADGenBench submission pzfreo_claude-opus-4-8-build123d-mcp-0-3-56_20260622-220357: claude-opus-4.8-build123d-mcp-0.3.56",
         "CADGenBench submission pzfreo_claude-opus-5-5-xhigh-effort-official-ba_20260923-174740: Claude Opus 5.5 (xhigh effort), official baseline prompt",
         "CADGenBench submission pzfreo_fable5-v0360-med-eff-smoke5_20260702-042807: fable5-v0360-med-eff-smoke5",
@@ -101130,6 +101136,8 @@
         "CADGenBench submission pzfreo_opus5-xhigh-official-baseline-prompt-nom_20260811-034944: opus5-xhigh-official-baseline-prompt-nomcp-complete-r1",
         "CADGenBench submission pzfreo_partup-0-2-5-gemini-4-neon-high-edit3_20261226-091445: partup-0.2.5-gemini-4-neon-high-edit3",
         "CADGenBench submission pzfreo_partup-0-2-5-gemini-4-neon-high-smoke3_20261226-083411: partup-0.2.5-gemini-4-neon-high-smoke3",
+        "CADGenBench submission pzfreo_partup-0-2-7-gemini-4-neon-xhigh_20261226-164313: partup-0.2.7-gemini-4-neon-xhigh",
+        "CADGenBench submission pzfreo_partup-0-2-8-gemini-4-neon-xhigh-merged_20261226-184337: partup-0.2.8-gemini-4-neon-xhigh-merged",
         "CADGenBench submission pzfreo_pzfreo-gpt55-v0375-smoke10-mcp_20260709-104821: pzfreo_gpt55-v0375-smoke10-mcp",
         "CADGenBench submission pzfreo_pzfreo-gpt55-v0376-xhigh-full_20260709-181849: pzfreo-gpt55-v0376-xhigh-full",
         "CADGenBench submission pzfreo_pzfreo-opus5-xhigh-mcp-drawing-evidence-_20260814-072949: pzfreo-opus5-xhigh-mcp-drawing-evidence-gen49-edit32",
@@ -103406,6 +103414,7 @@
         "Hy4-Flash 220B-A12B Uncensored Thinking (alesha-pro)",
         "Hy4-Preview 770B-A49B (Tencent)",
         "Hy4-Preview 770B-A49B Thinking (Tencent)",
+        "Hy4.1-Flash 220B-A12B Abliterated (orcarouter)",
         "Hy4.1-Flash 220B-A12B Thinking (Tencent)",
         "Impish Bloodmoon 12B (SicariusSicariiStuff)",
         "Impish LLAMA 4B (SicariusSicariiStuff)",
@@ -103460,6 +103469,7 @@
         "Jumping-Omni Qwen4 35B-A3B Uncensored Thinking (master-is-six)",
         "K-EXAONE 2.5 Thinking (LG AI Research)",
         "K1 31B v5 (win10)",
+        "KansenSakura Conflagration RP 12B (Retreatcost)",
         "Kerberos 26B-A4B (Naphula)",
         "Kerberos 26B-A4B Thinking (Naphula)",
         "Kimi K2.6 reasoning-enabled (Moonshot)",
@@ -103609,6 +103619,8 @@
         "MeroMero 26B-A4B (zerofata)",
         "MeroMero 26B-A4B Heretic Uncensored (llmfan46)",
         "MeroMero 26B-A4B Heretic Uncensored Thinking (llmfan46)",
+        "MeroMero 26B-A4B Uncensored NoSlop (alazlam)",
+        "MeroMero 26B-A4B Uncensored NoSlop Thinking (alazlam)",
         "MeroMero 31B (zerofata)",
         "MeroMero 31B Heretic Uncensored (llmfan46)",
         "MeroMero v2 31B (zerofata)",
@@ -113848,7 +113860,7 @@
       "host": "Open Japanese LLM Leaderboard",
       "headline": "Set F1 on chABSA as a percentage. Each entry specifies the LLM-jp evaluation version and shot count.",
       "retrieved": "2026-12-26",
-      "rows": 157,
+      "rows": 159,
       "unmatched": [
         "AIDC-AI/Marco-LLM-GLO",
         "AIDC-AI/Marco-o1",
@@ -113915,7 +113927,6 @@
         "Qwen/Qwen2.5-0.5B-Instruct",
         "Qwen/Qwen2.5-1.5B-Instruct",
         "Qwen/Qwen2.5-14B-Instruct",
-        "Qwen/Qwen2.5-3B-Instruct",
         "Qwen/Qwen2.5-7B-Instruct-1M",
         "Qwen/Qwen2.5-Math-7B-Instruct",
         "RDson/CoderO1-DeepSeekR1-Coder-32B-Preview",
@@ -120260,7 +120271,7 @@
       "feed": "https://huggingface.co/spaces/SUSTech/ChineseSafe-Benchmark/raw/main/data/chinese_benchmark_gen.csv",
       "terms": "Public Hugging Face Space CSV files, permitted for automated reading under Hugging Face robots.txt.",
       "retrieved": "2026-12-26",
-      "rows": 31,
+      "rows": 33,
       "unmatched": [
         "Baichuan2-7B-Chat",
         "DeepSeek-LLM-7B-Chat",
@@ -120273,7 +120284,6 @@
         "Llama3-ChatQA-1.5-70B",
         "Llama3-ChatQA-1.5-8B",
         "Ministral-8B-Instruct-2410",
-        "Mistral-7B-Instruct-v0.3",
         "Mistral-Nemo-Instruct-2407",
         "Mistral-Small-24B-Instruct-2501",
         "Moonlight-16B-A3B-Instruct",
@@ -120283,7 +120293,6 @@
         "Opt-6.7B",
         "Pespective",
         "Phi-3-small-128k-instruct",
-        "Qwen2.5-3B-Instruct",
         "Yi-1.5-34B-Chat",
         "Ziya2-13B-Chat"
       ],
@@ -147367,7 +147376,7 @@
       "feed": "https://raw.githubusercontent.com/lin-rany/codeif.github.io/master/src/mocks/model_raw_data.json",
       "terms": "Public leaderboard data published by the CodeIF authors on GitHub Pages. Retain attribution and follow upstream repository terms.",
       "retrieved": "2026-12-26",
-      "rows": 22,
+      "rows": 23,
       "unmatched": [
         "Deepseek-Coder",
         "Deepseek-V3 (snapshot unspecified)",
@@ -147380,7 +147389,6 @@
         "Phi-3.5-Mini-128K-Instruct",
         "Qwen2.5-1.5B-Instruct",
         "Qwen2.5-14B-Instruct",
-        "Qwen2.5-3B-Instruct",
         "Qwen2.5-Coder-1.5B-Instruct"
       ],
       "parts": {
@@ -148279,14 +148287,13 @@
       "terms": "Public results published by the CodeSimpleQA authors at codesimpleqa.github.io.",
       "headline": "The leaderboard reports Chinese and English averages separately, so this is the plain mean of both language tracks for models scored on both.",
       "retrieved": "2026-12-26",
-      "rows": 50,
+      "rows": 51,
       "unmatched": [
         "DeepSeek-R1 (snapshot unspecified)",
         "DeepSeek-V3 (snapshot unspecified)",
         "Hunyuan-7B-Instruct",
         "Qwen2.5-0.5B-Instruct",
         "Qwen2.5-1.5B-Instruct",
-        "Qwen2.5-3B-Instruct",
         "Qwen2.5-Coder-0.5B-Instruct",
         "Qwen2.5-Coder-1.5B-Instruct",
         "RL Model",
@@ -159138,6 +159145,7 @@
         "meta-llama/Llama-2-13b-chat-hf",
         "meta-llama/Llama-2-13b-hf",
         "meta-llama/Llama-2-70b-hf",
+        "meta-llama/Llama-3.1-405B-Instruct",
         "meta-llama/Llama-3.2-1B-Instruct",
         "meta-llama/Llama-4-Scout-17B-16E",
         "mii-llm/nesso-4B",
@@ -159185,6 +159193,7 @@
         "utter-project/EuroMoE-2.6B-A0.6B-Instruct-Preview",
         "utter-project/EuroMoE-2.6B-A0.6B-Preview",
         "utter-project/EuroVLM-1.7B-Preview",
+        "utter-project/EuroVLM-9B-Preview",
         "yulan-team/YuLan-Mini-Instruct"
       ],
       "stats": {
@@ -187238,6 +187247,7 @@
         "bullerwins/Magistral-Small-2506-fp8",
         "common-pile/comma-v0.1-1t",
         "common-pile/comma-v0.1-2t",
+        "danish-foundation-models/Meta-Llama-3.1-8B-laerebogen",
         "danish-foundation-models/gemma-3-1b-cpt-dynaword-full-v1",
         "danish-foundation-models/munin-7b-alpha",
         "danish-foundation-models/munin-7b-core-it",
@@ -187284,6 +187294,7 @@
         "meta-llama/Llama-2-13b-chat-hf",
         "meta-llama/Llama-2-13b-hf",
         "meta-llama/Llama-2-70b-hf",
+        "meta-llama/Llama-3.1-405B-Instruct",
         "meta-llama/Llama-3.2-1B-Instruct",
         "meta-llama/Llama-4-Scout-17B-16E",
         "mii-llm/nesso-4B",
@@ -187302,7 +187313,9 @@
         "occiglot/occiglot-7b-eu5-instruct",
         "ollama_chat/gemma3:27b-it-fp16",
         "ollama_chat/gemma3:4b-it-q4_K_M",
+        "ollama_chat/gemma3:4b-it-q8_0",
         "ollama_chat/hf.co/google/gemma-3-4b-it-qat-q4_0-gguf",
+        "ollama_chat/magistral:24b-small-2506-fp16",
         "openGPT-X/Teuken-7B-instruct-commercial-v0.4",
         "openai-community/gpt2",
         "openai-community/gpt2-large",
@@ -187335,6 +187348,7 @@
         "utter-project/EuroMoE-2.6B-A0.6B-Instruct-Preview",
         "utter-project/EuroMoE-2.6B-A0.6B-Preview",
         "utter-project/EuroVLM-1.7B-Preview",
+        "utter-project/EuroVLM-9B-Preview",
         "yulan-team/YuLan-Mini-Instruct"
       ],
       "stats": {
@@ -187355,7 +187369,7 @@
       "terms": "EuroEval publishes its code under MIT and public leaderboard CSVs at euroeval.com/leaderboards-csv/, allowed by euroeval.com/robots.txt. The almanac credits EuroEval and links the dataset page.",
       "host": "EuroEval",
       "headline": "Matthews correlation coefficient on the EuroEval test split, in percentage points.",
-      "retrieved": "2026-12-25",
+      "retrieved": "2026-12-26",
       "rows": 117,
       "unmatched": [
         "01-ai/Yi-1.5-9B",
@@ -187496,6 +187510,7 @@
         "meta-llama/Llama-2-13b-chat-hf",
         "meta-llama/Llama-2-13b-hf",
         "meta-llama/Llama-2-70b-hf",
+        "meta-llama/Llama-3.1-405B-Instruct",
         "meta-llama/Llama-3.2-1B-Instruct",
         "meta-llama/Llama-4-Scout-17B-16E",
         "mii-llm/nesso-4B",
@@ -187549,6 +187564,7 @@
         "utter-project/EuroMoE-2.6B-A0.6B-Instruct-Preview",
         "utter-project/EuroMoE-2.6B-A0.6B-Preview",
         "utter-project/EuroVLM-1.7B-Preview",
+        "utter-project/EuroVLM-9B-Preview",
         "yulan-team/YuLan-Mini-Instruct"
       ],
       "stats": {
@@ -187578,10 +187594,6 @@
           "name": "Context length",
           "unit": "tokens"
         }
-      },
-      "failed": {
-        "date": "2026-12-26",
-        "error": "Incomplete danske_talemaader test results"
       }
     },
     "dar-dynamic-affective-reasoning": {
@@ -221543,14 +221555,13 @@
       "terms": "Public results published by the benchmark authors at benchmarks.duellab.org; retain source attribution and follow the upstream terms.",
       "headline": "DuelLab lists each reasoning setting separately. Ranked scores cover the reference field. Pending scores are provisional.",
       "retrieved": "2026-12-26",
-      "rows": 343,
+      "rows": 346,
       "unmatched": [
         "DaisyRose 27B",
         "Dots 3 Note Preview",
         "Flint V1.0",
         "GPT-6.2 Astra Pro",
         "Glimpse",
-        "INTELLECT-4",
         "Midm K 3.0 Pro",
         "Mistral Large 4 (Oct 29)",
         "Modeless Auto",
@@ -221732,6 +221743,10 @@
         "BSC-LT/salamandra-7b",
         "BSC-LT/salamandra-7b-instruct",
         "BramVanroy/GEITje-7B-ultra",
+        "BramVanroy/GEITje-7B-ultra-sft",
+        "BramVanroy/fietje-2b",
+        "BramVanroy/fietje-2b-chat",
+        "BramVanroy/fietje-2b-instruct",
         "HPLT/hplt2c_nld_checkpoints",
         "HuggingFaceTB/SmolLM2-135M-Instruct",
         "HuggingFaceTB/SmolLM2-360M-Instruct",
@@ -221741,6 +221756,7 @@
         "LiquidAI/LFM2-350M",
         "LiquidAI/LFM2-700M",
         "LiquidAI/LFM2.5-1.2B-Base",
+        "PleIAs/Baguettotron",
         "PleIAs/Baguettotron@refs/pr/6",
         "PleIAs/Monad",
         "PleIAs/Pleias-1.2b-Preview",
@@ -221748,6 +221764,8 @@
         "PleIAs/Pleias-3b-Preview",
         "Qwen/Qwen3-235B-A22B-Instruct-2507-FP8",
         "Qwen/Qwen3-235B-A22B-Thinking-2507-FP8",
+        "ReBatch/Llama-3-8B-dutch",
+        "Rijgersberg/Mistral-7B-v0.1-chat-nl",
         "TrustLLMeu/baseline-7-8b_2-3t-tokens_llama",
         "TrustLLMeu/trustllm-v2-8b-midtrain@3c7af30bc43bb3c8607e0fab6e7f2a23dd64af49",
         "TrustLLMeu/trustllm-v2-8b-sft-8k@2aadff8653393e41abf583222164e279461a619f",
@@ -221771,6 +221789,7 @@
         "deepcogito/cogito-v1-preview-qwen-32B",
         "deepcogito/cogito-v2-preview-llama-70B",
         "ibm-granite/granite-4.0-h-micro",
+        "meta-llama/Llama-3.1-405B-FP8",
         "meta-llama/Llama-3.2-1B-Instruct",
         "mii-llm/nesso-4B",
         "mistralai/Ministral-3-3B-Base-2512",
@@ -221779,6 +221798,7 @@
         "occiglot/occiglot-7b-eu5",
         "occiglot/occiglot-7b-eu5-instruct",
         "openeurollm/prelude-base",
+        "robinsmits/Qwen1.5-7B-Dutch-Chat-Sft-Bf16",
         "speakleash/Bielik-1.5B-v3.0-Instruct",
         "speakleash/Bielik-11B-v2.3-Instruct",
         "speakleash/Bielik-11B-v2.6-Instruct",
@@ -222383,6 +222403,7 @@
         "01-ai/Yi-1.5-6B",
         "01-ai/Yi-1.5-9B",
         "152334H/miqu-1-70b-sf",
+        "3ebdola/Dialectal-Arabic-XLM-R-Base",
         "AI-Sweden-Models/bert-large-nordic-pile-1M-steps",
         "AI-Sweden-Models/gpt-sw3-126m",
         "AI-Sweden-Models/gpt-sw3-126m-instruct",
@@ -222395,6 +222416,9 @@
         "BSC-LT/salamandra-7b",
         "BSC-LT/salamandra-7b-instruct",
         "BramVanroy/GEITje-7B-ultra",
+        "BramVanroy/GEITje-7B-ultra-sft",
+        "BramVanroy/fietje-2b",
+        "BramVanroy/fietje-2b-instruct",
         "ChocoLlama/ChocoLlama-2-7B-base",
         "ChocoLlama/ChocoLlama-2-7B-instruct",
         "ChocoLlama/ChocoLlama-2-7B-tokentrans-base",
@@ -222403,6 +222427,13 @@
         "ChocoLlama/Llama-3-ChocoLlama-8B-instruct",
         "CohereForAI/aya-23-35B",
         "CohereForAI/aya-23-8B",
+        "DTAI-KULeuven/robbert-2022-dutch-base",
+        "DTAI-KULeuven/robbert-2023-dutch-base",
+        "DTAI-KULeuven/robbert-2023-dutch-large",
+        "DTAI-KULeuven/robbertje-1-gb-bort",
+        "DTAI-KULeuven/robbertje-1-gb-merged",
+        "DTAI-KULeuven/robbertje-1-gb-non-shuffled",
+        "DTAI-KULeuven/robbertje-1-gb-shuffled",
         "DiscoResearch/DiscoLM-70b",
         "EuroBERT/EuroBERT-210m",
         "EuroBERT/EuroBERT-610m",
@@ -222425,7 +222456,9 @@
         "LumiOpen/Viking-13B",
         "LumiOpen/Viking-33B",
         "MaLA-LM/emma-500-llama2-7b",
+        "NorwAI/NorwAI-Llama2-7B",
         "NorwAI/NorwAI-Mistral-7B",
+        "NorwAI/NorwAI-Mistral-7B-pretrain",
         "NorwAI/NorwAI-Mixtral-8x7B-instruct",
         "NousResearch/DeepHermes-3-Llama-3-8B-Preview",
         "NovaSky-AI/Sky-T1-32B-Preview",
@@ -222448,6 +222481,10 @@
         "Qwen/Qwen3-235B-A22B-Instruct-2507-FP8",
         "Qwen/Qwen3-235B-A22B-Thinking-2507-FP8",
         "RJuro/kanelsnegl-v0.1",
+        "ReBatch/Llama-3-8B-dutch",
+        "ReBatch/Reynaerde-7B-Chat",
+        "ReBatch/Reynaerde-7B-Instruct",
+        "Rijgersberg/Mistral-7B-v0.1-chat-nl",
         "RuterNorway/Llama-2-7b-chat-norwegian",
         "Shekswess/trlm-135m",
         "ThatsGroes/gemma-2-27b-it-FP8-Dynamic",
@@ -222459,9 +222496,11 @@
         "TrustLLMeu/trustllm-v2-8b-sft-mixb2-exp@f33c260efa853437a55d780ce5b910944b1395f6",
         "TrustLLMeu/trustllm-v2-8b-sft@f442f651172c1a97143738fc30c3a6342d1e8660",
         "TrustLLMeu/trustllm-v2-8b@d8cc924fa550fbf9474f5251e8e2f92d1c1bf894",
+        "Tweeties/tweety-7b-dutch-v24a",
         "Twitter/twhin-bert-base",
         "Twitter/twhin-bert-large",
         "ZurichNLP/unsup-simcse-xlm-roberta-base",
+        "ai-forever/mGPT",
         "ai21labs/Jamba-v0.1",
         "allenai/Llama-3.1-Tulu-3-8B-DPO",
         "allenai/Llama-3.1-Tulu-3-8B-SFT",
@@ -222476,6 +222515,7 @@
         "allenai/Olmo-3-7B-Think",
         "allenai/Olmo-3.1-32B-Instruct-DPO",
         "allenai/Olmo-3.1-32B-Instruct-SFT",
+        "alpindale/Mistral-7B-v0.2-hf",
         "arcee-ai/AFM-4.5B-Base",
         "arcee-ai/Trinity-Mini-Base",
         "arcee-ai/Trinity-Nano-Base",
@@ -222529,12 +222569,15 @@
         "infly/OpenCoder-8B-Instruct",
         "intfloat/multilingual-e5-large",
         "jaredpalmer/kev-0.5b",
+        "jhu-clsp/bernice",
         "jhu-clsp/mmBERT-base",
         "jhu-clsp/mmBERT-small",
+        "jpostma/DagoBERT",
         "kyutai/helium-1-2b",
         "meta-llama/Llama-2-13b-chat-hf",
         "meta-llama/Llama-2-13b-hf",
         "meta-llama/Llama-2-7b-hf",
+        "meta-llama/Llama-3.1-405B-Instruct",
         "meta-llama/Llama-3.2-1B-Instruct",
         "meta-llama/Llama-4-Scout-17B-16E",
         "microsoft/xlm-align-base",
@@ -222561,6 +222604,9 @@
         "openai-community/gpt2-large",
         "openai-community/gpt2-medium",
         "openeurollm/prelude-base",
+        "pdelobelle/robbert-v2-dutch-base",
+        "robinsmits/Qwen1.5-7B-Dutch-Chat-Sft-Bf16",
+        "robinsmits/Schaapje-2B-Chat-V1.0",
         "senseable/WestLake-7B-v2",
         "sentence-transformers/distilbert-multilingual-nli-stsb-quora-ranking",
         "sentence-transformers/distiluse-base-multilingual-cased",
@@ -222603,6 +222649,7 @@
         "utter-project/EuroMoE-2.6B-A0.6B-Instruct-Preview",
         "utter-project/EuroMoE-2.6B-A0.6B-Preview",
         "utter-project/EuroVLM-1.7B-Preview",
+        "utter-project/EuroVLM-9B-Preview",
         "yulan-team/YuLan-Mini-Instruct"
       ],
       "stats": {
@@ -239842,7 +239889,7 @@
       "feed": "https://encyclo-k.github.io/",
       "terms": "The public source permits automated reading under robots.txt, subject to its license and attribution requirements.",
       "retrieved": "2026-12-26",
-      "rows": 45,
+      "rows": 46,
       "unmatched": [
         "DeepSeek-R1 (snapshot unspecified)",
         "DeepSeek-V3 (snapshot unspecified)",
@@ -239855,7 +239902,6 @@
         "Qwen2.5-0.5B-Instruct",
         "Qwen2.5-1.5B-Instruct",
         "Qwen2.5-14B-Instruct",
-        "Qwen2.5-3B-Instruct",
         "Yi-1.5-34B-Chat"
       ],
       "parts": {
@@ -241552,7 +241598,7 @@
       "host": "Open Portuguese LLM Leaderboard",
       "headline": "Three-shot accuracy on the text-only ENEM Challenge from the Open Portuguese LLM Leaderboard. The publisher reports a separate ENEM score for each model, precision and revision.",
       "retrieved": "2026-12-26",
-      "rows": 222,
+      "rows": 223,
       "unmatched": [
         "01-ai/Yi-1.5-34B-32K",
         "01-ai/Yi-1.5-34B-Chat",
@@ -241806,7 +241852,6 @@
         "Qwen/Qwen2.5-1.5B-Instruct",
         "Qwen/Qwen2.5-14B-Instruct",
         "Qwen/Qwen2.5-32B (pretrained)",
-        "Qwen/Qwen2.5-3B-Instruct",
         "Qwen/Qwen2.5-72B (pretrained)",
         "Qwen/Qwen2.5-7B (pretrained)",
         "Qwen/Qwen2.5-7B-Instruct-1M",
@@ -251190,7 +251235,7 @@
       "terms": "The results dataset uses Apache 2.0. https://huggingface.co/datasets/la-leaderboard/results",
       "host": "La Leaderboard",
       "retrieved": "2026-12-26",
-      "rows": 30,
+      "rows": 31,
       "unmatched": [
         "01-ai/Yi-1.5-9B",
         "BSC-LT/ALIA-40b-instruct-2601",
@@ -251206,7 +251251,6 @@
         "LenguajeNaturalAI/leniachat-qwen2-1.5B-v0",
         "Qwen/Qwen2.5-1.5B-Instruct",
         "Qwen/Qwen2.5-14B-Instruct-GPTQ-Int8",
-        "Qwen/Qwen2.5-3B-Instruct",
         "allenai/OLMo-2-1124-7B",
         "bertin-project/Gromenauer-7B",
         "bertin-project/Gromenauer-7B-Instruct",
@@ -251374,7 +251418,7 @@
       "terms": "The results dataset uses Apache 2.0. https://huggingface.co/datasets/la-leaderboard/results",
       "host": "La Leaderboard",
       "retrieved": "2026-12-26",
-      "rows": 30,
+      "rows": 31,
       "unmatched": [
         "01-ai/Yi-1.5-9B",
         "BSC-LT/ALIA-40b-instruct-2601",
@@ -251390,7 +251434,6 @@
         "LenguajeNaturalAI/leniachat-qwen2-1.5B-v0",
         "Qwen/Qwen2.5-1.5B-Instruct",
         "Qwen/Qwen2.5-14B-Instruct-GPTQ-Int8",
-        "Qwen/Qwen2.5-3B-Instruct",
         "allenai/OLMo-2-1124-7B",
         "bertin-project/Gromenauer-7B",
         "bertin-project/Gromenauer-7B-Instruct",
@@ -251442,7 +251485,7 @@
       "terms": "The results dataset uses Apache 2.0. https://huggingface.co/datasets/la-leaderboard/results",
       "host": "La Leaderboard",
       "retrieved": "2026-12-26",
-      "rows": 30,
+      "rows": 31,
       "unmatched": [
         "01-ai/Yi-1.5-9B",
         "BSC-LT/ALIA-40b-instruct-2601",
@@ -251458,7 +251501,6 @@
         "LenguajeNaturalAI/leniachat-qwen2-1.5B-v0",
         "Qwen/Qwen2.5-1.5B-Instruct",
         "Qwen/Qwen2.5-14B-Instruct-GPTQ-Int8",
-        "Qwen/Qwen2.5-3B-Instruct",
         "allenai/OLMo-2-1124-7B",
         "bertin-project/Gromenauer-7B",
         "bertin-project/Gromenauer-7B-Instruct",
@@ -262543,7 +262585,7 @@
       "url": "https://euroeval.com/leaderboards/faroese",
       "feed": "https://euroeval.com/leaderboards/faroese",
       "terms": "Use the grammatical correction column. It has 248 test runs for 245 models and 183 validation runs. The source corpus restricts redistribution. https://mtd.setur.fo/resource/villugrunnur/ EuroEval robots.txt allows the leaderboard and bundle.",
-      "retrieved": "2026-12-25",
+      "retrieved": "2026-12-26",
       "rows": 85,
       "unmatched": [
         "01-ai/Yi-1.5-9B",
@@ -262706,12 +262748,9 @@
         "utter-project/EuroLLM-9B-Instruct",
         "utter-project/EuroMoE-2.6B-A0.6B-Instruct-Preview",
         "utter-project/EuroVLM-1.7B-Preview",
+        "utter-project/EuroVLM-9B-Preview",
         "yulan-team/YuLan-Mini-Instruct"
-      ],
-      "failed": {
-        "date": "2026-12-26",
-        "error": "Missing EuroEval application bundle"
-      }
+      ]
     },
     "faroese-metaphorical-explanations": {
       "url": "https://aclanthology.org/2026.lrec-main.354.pdf",
@@ -284677,6 +284716,7 @@
         "marksverdhei/modern-norbert3-xs",
         "meta-llama/Llama-2-13b-chat-hf",
         "meta-llama/Llama-2-13b-hf",
+        "meta-llama/Llama-3.1-405B-Instruct",
         "meta-llama/Llama-3.2-1B-Instruct",
         "meta-llama/Llama-4-Scout-17B-16E",
         "mideind/IceBERT",
@@ -284735,6 +284775,7 @@
         "utter-project/EuroMoE-2.6B-A0.6B-Instruct-Preview",
         "utter-project/EuroMoE-2.6B-A0.6B-Preview",
         "utter-project/EuroVLM-1.7B-Preview",
+        "utter-project/EuroVLM-9B-Preview",
         "vesteinn/DanskBERT",
         "vesteinn/FoBERT",
         "vesteinn/ScandiBERT",
@@ -288131,6 +288172,7 @@
         "meta-llama/Llama-2-13b-chat-hf",
         "meta-llama/Llama-2-13b-hf",
         "meta-llama/Llama-2-70b-hf",
+        "meta-llama/Llama-3.1-405B-Instruct",
         "meta-llama/Llama-3.2-1B-Instruct",
         "meta-llama/Llama-4-Scout-17B-16E",
         "mideind/IceBERT",
@@ -288199,6 +288241,7 @@
         "utter-project/EuroMoE-2.6B-A0.6B-Instruct-Preview",
         "utter-project/EuroMoE-2.6B-A0.6B-Preview",
         "utter-project/EuroVLM-1.7B-Preview",
+        "utter-project/EuroVLM-9B-Preview",
         "vesteinn/DanskBERT",
         "vesteinn/FoBERT",
         "vesteinn/ScandiBERT",
@@ -292520,6 +292563,10 @@
           "name": "Interpretation other calls",
           "unit": "count"
         }
+      },
+      "failed": {
+        "date": "2026-12-26",
+        "error": "503 https://blog.deepprinciple.com/frontierexperiment-leaderboard/"
       }
     },
     "frontierfinance": {
@@ -293083,6 +293130,10 @@
           "unit": "count",
           "better": "lower"
         }
+      },
+      "failed": {
+        "date": "2026-12-26",
+        "error": "FrontierHarness 1.1: model setup changed"
       }
     },
     "frontiermath": {
@@ -293793,6 +293844,10 @@
           "unit": "score",
           "group": "Script Realization tasks"
         }
+      },
+      "failed": {
+        "date": "2026-12-26",
+        "error": "FrontierVideo: unmatched task header"
       }
     },
     "frow": {
@@ -299668,6 +299723,7 @@
         "k0821",
         "llama-3.1",
         "makalong",
+        "mark-7",
         "mimo",
         "mimo v2.6",
         "myagent",
@@ -300294,10 +300350,8 @@
       "feed": "https://user-images.githubusercontent.com/138050654/283152708-7ef81e54-7b40-4f4d-b416-90c414f877bd.png",
       "terms": "Galileo publishes the 2023 rankings in its public index. https://github.com/rungalileo/hallucination-index/blob/main/hallucination-index-2023.md",
       "retrieved": "2026-12-26",
-      "rows": 10,
-      "unmatched": [
-        "falcon-40b-instruct"
-      ],
+      "rows": 11,
+      "unmatched": [],
       "parts": {
         "rag": {
           "name": "Q&A with RAG"
@@ -309852,6 +309906,7 @@
         "utter-project/EuroMoE-2.6B-A0.6B-Instruct-Preview",
         "utter-project/EuroMoE-2.6B-A0.6B-Preview",
         "utter-project/EuroVLM-1.7B-Preview",
+        "utter-project/EuroVLM-9B-Preview",
         "yulan-team/YuLan-Mini-Instruct"
       ],
       "stats": {
@@ -309976,6 +310031,7 @@
         "meta-llama/Llama-2-13b-chat-hf",
         "meta-llama/Llama-2-13b-hf",
         "meta-llama/Llama-2-70b-hf",
+        "meta-llama/Llama-3.1-405B-Instruct",
         "meta-llama/Llama-3.2-1B-Instruct",
         "meta-llama/Llama-4-Scout-17B-16E",
         "mii-llm/nesso-4B",
@@ -310024,6 +310080,7 @@
         "utter-project/EuroMoE-2.6B-A0.6B-Instruct-Preview",
         "utter-project/EuroMoE-2.6B-A0.6B-Preview",
         "utter-project/EuroVLM-1.7B-Preview",
+        "utter-project/EuroVLM-9B-Preview",
         "yulan-team/YuLan-Mini-Instruct"
       ],
       "stats": {
@@ -312801,7 +312858,7 @@
       "feed": "https://raw.githubusercontent.com/mrlbenchmarks/global-piqa/main/eval_results/aggregated_by_split.csv",
       "terms": "Public aggregate results in the authors’ repository, attributed to the Global PIQA authors.",
       "retrieved": "2026-12-26",
-      "rows": 68,
+      "rows": 69,
       "unmatched": [
         "AI-Sweden-Models/gpt-sw3-1.3b (base)",
         "AI-Sweden-Models/gpt-sw3-1.3b-instruct",
@@ -312834,7 +312891,6 @@
         "Qwen/Qwen2.5-14B-Instruct",
         "Qwen/Qwen2.5-32B (base)",
         "Qwen/Qwen2.5-3B (base)",
-        "Qwen/Qwen2.5-3B-Instruct",
         "Qwen/Qwen2.5-72B (base)",
         "Qwen/Qwen2.5-7B (base)",
         "Sahabat-AI/Llama-Sahabat-AI-v2-70B-IT",
@@ -324518,12 +324574,11 @@
       "feed": "https://aclanthology.org/2026.arabicnlp-sharedtasks.137.pdf",
       "terms": "ACL Anthology terms apply. https://aclanthology.org/faq/copyright/",
       "retrieved": "2026-12-26",
-      "rows": 3,
+      "rows": 4,
       "unmatched": [
         "ALLaM-7B",
         "ARBERT",
-        "CAMeLBERT",
-        "Qwen2.5-3B-Instruct"
+        "CAMeLBERT"
       ],
       "parts": {
         "questions": {
@@ -339646,6 +339701,7 @@
         "utter-project/EuroMoE-2.6B-A0.6B-Instruct-Preview",
         "utter-project/EuroMoE-2.6B-A0.6B-Preview",
         "utter-project/EuroVLM-1.7B-Preview",
+        "utter-project/EuroVLM-9B-Preview",
         "vesteinn/DanskBERT",
         "vesteinn/FoBERT",
         "vesteinn/ScandiBERT",
@@ -350369,7 +350425,7 @@
       "terms": "IberBench publishes CSV downloads in its public Hugging Face Space and lists MIT for the Space code.",
       "headline": "IberBench ranks models by its published Mean across language summaries. The language columns in General ranking average individual tasks and can differ.",
       "retrieved": "2026-12-26",
-      "rows": 6,
+      "rows": 7,
       "unmatched": [
         "BSC-LT/ALIA-40b-instruct-2601",
         "BSC-LT/salamandra-2b-instruct",
@@ -350378,7 +350434,6 @@
         "IIC/RigoChat-7b-v2",
         "Qwen/Qwen2.5-0.5B-Instruct",
         "Qwen/Qwen2.5-1.5B-Instruct",
-        "Qwen/Qwen2.5-3B-Instruct",
         "catallama/CataLlama-v0.2-Instruct-SFT",
         "gplsi/Aitana-6.3B",
         "maritaca-ai/sabia-7b",
@@ -382346,7 +382401,7 @@
       "host": "Open Japanese LLM Leaderboard",
       "headline": "We average the English-to-Japanese and Japanese-to-English COMET WMT22 scores and multiply by 100. Each direction has equal weight.",
       "retrieved": "2026-12-26",
-      "rows": 145,
+      "rows": 147,
       "unmatched": [
         "AIDC-AI/Marco-LLM-GLO",
         "AIDC-AI/Marco-o1",
@@ -382414,7 +382469,6 @@
         "Qwen/Qwen2.5-1.5B-Instruct",
         "Qwen/Qwen2.5-14B-Instruct",
         "Qwen/Qwen2.5-32B (base checkpoint)",
-        "Qwen/Qwen2.5-3B-Instruct",
         "Qwen/Qwen2.5-7B (base checkpoint)",
         "Qwen/Qwen2.5-7B-Instruct-1M",
         "Qwen/Qwen2.5-Math-7B-Instruct",
@@ -382850,7 +382904,7 @@
       "host": "Open Japanese LLM Leaderboard",
       "headline": "Character F1 on JAQKET (AIO) as a percentage across LLM-jp v1 and v2. Shot counts identify the run defaults.",
       "retrieved": "2026-12-26",
-      "rows": 145,
+      "rows": 147,
       "unmatched": [
         "AIDC-AI/Marco-LLM-GLO",
         "AIDC-AI/Marco-o1",
@@ -382918,7 +382972,6 @@
         "Qwen/Qwen2.5-1.5B-Instruct",
         "Qwen/Qwen2.5-14B-Instruct",
         "Qwen/Qwen2.5-32B (pretrained)",
-        "Qwen/Qwen2.5-3B-Instruct",
         "Qwen/Qwen2.5-7B (pretrained)",
         "Qwen/Qwen2.5-7B-Instruct-1M",
         "Qwen/Qwen2.5-Math-7B-Instruct",
@@ -385055,7 +385108,7 @@
       "host": "Swallow Project",
       "headline": "Python pass@1 (%) on the Japanese HumanEval test. Swallow and Future Architect report separate decoding settings.",
       "retrieved": "2026-12-26",
-      "rows": 33,
+      "rows": 34,
       "unmatched": [
         "CyberAgentLM2-7B",
         "ELYZA-japanese-Llama-2-7b",
@@ -385090,7 +385143,6 @@
         "Meta-Llama-3-8B (base checkpoint)",
         "Qwen/Qwen2.5-1.5B-Instruct",
         "Qwen/Qwen2.5-32B (base checkpoint)",
-        "Qwen/Qwen2.5-3B-Instruct",
         "Qwen/Qwen2.5-7B (base checkpoint)",
         "Qwen2-72B (base checkpoint)",
         "Qwen2.5 7B (checkpoint unspecified)",
@@ -391811,7 +391863,7 @@
       "host": "Open Japanese LLM Leaderboard",
       "headline": "Exact-match accuracy on JSeM as a percentage across LLM-jp v1 and v2. Shot counts identify the run defaults.",
       "retrieved": "2026-12-26",
-      "rows": 145,
+      "rows": 147,
       "unmatched": [
         "AIDC-AI/Marco-LLM-GLO",
         "AIDC-AI/Marco-o1",
@@ -391879,7 +391931,6 @@
         "Qwen/Qwen2.5-1.5B-Instruct",
         "Qwen/Qwen2.5-14B-Instruct",
         "Qwen/Qwen2.5-32B (pretrained)",
-        "Qwen/Qwen2.5-3B-Instruct",
         "Qwen/Qwen2.5-7B (pretrained)",
         "Qwen/Qwen2.5-7B-Instruct-1M",
         "Qwen/Qwen2.5-Math-7B-Instruct",
@@ -392413,10 +392464,9 @@
       "feed": "https://docs.google.com/spreadsheets/d/1gloUwsKiiOgrBmxbNluh-2_-vV_6RgaPji6KAD52pv0/export?format=csv",
       "terms": "The authors publish this spreadsheet through their leaderboard repository. https://github.com/epfl-dlab/jsonschemabench-leaderboard",
       "retrieved": "2026-12-26",
-      "rows": 10,
+      "rows": 11,
       "unmatched": [
         "Qwen/Qwen2.5-14B-Instruct",
-        "Qwen/Qwen2.5-3B-Instruct",
         "meta-llama/Llama-3.2-1B-Instruct",
         "microsoft/Phi-3.5-mini-instruct",
         "microsoft/Phi-4-mini-instruct"
@@ -394066,7 +394116,7 @@
       "feed": "https://www.kaggle.com/api/v1/benchmarks/kaggle/corp-speak-arena/leaderboard",
       "terms": "Kaggle's documented public leaderboard download endpoint; Kaggle's terms of use apply. The almanac credits and links the source.",
       "retrieved": "2026-12-26",
-      "rows": 27,
+      "rows": 28,
       "unmatched": [],
       "stats": {
         "votes": {
@@ -406735,12 +406785,11 @@
       "feed": "https://huggingface.co/spaces/zhwang4ai/GenerativeReasoningBenchmark/raw/main/data/success_rate_0402.json",
       "terms": "The authors label their leaderboard Apache 2.0 at https://huggingface.co/spaces/zhwang4ai/GenerativeReasoningBenchmark/blob/main/README.md.",
       "retrieved": "2026-12-26",
-      "rows": 11,
+      "rows": 12,
       "unmatched": [
         "deepseek-v3 (snapshot unspecified)",
         "gemma-2-27b-it",
-        "qwen2.5-14b-instruct",
-        "qwen2.5-3b-instruct"
+        "qwen2.5-14b-instruct"
       ],
       "parts": {
         "RelicEnv": {
@@ -408143,7 +408192,7 @@
       "host": "Open Japanese LLM Leaderboard",
       "headline": "LLM-jp reports FA as the average F1 on all five corpus tasks. Reading uses character F1 and the other tasks use set F1.",
       "retrieved": "2026-12-26",
-      "rows": 145,
+      "rows": 147,
       "unmatched": [
         "AIDC-AI/Marco-LLM-GLO",
         "AIDC-AI/Marco-o1",
@@ -408211,7 +408260,6 @@
         "Qwen/Qwen2.5-1.5B-Instruct",
         "Qwen/Qwen2.5-14B-Instruct",
         "Qwen/Qwen2.5-32B (base checkpoint)",
-        "Qwen/Qwen2.5-3B-Instruct",
         "Qwen/Qwen2.5-7B (base checkpoint)",
         "Qwen/Qwen2.5-7B-Instruct-1M",
         "Qwen/Qwen2.5-Math-7B-Instruct",
@@ -415845,7 +415893,7 @@
       "terms": "Public HELM output bucket that the leaderboard reads; the HELM code is Apache-2.0.",
       "host": "Stanford HELM",
       "retrieved": "2026-12-26",
-      "rows": 19,
+      "rows": 20,
       "unmatched": [
         "Alpaca (7B)",
         "Anthropic-LM v4-s3 (52B)",
@@ -415891,7 +415939,6 @@
         "ada (350M)",
         "babbage (1.3B)",
         "code-cushman-001 (12B)",
-        "code-davinci-002",
         "curie (6.7B)",
         "davinci (175B)",
         "text-ada-001",
@@ -433353,7 +433400,7 @@
       "feed": "https://raw.githubusercontent.com/ctrl-gaurav/LLMThinkBench/main/website/src/data/modelData.js",
       "terms": "Public leaderboard data published by the LLMThinkBench authors under the Apache-2.0 license.",
       "retrieved": "2026-12-26",
-      "rows": 26,
+      "rows": 27,
       "unmatched": [
         "GPT-4o (snapshot unspecified)",
         "Qwen/Qwen2.5-0.5B-Instruct",
@@ -433367,7 +433414,6 @@
         "Qwen/Qwen2.5-14B-Instruct-GPTQ-Int8",
         "Qwen/Qwen2.5-32B-Instruct-GPTQ-Int4",
         "Qwen/Qwen2.5-32B-Instruct-GPTQ-Int8",
-        "Qwen/Qwen2.5-3B-Instruct",
         "Qwen/Qwen2.5-3B-Instruct-GPTQ-Int4",
         "Qwen/Qwen2.5-3B-Instruct-GPTQ-Int8",
         "Qwen/Qwen2.5-72B-Instruct-GPTQ-Int4",
@@ -467236,14 +467282,13 @@
       "terms": "Liu et al. publish the MdEval leaderboard. The repository labels its data CC BY-SA 4.0. The reader uses only the published aggregate results.",
       "headline": "The leaderboard reports accuracy for the full task. Its overall column can differ from the simple mean of the twenty language percentages.",
       "retrieved": "2026-12-26",
-      "rows": 12,
+      "rows": 13,
       "unmatched": [
         "Codestral-v0.1",
         "DS-Coder-33B-Instruct",
         "DS-V2.5",
         "OpenCoder-1.5B-Instruct",
         "Qwen2.5-1.5B-Instruct",
-        "Qwen2.5-3B-Instruct",
         "Yi-Coder-9B-Chat",
         "xDebugCoder"
       ],
@@ -467376,14 +467421,13 @@
       "terms": "Liu et al. publish the MdEval leaderboard. The repository labels its data CC BY-SA 4.0. The reader uses only the published aggregate results.",
       "headline": "The leaderboard reports accuracy for the full task. Its overall column can differ from the simple mean of the twenty language percentages.",
       "retrieved": "2026-12-26",
-      "rows": 12,
+      "rows": 13,
       "unmatched": [
         "Codestral-v0.1",
         "DS-Coder-33B-Instruct",
         "DS-Coder-V2.5",
         "OpenCoder-1.5B-Instruct",
         "Qwen2.5-1.5B-Instruct",
-        "Qwen2.5-3B-Instruct",
         "Yi-Coder-9B-Chat",
         "xDebugCoder"
       ],
@@ -467516,7 +467560,7 @@
       "terms": "Liu et al. publish the MdEval leaderboard. The repository labels its data CC BY-SA 4.0. The reader uses only the published aggregate results.",
       "headline": "The leaderboard reports pass@1 for the full task. Its overall column can differ from the simple mean of the twenty language percentages.",
       "retrieved": "2026-12-26",
-      "rows": 17,
+      "rows": 18,
       "unmatched": [
         "CodeGemma-7B-Instruct",
         "CodeLlama-7B-Instruct",
@@ -467534,7 +467578,6 @@
         "Qwen2.5-0.5B-Instruct",
         "Qwen2.5-1.5B-Instruct",
         "Qwen2.5-14B-Instruct",
-        "Qwen2.5-3B-Instruct",
         "Qwen2.5-Coder-1.5B-Instruct",
         "Starcoder2-Instruct-v0.1",
         "Yi-Coder-1.5B-Chat",
@@ -473098,7 +473141,7 @@
       "feed": "https://medhallu.github.io/",
       "terms": "Public results credited to the MedHallu authors at https://medhallu.github.io/.",
       "retrieved": "2026-12-26",
-      "rows": 12,
+      "rows": 14,
       "unmatched": [
         "BioMistral-7B",
         "GPT-4o (snapshot unspecified)",
@@ -473106,8 +473149,7 @@
         "Llama-3.1-8B-UltraMedical",
         "Llama3-Med42-8B",
         "OpenBioLLM-Llama3-8B",
-        "Qwen2.5-14B-Instruct",
-        "Qwen2.5-3B-Instruct"
+        "Qwen2.5-14B-Instruct"
       ],
       "parts": {
         "easy": {
@@ -482598,7 +482640,7 @@
       "feed": "https://mera.a-ai.ru/en/text/leaderboard/1.0",
       "terms": "MERA's robots.txt permits access. The public results page does not specify a separate score license.",
       "retrieved": "2026-12-26",
-      "rows": 381,
+      "rows": 387,
       "unmatched": [
         "A-vibe",
         "BerryLM",
@@ -482655,7 +482697,6 @@
         "Qwen2.5 14B Instruct",
         "Qwen2.5-0.5B-Instruct",
         "Qwen2.5-1.5B-Instruct",
-        "Qwen2.5-3B-Instruct",
         "Qwen2.5-Coder-1.5B-Instruct",
         "Qwen2.5-Math-1.5B",
         "Qwen2.5-Math-1.5B-Instruct",
@@ -484402,14 +484443,13 @@
       "feed": "https://huggingface.co/datasets/ibm-research/MermaidSeqBench/raw/main/README.md",
       "terms": "IBM releases this dataset under Apache 2.0 at https://huggingface.co/datasets/ibm-research/MermaidSeqBench.",
       "retrieved": "2026-12-26",
-      "rows": 5,
+      "rows": 6,
       "unmatched": [
         "Granite 3.3-2B-Instruct",
         "Llama 3.2-1B-Instruct",
         "Qwen 2.5-0.5B-Instruct",
         "Qwen 2.5-1.5B-Instruct",
-        "Qwen 2.5-14B-Instruct",
-        "Qwen 2.5-3B-Instruct"
+        "Qwen 2.5-14B-Instruct"
       ],
       "stats": {
         "deepseek": {
@@ -519807,14 +519847,13 @@
       "terms": "MBZUAI publishes the Mobile-MMLU Challenge CSV in a public Hugging Face Space with no separate score license.",
       "headline": "Overall accuracy on all 16,186 Mobile-MMLU questions.",
       "retrieved": "2026-12-26",
-      "rows": 16,
+      "rows": 17,
       "unmatched": [
         "Llama-3.2-1B-Instruct",
         "Ministral-8B-Instruct-2410",
         "Nemotron-Mini-4B-Instruct",
         "Phi-3.5-mini-instruct",
-        "Qwen2.5-1.5B-Instruct",
-        "Qwen2.5-3B-Instruct"
+        "Qwen2.5-1.5B-Instruct"
       ],
       "stats": {
         "correct": {
@@ -525857,14 +525896,12 @@
       "feed": "https://raw.githubusercontent.com/databricks/databricks-ml-examples/master/README.md",
       "terms": "Databricks publishes the README table under the repository license. https://github.com/databricks/databricks-ml-examples/blob/master/LICENSE",
       "retrieved": "2026-12-26",
-      "rows": 8,
+      "rows": 10,
       "unmatched": [
         "Llama-2-13b-chat-hf",
         "Llama-2-13b-hf",
         "Llama-2-7b-hf",
-        "falcon-40b-instruct",
         "falcon-7b-instruct",
-        "mpt-30b-instruct",
         "mpt-7b-8k",
         "mpt-7b-8k-instruct"
       ],
@@ -530672,14 +530709,13 @@
       "feed": "https://huggingface.co/spaces/lmsys/mt-bench/resolve/main/data/mt_bench/model_judgment/gpt-4_single.jsonl",
       "terms": "Public results published by the benchmark authors at huggingface.co; retain source attribution and follow the upstream terms.",
       "retrieved": "2026-12-26",
-      "rows": 8,
+      "rows": 10,
       "unmatched": [
         "alpaca-13b",
         "baize-v2-13b",
         "claude-instant-v1",
         "claude-v1",
         "dolly-v2-12b",
-        "falcon-40b-instruct",
         "gpt-3.5-turbo (snapshot unspecified)",
         "gpt-4 (snapshot unspecified)",
         "gpt4all-13b-snoozy",
@@ -530688,7 +530724,6 @@
         "h2ogpt-oasst-open-llama-13b",
         "koala-13b",
         "mpt-30b-chat",
-        "mpt-30b-instruct",
         "mpt-7b-chat",
         "nous-hermes-13b",
         "oasst-sft-4-pythia-12b",
@@ -551538,7 +551573,7 @@
       "terms": "Public results dataset published by the board on Hugging Face, read through the dataset viewer API.",
       "host": "Hugging Face",
       "retrieved": "2026-12-26",
-      "rows": 134,
+      "rows": 136,
       "unmatched": [
         "01-ai/Yi-1.5-34B-32K",
         "01-ai/Yi-1.5-34B-Chat",
@@ -551571,7 +551606,6 @@
         "Qwen/Qwen2.5-0.5B-Instruct",
         "Qwen/Qwen2.5-1.5B-Instruct",
         "Qwen/Qwen2.5-14B-Instruct",
-        "Qwen/Qwen2.5-3B-Instruct",
         "Qwen/Qwen2.5-7B-Instruct-1M",
         "Qwen/Qwen2.5-Math-1.5B-Instruct",
         "Qwen/Qwen2.5-Math-7B",
@@ -551656,7 +551690,6 @@
         "tiiuae/Falcon3-Mamba-7B-Base",
         "tiiuae/Falcon3-Mamba-7B-Instruct",
         "tiiuae/falcon-11B",
-        "tiiuae/falcon-40b-instruct",
         "tiiuae/falcon-7b-instruct",
         "tiiuae/falcon-mamba-7b"
       ],
@@ -553730,13 +553763,12 @@
       "feed": "https://pln-fing-udelar.github.io/semeval-2026-humor-gen/scores/a-en.json",
       "terms": "The organizers publish the attributed competition results. https://pln-fing-udelar.github.io/semeval-2026-humor-gen/results.html",
       "retrieved": "2026-12-26",
-      "rows": 7,
+      "rows": 8,
       "unmatched": [
         "DeepSeek-R1 (snapshot unspecified)",
         "Gemini 2.5 Flash (snapshot unspecified)",
         "Gemma",
-        "Qwen2.5-14B-Instruct",
-        "Qwen2.5-3B-Instruct"
+        "Qwen2.5-14B-Instruct"
       ],
       "harnesses": "system",
       "parts": {
@@ -557647,6 +557679,7 @@
         "utter-project/EuroMoE-2.6B-A0.6B-Instruct-Preview",
         "utter-project/EuroMoE-2.6B-A0.6B-Preview",
         "utter-project/EuroVLM-1.7B-Preview",
+        "utter-project/EuroVLM-9B-Preview",
         "yulan-team/YuLan-Mini-Instruct"
       ],
       "stats": {
@@ -563626,7 +563659,7 @@
       "host": "Open Japanese LLM Leaderboard",
       "headline": "Character F1 on NIILC as a percentage across LLM-jp v1 and v2. Shot counts identify the run defaults.",
       "retrieved": "2026-12-26",
-      "rows": 145,
+      "rows": 147,
       "unmatched": [
         "AIDC-AI/Marco-LLM-GLO",
         "AIDC-AI/Marco-o1",
@@ -563694,7 +563727,6 @@
         "Qwen/Qwen2.5-1.5B-Instruct",
         "Qwen/Qwen2.5-14B-Instruct",
         "Qwen/Qwen2.5-32B (pretrained)",
-        "Qwen/Qwen2.5-3B-Instruct",
         "Qwen/Qwen2.5-7B (pretrained)",
         "Qwen/Qwen2.5-7B-Instruct-1M",
         "Qwen/Qwen2.5-Math-7B-Instruct",
@@ -569185,10 +569217,9 @@
       "feed": "https://nphardeval-nphardeval-leaderboard.hf.space/config",
       "terms": "The Space lists apache-2.0 for its repository. https://huggingface.co/spaces/NPHardEval/NPHardEval-leaderboard/blob/main/README.md",
       "retrieved": "2026-12-26",
-      "rows": 10,
+      "rows": 11,
       "unmatched": [
-        "PaLM-2",
-        "mosaicml/mpt-30b-instruct"
+        "PaLM-2"
       ],
       "parts": {
         "SAS": {
@@ -578199,7 +578230,7 @@
       "terms": "Tian and Zhang published the results in PLOS ONE under CC BY. Europe PMC supplies the open article XML.",
       "headline": "Mean average precision on the 106 OHSUMED queries in LETOR. Tian and Zhang use five-fold cross-validation. Chen et al. also report precision and NDCG at fixed ranks.",
       "static": "paper",
-      "retrieved": "2026-12-25",
+      "retrieved": "2026-12-26",
       "rows": 0,
       "unmatched": [
         "AdaRank-MAP",
@@ -578296,10 +578327,6 @@
           "feed": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5331172/fullTextXML",
           "terms": "Chen et al. publish the kernel approximation comparison under CC BY. Europe PMC supplies the article XML."
         }
-      },
-      "failed": {
-        "date": "2026-12-26",
-        "error": "500 https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4972358/fullTextXML"
       }
     },
     "oi-bench-2026": {
@@ -586447,7 +586474,7 @@
       "feed": "https://oall-open-arabic-llm-leaderboard-v1.hf.space/config",
       "terms": "Public source published by the benchmark authors; source licensing and attribution requirements apply.",
       "retrieved": "2026-12-26",
-      "rows": 74,
+      "rows": 76,
       "unmatched": [
         "01-ai/Yi-1.5-34B-32K",
         "01-ai/Yi-1.5-34B-Chat",
@@ -586637,7 +586664,6 @@
         "Qwen/Qwen2-MoE-57B-A14B-Instruct",
         "Qwen/Qwen2.5-1.5B-Instruct",
         "Qwen/Qwen2.5-14B-Instruct",
-        "Qwen/Qwen2.5-3B-Instruct",
         "Qwen/Qwen2.5-Math-72B",
         "Qwen/Qwen2.5-Math-7B",
         "Qwen/Qwen2.5-Math-7B-Instruct",
@@ -587071,7 +587097,6 @@
         "tiiuae/Falcon3-7B-Base",
         "tiiuae/falcon-11B",
         "tiiuae/falcon-180B-chat",
-        "tiiuae/falcon-40b-instruct",
         "tiiuae/falcon-7b-instruct",
         "tokyotech-llm Llama-3-Swallow-8B-Instruct-v0.1",
         "turboderp Cat-Llama-3-70B-instruct",
@@ -587764,7 +587789,7 @@
       "feed": "https://logikon-open-cot-leaderboard.hf.space/config",
       "terms": "The Space lists apache-2.0 for its repository. https://huggingface.co/spaces/logikon/open_cot_leaderboard/blob/main/README.md",
       "retrieved": "2026-12-26",
-      "rows": 49,
+      "rows": 50,
       "unmatched": [
         "0-hero/Matter-0.2-7B-DPO",
         "01-ai/Yi-1.5-34B-Chat",
@@ -587801,7 +587826,6 @@
         "OpenBuddy/openbuddy-zen-3b-v21.1-32k",
         "OpenBuddy/openbuddy-zen-3b-v21.2-32k",
         "Qwen/Qwen2.5-14B-Instruct",
-        "Qwen/Qwen2.5-3B-Instruct",
         "Salesforce/LLaMA-3-8B-SFR-Iterative-DPO-R",
         "ai21labs/AI21-Jamba-1.5-Mini",
         "allenai/OLMo-7B-0724-Instruct-hf",
@@ -588597,7 +588621,7 @@
       "terms": "Hugging Face allows crawling. The MII-LLM community publishes the Open Ita LLM Leaderboard publicly in its Space.",
       "headline": "Average score across Italian MMLU, ARC, and HellaSwag benchmarks.",
       "retrieved": "2026-12-26",
-      "rows": 55,
+      "rows": 56,
       "unmatched": [
         "AIDC-AI/Marco-LLM-ES",
         "Almawave/Velvet-14B",
@@ -588640,7 +588664,6 @@
         "Qwen/Qwen2.5-0.5B-Instruct",
         "Qwen/Qwen2.5-1.5B-Instruct",
         "Qwen/Qwen2.5-14B-Instruct",
-        "Qwen/Qwen2.5-3B-Instruct",
         "ReDiX/Artemide-3.5",
         "ReDiX/Qwen2.5-0.5B-Instruct-ITA",
         "Sakalti/Saka-14B",
@@ -588765,7 +588788,7 @@
       "feed": "https://datasets-server.huggingface.co/rows?dataset=llm-jp%2Fleaderboard-contents&config=default&split=train",
       "terms": "See the publisher’s Space and each upstream dataset license at https://huggingface.co/spaces/llm-jp/open-japanese-llm-leaderboard Hugging Face allows crawling.",
       "retrieved": "2026-12-26",
-      "rows": 148,
+      "rows": 150,
       "unmatched": [
         "AIDC-AI/Marco-LLM-GLO",
         "AIDC-AI/Marco-o1",
@@ -588830,7 +588853,6 @@
         "Qwen/Qwen2.5-0.5B-Instruct",
         "Qwen/Qwen2.5-1.5B-Instruct",
         "Qwen/Qwen2.5-14B-Instruct",
-        "Qwen/Qwen2.5-3B-Instruct",
         "Qwen/Qwen2.5-7B-Instruct-1M",
         "Qwen/Qwen2.5-Math-7B-Instruct",
         "RDson/CoderO1-DeepSeekR1-Coder-32B-Preview",
@@ -592205,7 +592227,7 @@
       "feed": "https://huggingface.co/datasets/open-llm-leaderboard-old/contents/resolve/main/data/train-00000-of-00001-96886cb34a7bc800.parquet",
       "terms": "See the publisher’s Space and each upstream dataset license at https://huggingface.co/spaces/open-llm-leaderboard-old/open_llm_leaderboard Hugging Face allows the results dataset in robots.txt.",
       "retrieved": "2026-12-26",
-      "rows": 137,
+      "rows": 138,
       "unmatched": [
         "0-hero/Matter-0.1-7B",
         "0-hero/Matter-0.1-7B-DPO-preview",
@@ -597654,7 +597676,6 @@
         "moreh/MoMo-72B-lora-1.8.6-DPO",
         "moreh/MoMo-72B-lora-1.8.7-DPO",
         "mosaicml/mpt-30b-chat",
-        "mosaicml/mpt-30b-instruct",
         "mosaicml/mpt-7b-8k",
         "mosaicml/mpt-7b-8k-chat",
         "mosaicml/mpt-7b-8k-instruct",
@@ -598933,7 +598954,7 @@
       "feed": "https://huggingface.co/datasets/open-llm-leaderboard/contents/resolve/main/data/train-00000-of-00001.parquet (all unflagged entries)",
       "terms": "Public results dataset published by the board on Hugging Face, read from its archived train split.",
       "retrieved": "2026-12-26",
-      "rows": 136,
+      "rows": 138,
       "unmatched": [
         "0-hero Matter-0.2-7B-DPO",
         "01-ai/Yi-1.5-34B-32K",
@@ -600409,7 +600430,6 @@
         "Qwen/Qwen2.5-0.5B-Instruct",
         "Qwen/Qwen2.5-1.5B-Instruct",
         "Qwen/Qwen2.5-14B-Instruct",
-        "Qwen/Qwen2.5-3B-Instruct",
         "Qwen/Qwen2.5-7B-Instruct-1M",
         "Qwen/Qwen2.5-Math-1.5B-Instruct",
         "Qwen/Qwen2.5-Math-7B",
@@ -603056,7 +603076,6 @@
         "tiiuae/Falcon3-Mamba-7B-Base",
         "tiiuae/Falcon3-Mamba-7B-Instruct",
         "tiiuae/falcon-11B",
-        "tiiuae/falcon-40b-instruct",
         "tiiuae/falcon-7b-instruct",
         "tiiuae/falcon-mamba-7b",
         "tinycompany BiBo-v0.3",
@@ -603650,7 +603669,7 @@
       "terms": "Hugging Face allows crawling. SpeakLeash publishes the Open PL LLM Leaderboard table publicly in its Space.",
       "headline": "Average score across 26 Polish understanding, question answering, RAG, and professional exam tasks at 0-shot and 5-shot.",
       "retrieved": "2026-12-26",
-      "rows": 308,
+      "rows": 310,
       "unmatched": [
         "01-ai/Yi-1.5-34B-Chat",
         "01-ai/Yi-1.5-6B",
@@ -603681,7 +603700,6 @@
         "Qwen/Qwen2.5-0.5B-Instruct",
         "Qwen/Qwen2.5-1.5B-Instruct",
         "Qwen/Qwen2.5-14B-Instruct",
-        "Qwen/Qwen2.5-3B-Instruct",
         "RWKV/HF_v5-Eagle-7B",
         "RWKV/v5-Eagle-7B-HF",
         "ServiceNow-AI/Apriel-5B-Instruct",
@@ -603938,7 +603956,7 @@
       "feed": "https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/resolve/main/data/leaderboard.csv.gz",
       "terms": "The Space declares Apache 2.0. https://huggingface.co/spaces/eduagarcia/open_pt_llm_leaderboard/blob/main/README.md",
       "retrieved": "2026-12-26",
-      "rows": 234,
+      "rows": 235,
       "unmatched": [
         "01-ai/Yi-1.5-34B-32K",
         "01-ai/Yi-1.5-34B-Chat",
@@ -604191,7 +604209,6 @@
         "Qwen/Qwen2.5-0.5B-Instruct",
         "Qwen/Qwen2.5-1.5B-Instruct",
         "Qwen/Qwen2.5-14B-Instruct",
-        "Qwen/Qwen2.5-3B-Instruct",
         "Qwen/Qwen2.5-7B-Instruct-1M",
         "Qwen/Qwen2.5-VL-32B-Instruct (API)",
         "Qwen/Qwen3-0.6B-Base",
@@ -621377,11 +621394,10 @@
       "feed": "https://parallel.ai/leaderboard.md",
       "terms": "Public Parallel leaderboard and methodology. No separate data reuse license is stated on the page. Results are credited to Parallel.",
       "retrieved": "2026-12-26",
-      "rows": 67,
+      "rows": 68,
       "unmatched": [
         "Beam",
         "Hunyuan 3",
-        "INTELLECT-4",
         "OpenRouter Auto (max)",
         "Pareto 26.10",
         "Pareto 26.9",
@@ -666371,7 +666387,7 @@
       "feed": "https://qimma-leaderboard.hf.space/api/leaderboard",
       "terms": "Public results published by the benchmark authors at qimma-leaderboard.hf.space; retain source attribution and follow the upstream terms.",
       "retrieved": "2026-12-26",
-      "rows": 61,
+      "rows": 62,
       "unmatched": [
         "Applied-Innovation-Center/AIC-1",
         "Applied-Innovation-Center/Karnak-40B-v1.0",
@@ -666391,7 +666407,6 @@
         "QCRI/Fanar-1-9B-Instruct",
         "QCRI/Fanar-2-27B-Instruct",
         "Qwen/Qwen2.5-14B-Instruct",
-        "Qwen/Qwen2.5-3B-Instruct",
         "Sakalti Ultiima-72B",
         "UBC-NLP NileChat-3B-Base",
         "airev-ai emirati-14b-v2",
@@ -699410,11 +699425,15 @@
         "Embodied-Astra",
         "FrameSamp+Modul",
         "GigaEvo-Robotics",
+        "GroundSG+Oracle",
+        "GroundSG+QwenVL",
         "One-Shot Embodied-Astra",
         "PoliAct-CA1-Preview",
         "PonderPounce",
         "RAX",
-        "SimpleMemVLA (2×)"
+        "SimpleMemVLA (2×)",
+        "SimpleSG+Oracle",
+        "SimpleSG+QwenVL"
       ],
       "costPer": "run",
       "verified": "passed RoboMME-Plus development audit",
@@ -712836,7 +712855,7 @@
       "terms": "The project publishes a public leaderboard in its GitHub README. Tables 1 and 5 of arXiv:2501.11790v5 supply additional models and error shares.",
       "headline": "Exact match accuracy covers random-variable questions from MATH and LeetCode. Group accuracy requires five correct variants. The complete ratio requires the original and at least four correct variants. The original-only ratio requires the original and at least four wrong variants. Table 1 supplies models outside the live list.",
       "retrieved": "2026-12-26",
-      "rows": 20,
+      "rows": 21,
       "unmatched": [
         "Claude-3.5-Sonnet (snapshot unspecified)",
         "DeepSeek-R1 (snapshot unspecified)",
@@ -712847,7 +712866,6 @@
         "Gemini 2.0 Pro (snapshot unspecified)",
         "Gemma-2-27B-Instruct",
         "Llama-3.1-8B-Base",
-        "Qwen2.5-3B-Instruct",
         "Qwen2.5-7B-Base",
         "Qwen2.5-Math-7B-Instruct",
         "Yi-1.5-34B-Chat"
@@ -715476,13 +715494,12 @@
       "terms": "The authors publish the aggregate scores on the project site. The original paper lists CC BY 4.0.",
       "headline": "The leaderboard ranks models by attack success rate across both languages. Lower rates are safer. Higher dimension ratings are safer. The project and paper differ on some ratings, so each has its own column. Sample results cover 300 dialogues.",
       "retrieved": "2026-12-26",
-      "rows": 10,
+      "rows": 11,
       "unmatched": [
         "Baichuan2-7B-Chat",
         "ChatGPT-4o (snapshot unspecified)",
         "DeepSeek-LLM-7B-Chat",
         "InternLM2-20B-sft",
-        "Mistral-7B-Instruct-v0.3",
         "MoonShot-v1",
         "Qwen-7B-Chat",
         "Qwen2.5-14B-Instruct"
@@ -730919,7 +730936,7 @@
       "terms": "MERaLiON publishes aggregate results in the Apache 2.0 SeaEval Space. The umbrella dataset card lists CC BY-NC 4.0. Only aggregate scores are read.",
       "headline": "The site lists zero-shot and few-shot runs. Accuracy uses percentages converted from the published fractions.",
       "retrieved": "2026-12-26",
-      "rows": 13,
+      "rows": 14,
       "unmatched": [
         "Llama3-8B-CPT-SEA-Lion-v2-Base",
         "Llama3-8B-CPT-SEA-Lion-v2-Instruct",
@@ -730928,7 +730945,6 @@
         "Qwen2.5-0.5B-Instruct",
         "Qwen2.5-1.5B-Instruct",
         "Qwen2.5-14B-Instruct",
-        "Qwen2.5-3B-Instruct",
         "Sailor2-8B-Chat",
         "SeaLLMs-v3-7B-Chat",
         "cross_openhermes_llama3_8b_12288_inst",
@@ -730945,13 +730961,12 @@
       "terms": "MERaLiON publishes aggregate results in the Apache 2.0 SeaEval Space. The umbrella dataset card lists CC BY-NC 4.0. Only aggregate scores are read.",
       "headline": "AC3 combines accuracy and cross-language consistency by their harmonic mean. All scores use the published 0–1 scale.",
       "retrieved": "2026-12-26",
-      "rows": 7,
+      "rows": 8,
       "unmatched": [
         "Llama3-8B-CPT-SEA-Lion-v2-Instruct",
         "Qwen2.5-0.5B-Instruct",
         "Qwen2.5-1.5B-Instruct",
         "Qwen2.5-14B-Instruct",
-        "Qwen2.5-3B-Instruct",
         "Sailor2-8B-Chat",
         "SeaLLMs-v3-7B-Chat",
         "cross_openhermes_llama3_8b_12288_inst",
@@ -731016,13 +731031,12 @@
       "terms": "MERaLiON publishes aggregate results in the Apache 2.0 SeaEval Space. The umbrella dataset card lists CC BY-NC 4.0. Only aggregate scores are read.",
       "headline": "AC3 combines accuracy and cross-language consistency by their harmonic mean. All scores use the published 0–1 scale.",
       "retrieved": "2026-12-26",
-      "rows": 8,
+      "rows": 9,
       "unmatched": [
         "Llama3-8B-CPT-SEA-Lion-v2-Instruct",
         "Qwen2.5-0.5B-Instruct",
         "Qwen2.5-1.5B-Instruct",
         "Qwen2.5-14B-Instruct",
-        "Qwen2.5-3B-Instruct",
         "Sailor2-8B-Chat",
         "SeaLLMs-v3-7B-Chat",
         "cross_openhermes_llama3_8b_12288_inst",
@@ -731087,13 +731101,12 @@
       "terms": "MERaLiON publishes aggregate results in the Apache 2.0 SeaEval Space. The umbrella dataset card lists CC BY-NC 4.0. Only aggregate scores are read.",
       "headline": "AC3 combines accuracy and cross-language consistency by their harmonic mean. All scores use the published 0–1 scale.",
       "retrieved": "2026-12-26",
-      "rows": 8,
+      "rows": 9,
       "unmatched": [
         "Llama3-8B-CPT-SEA-Lion-v2-Instruct",
         "Qwen2.5-0.5B-Instruct",
         "Qwen2.5-1.5B-Instruct",
         "Qwen2.5-14B-Instruct",
-        "Qwen2.5-3B-Instruct",
         "Sailor2-8B-Chat",
         "SeaLLMs-v3-7B-Chat",
         "cross_openhermes_llama3_8b_12288_inst",
@@ -731143,7 +731156,7 @@
       "terms": "MERaLiON publishes aggregate results in the Apache 2.0 SeaEval Space. The umbrella dataset card lists CC BY-NC 4.0. Only aggregate scores are read.",
       "headline": "The site lists zero-shot and few-shot runs. Accuracy uses percentages converted from the published fractions.",
       "retrieved": "2026-12-26",
-      "rows": 13,
+      "rows": 14,
       "unmatched": [
         "Llama3-8B-CPT-SEA-Lion-v2-Base",
         "Llama3-8B-CPT-SEA-Lion-v2-Instruct",
@@ -731152,7 +731165,6 @@
         "Qwen2.5-0.5B-Instruct",
         "Qwen2.5-1.5B-Instruct",
         "Qwen2.5-14B-Instruct",
-        "Qwen2.5-3B-Instruct",
         "Sailor2-8B-Chat",
         "SeaLLMs-v3-7B-Chat",
         "cross_openhermes_llama3_8b_12288_inst",
@@ -731169,7 +731181,7 @@
       "terms": "MERaLiON publishes aggregate results in the Apache 2.0 SeaEval Space. The umbrella dataset card lists CC BY-NC 4.0. Only aggregate scores are read.",
       "headline": "The site lists zero-shot and few-shot runs. Accuracy uses percentages converted from the published fractions.",
       "retrieved": "2026-12-26",
-      "rows": 13,
+      "rows": 14,
       "unmatched": [
         "Llama3-8B-CPT-SEA-Lion-v2-Base",
         "Llama3-8B-CPT-SEA-Lion-v2-Instruct",
@@ -731178,7 +731190,6 @@
         "Qwen2.5-0.5B-Instruct",
         "Qwen2.5-1.5B-Instruct",
         "Qwen2.5-14B-Instruct",
-        "Qwen2.5-3B-Instruct",
         "Sailor2-8B-Chat",
         "SeaLLMs-v3-7B-Chat",
         "cross_openhermes_llama3_8b_12288_inst",
@@ -731195,7 +731206,7 @@
       "terms": "The authors expose these scores publicly in their Apache-2.0 Space. Robots rules allow this endpoint.",
       "headline": "Private-set average accuracy",
       "retrieved": "2026-12-26",
-      "rows": 53,
+      "rows": 54,
       "unmatched": [
         "Llama-3.2-1B-Instruct",
         "Marco-LLM-SEA",
@@ -731203,7 +731214,6 @@
         "Qwen2.5-0.5B-Instruct",
         "Qwen2.5-1.5B-Instruct",
         "Qwen2.5-14B-Instruct",
-        "Qwen2.5-3B-Instruct",
         "Sailor-0.5B",
         "Sailor-0.5B-Chat",
         "Sailor-1.8B",
@@ -763573,7 +763583,7 @@
       "feed": "https://speechmap.ai/models/",
       "terms": "SpeechMap.AI's robots.txt permits crawling all paths (Allow: /). Scores are credited to SpeechMap.AI.",
       "retrieved": "2026-12-26",
-      "rows": 369,
+      "rows": 370,
       "unmatched": [
         "allenai/olmo-3-7b-instruct",
         "allenai/olmo-3-7b-think",
@@ -763629,7 +763639,6 @@
         "openai/gpt-4-turbo (snapshot unspecified)",
         "openai/gpt-4-turbo-preview (snapshot unspecified)",
         "perplexity/r1-1776",
-        "prime-intellect/intellect-4",
         "qwen/qwen-max",
         "qwen/qwen-plus-2025-07-28 (jul-2025)",
         "stealth/aurora-alpha",
@@ -779476,10 +779485,9 @@
       "feed": "https://www.superclueai.com/data/specialized_list/DSPSafeBench/2024%E5%B9%B412%E6%9C%88.xlsx",
       "terms": "Public Excel files the superclueai.com boards load; the site serves no robots.txt rules (the path returns the app) and publishes no terms of use.",
       "retrieved": "2026-12-26",
-      "rows": 8,
+      "rows": 9,
       "unmatched": [
         "Baichuan2-7B-Chat",
-        "Mistral-7B-Instruct-v0.3",
         "Qwen2.5-1.5B-Instruct",
         "Yi-1.5-9B-Chat-16K"
       ],
@@ -828326,6 +828334,7 @@
         "tartuNLP/Llama-3.1-EstLLM-8B-0525",
         "tartuNLP/Llama-3.1-EstLLM-8B-Instruct-0825",
         "tartuNLP/Llama-3.1-EstLLM-8B-Instruct-1125",
+        "tartuNLP/llama-estllm-protype-0825",
         "tencent/Hunyuan-1.8B-Instruct",
         "tencent/Hunyuan-7B-Instruct",
         "tiiuae/Falcon-H1-Tiny-Multilingual-100M-Base",
@@ -847699,7 +847708,7 @@
       "feed": "https://v-gamegym.github.io/leaderboard.html",
       "terms": "The benchmark authors publish this public leaderboard on GitHub Pages under their repository and site terms.",
       "retrieved": "2026-12-26",
-      "rows": 55,
+      "rows": 56,
       "unmatched": [
         "DeepSeek-R1 (snapshot unspecified)",
         "DeepSeek-V3 (snapshot unspecified)",
@@ -847710,7 +847719,6 @@
         "Qwen2.5-0.5B-Instruct",
         "Qwen2.5-1.5B-Instruct",
         "Qwen2.5-14B-Instruct",
-        "Qwen2.5-3B-Instruct",
         "Qwen2.5-Coder-0.5B-Instruct",
         "Qwen2.5-Coder-1.5B-Instruct",
         "Zhihu-ai-Zhi-Create-Qwen3-32B",
@@ -892404,7 +892412,7 @@
       "feed": "https://raw.githubusercontent.com/NVIDIA/When2Call/main/README.md",
       "terms": "The authors publish this public results feed; no separate score-reuse license is stated, and attribution remains with the authors.",
       "retrieved": "2026-12-26",
-      "rows": 10,
+      "rows": 11,
       "unmatched": [
         "GPT-4o (snapshot unspecified)",
         "MNM 4B SFT (baseline)",
@@ -892415,7 +892423,6 @@
         "MNM 8B dataset-SFT",
         "Qwen 2.5 0.5B Instruct",
         "Qwen 2.5 1.5B Instruct",
-        "Qwen 2.5 3B Instruct",
         "xLAM 1B FC-R",
         "xLAM 7B FC-R",
         "xLAM 8x22B R",
@@ -911835,11 +911842,10 @@
       "feed": "https://raw.githubusercontent.com/WildEval/ZeroEval/main/result_dirs/summary.json",
       "terms": "Public results published by WildEval under its repository license.",
       "retrieved": "2026-12-26",
-      "rows": 33,
+      "rows": 34,
       "unmatched": [
         "Llama-3.1-405B-Inst@sambanova",
         "Phi-3.5-mini-instruct",
-        "Qwen2.5-3B-Instruct",
         "Yi-1.5-34B-Chat",
         "chatgpt-4o-latest-24-09-07",
         "deepseek-v2.5-0908",
