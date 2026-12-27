@@ -1,12 +1,20 @@
+import { modelTables } from '../lib/boards/omneky-models.ts';
+import { checkCards } from '../lib/boards/omneky.ts';
 import { tables, text } from '../lib/html.ts';
 import { fetchText } from '../lib/util.ts';
 import type { Leaderboard, LeaderboardRow } from './types.ts';
 
 const feed = 'https://www.omneky.com/tastebench/model-evals/video';
-const publishers = new Map([
-  ['Muse Video 2', 'Meta'], ['Seedance 2.5', 'ByteDance'], ['Kling 4.0', 'Kuaishou'],
-  ['MiniMax H3', 'MiniMax'], ['Wan 3.0', 'Alibaba'], ['Grok Imagine Video 1.5', 'xAI'],
-  ['Gemini Omni 1.2 Flash', 'Google'], ['Seedance 2.0', 'ByteDance'], ['Happy Horse 1.1', 'Alibaba'],
+const roster = new Map<string, [string, string]>([
+  ['Muse Video 2', ['meta-muse-video-2', 'Meta']],
+  ['Seedance 2.5', ['bytedance-seedance-2-5', 'ByteDance']],
+  ['Kling 4.0', ['kuaishou-kling-4', 'Kuaishou']],
+  ['MiniMax H3', ['minimax-h3', 'MiniMax']],
+  ['Wan 3.0', ['alibaba-wan-3', 'Alibaba']],
+  ['Grok Imagine Video 1.5', ['xai-grok-imagine-video-1-5', 'xAI']],
+  ['Gemini Omni 1.2 Flash', ['google-gemini-omni-1-2', 'Google']],
+  ['Seedance 2.0', ['bytedance-seedance-2-0', 'ByteDance']],
+  ['Happy Horse 1.1', ['alibaba-happy-horse-1-1', 'Alibaba']],
 ]);
 
 // The visible desktop table and the separate mobile cards repeat the same comparisons.
@@ -21,12 +29,12 @@ export function readOmnekyVideo(html: string): LeaderboardRow[] {
     throw new Error('Omneky video evaluation protocol changed');
   }
   const ranks = tables(html).filter(t => t[0]?.map(cell => cell.text).join('|') === '#|Model|Ready to run|Ad score|Show details');
-  if (ranks.length !== 1 || ranks[0].length !== publishers.size + 1) throw new Error('Omneky video coverage changed');
+  if (ranks.length !== 1 || ranks[0].length !== roster.size + 1) throw new Error('Omneky video coverage changed');
   const seen = new Set<string>();
   let previous = 100;
   return ranks[0].slice(1).map((row, i) => {
     if (row.length !== 5 || row[0].text !== String(i + 1)) throw new Error('Omneky video ranking changed');
-    const entry = [...publishers].find(([name, maker]) => row[1].text === name + ' ' + maker);
+    const entry = [...roster].find(([name, [, maker]]) => row[1].text === name + ' ' + maker);
     if (!entry || seen.has(entry[0])) throw new Error('Unknown or duplicate Omneky video model');
     const [model] = entry;
     seen.add(model);
@@ -40,13 +48,27 @@ export function readOmnekyVideo(html: string): LeaderboardRow[] {
   });
 }
 
+const benchmark = 'omneky-taste-bench-video';
+
+export function readOmnekyVideoReport(html: string, retrieved: string) {
+  const rows = readOmnekyVideo(html);
+  checkCards(text(html), rows.map(({ model, score, metrics }, i) =>
+    [i + 1, model, roster.get(model)![1], 'Ready to run', score + '%', 'Ad score', metrics!.adScore.toFixed(1)].join(' ')));
+  return { rows, tables: { [benchmark]: modelTables(html, 'video', feed, retrieved, rows, roster) } };
+}
+
+async function load(_: unknown, retrieved: string) {
+  return readOmnekyVideoReport(await fetchText(feed, { redirect: 'error' }), retrieved);
+}
+
 const board: Leaderboard = {
-  benchmark: 'omneky-taste-bench-video',
+  benchmark,
   url: feed + '#leaderboard', feed,
-  terms: 'Omneky publishes the aggregate comparison on its public page. The reader uses no API, studio or video assets. https://www.omneky.com/terms',
+  terms: 'Omneky publishes these results on its public page. The reader uses no API, studio or video assets. https://www.omneky.com/terms',
   headline: 'Omneky published 293 videos and 856 blind reviews on December 21, 2026. Videos must pass every check and win majority approval from three AI judges.',
-  harnesses: 'system',
+  harnesses: 'system', retainParticipants: true,
   stats: { adScore: { name: 'Ad score', unit: 'score', better: 'higher', note: 'Omneky reports quality on a scale from 1 to 10.' } },
-  async fetch() { return readOmnekyVideo(await fetchText(feed)); },
+  fetchWithTables: load,
+  fetch: async () => (await load(undefined, new Date().toISOString().slice(0, 10))).rows,
 };
 export default board;

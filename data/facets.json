@@ -289078,6 +289078,71 @@
       "runner": "anyone",
       "basis": "original"
     },
+    "omneky-taste-bench-harness": {
+      "construct": "capability",
+      "risk": [
+        "none"
+      ],
+      "propensity": [
+        "none"
+      ],
+      "subject": [
+        "5.2"
+      ],
+      "language": [
+        "mul"
+      ],
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "image"
+      ],
+      "interaction": "single",
+      "environment": [
+        "api",
+        "application"
+      ],
+      "source": [
+        "unknown"
+      ],
+      "refresh": "unknown",
+      "runner": "host",
+      "basis": "original"
+    },
+    "omneky-taste-bench-image": {
+      "construct": "capability",
+      "risk": [
+        "none"
+      ],
+      "propensity": [
+        "none"
+      ],
+      "subject": [
+        "5.2"
+      ],
+      "language": [
+        "mul"
+      ],
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "image"
+      ],
+      "interaction": "single",
+      "environment": [
+        "none"
+      ],
+      "source": [
+        "real-use"
+      ],
+      "refresh": "versioned",
+      "runner": "host",
+      "basis": "original"
+    },
     "omneky-taste-bench-video": {
       "construct": "capability",
       "risk": [

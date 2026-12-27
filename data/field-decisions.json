@@ -5701,6 +5701,9 @@
       "$/1M Input tokens": "ignore",
       "$/1M Output tokens": "ignore"
     },
+    "omneky-taste-bench-image": {
+      "Show details": "ignore"
+    },
     "omneky-taste-bench-video": {
       "Show details": "ignore"
     },

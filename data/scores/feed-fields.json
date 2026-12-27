@@ -3948,6 +3948,8 @@
     "omi-medical-speech-benchmark": ["#","Dose / unit errors ↓","Dose / unit matches ↑","Dose F1 ↑","Dose precision ↑","Drug errors ↓","Median final latency ↓","Median response ↓","Medical WER ↓","Model","Timing n","WER ↓","p95 final latency ↓","p95 response ↓"],
     "omi-medical-speech-benchmark-2026-12": ["Audio","Use case","What it contains"],
     "omi-soap-note-safety": ["#","Composite","Coverage","Evidence","Generalist","Major unsupported claims/note","Majority major rate","Minor unsupported claims/note","Model","Omi wins","Opponent","Opponent wins","Risk vs Omi","Safety","Ties","Winner"],
+    "omneky-taste-bench-harness": ["#","Ad score","App","Claims No claim the brand did not make.","Font The brand's typeface, not a similar font.","Gibberish Text is real words, not garbled letters.","Language The words are in the language of the request.","Logo The brand's logo, copied exactly. A redraw fails.","Most common failures","Ready","Show what failed"],
+    "omneky-taste-bench-image": ["#","Ad score","Model","Ready to run","Show details"],
     "omneky-taste-bench-video": ["#","Ad score","Model","Ready to run","Show details"],
     "omni-cloze": ["Model","Omni-Cloze"],
     "omni-extract-bench": ["USD / 1k pages","accuracy","coverage","fabricated","invented field","invented item","misread","setting","system","unfound"],

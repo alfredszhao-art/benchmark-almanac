@@ -580816,12 +580816,103 @@
         }
       }
     },
+    "omneky-taste-bench-harness": {
+      "url": "https://www.omneky.com/tastebench#leaderboard",
+      "feed": "https://www.omneky.com/tastebench",
+      "terms": "Omneky publishes this comparison on its public site. The reader uses only the public results, without accessing the platform or ad assets. https://www.omneky.com/terms",
+      "headline": "Three judges checked 364 ads from seven setups on October 8, 2026. Each setup received 52 requests. Readiness requires passing every applicable check.",
+      "retrieved": "2026-12-27",
+      "rows": 0,
+      "unmatched": [
+        "ChatGPT (GPT-6 Astra, Medium Reasoning)",
+        "ChatGPT (GPT-6 Luna, Medium Reasoning)",
+        "ChatGPT (GPT-6 Sol, Medium Reasoning)",
+        "Gemini (Gemini 3.1 Pro, High Thinking)",
+        "Gemini (Gemini 3.6 Flash, High Thinking)",
+        "Gemini (Gemini 3.6 Flash, Low Thinking)",
+        "Omneky"
+      ],
+      "harnesses": "system",
+      "stats": {
+        "adScore": {
+          "name": "Ad score",
+          "unit": "score",
+          "better": "higher",
+          "note": "Omneky reports quality on a scale from 1 to 10."
+        },
+        "failedProduct": {
+          "name": "Product failures",
+          "unit": "%",
+          "better": "lower",
+          "note": "Share of ads that failed this check. An ad can fail more than one check."
+        },
+        "failedLogo": {
+          "name": "Logo failures",
+          "unit": "%",
+          "better": "lower",
+          "note": "Share of ads that failed this check. An ad can fail more than one check."
+        },
+        "failedFont": {
+          "name": "Font failures",
+          "unit": "%",
+          "better": "lower",
+          "note": "Share of ads that failed this check. An ad can fail more than one check."
+        },
+        "failedSafezone": {
+          "name": "Safe zone failures",
+          "unit": "%",
+          "better": "lower",
+          "note": "Share of ads that failed this check. An ad can fail more than one check."
+        },
+        "failedClaims": {
+          "name": "Claims failures",
+          "unit": "%",
+          "better": "lower",
+          "note": "Share of ads that failed this check. An ad can fail more than one check."
+        },
+        "failedLanguage": {
+          "name": "Language failures",
+          "unit": "%",
+          "better": "lower",
+          "note": "Share of ads that failed this check. An ad can fail more than one check."
+        },
+        "failedGibberish": {
+          "name": "Gibberish failures",
+          "unit": "%",
+          "better": "lower",
+          "note": "Share of ads that failed this check. An ad can fail more than one check."
+        }
+      }
+    },
+    "omneky-taste-bench-image": {
+      "url": "https://www.omneky.com/tastebench/model-evals#leaderboard",
+      "feed": "https://www.omneky.com/tastebench/model-evals",
+      "terms": "Omneky publishes this comparison on its public site. The reader uses only the public results, without accessing the platform or ad assets. https://www.omneky.com/terms",
+      "headline": "Omneky reported 937 ads and 2,761 blind reviews on November 13, 2026. Omneky prepared the briefs for every model. Some models could not run every brief.",
+      "retrieved": "2026-12-27",
+      "rows": 13,
+      "unmatched": [
+        "FLUX 3 Image",
+        "MiniMax H3 Image Highspeed",
+        "Seedream 5 Pro"
+      ],
+      "harnesses": "system",
+      "showUnlistedHarness": true,
+      "stats": {
+        "ready": {
+          "name": "Ready to run",
+          "unit": "%",
+          "better": "higher",
+          "note": "The ad passed every required check and most judges would run it as submitted."
+        }
+      }
+    },
     "omneky-taste-bench-video": {
       "url": "https://www.omneky.com/tastebench/model-evals/video#leaderboard",
       "feed": "https://www.omneky.com/tastebench/model-evals/video",
-      "terms": "Omneky publishes the aggregate comparison on its public page. The reader uses no API, studio or video assets. https://www.omneky.com/terms",
+      "terms": "Omneky publishes these results on its public page. The reader uses no API, studio or video assets. https://www.omneky.com/terms",
       "headline": "Omneky published 293 videos and 856 blind reviews on December 21, 2026. Videos must pass every check and win majority approval from three AI judges.",
-      "retrieved": "2026-12-26",
+      "retrieved": "2026-12-27",
       "rows": 7,
       "unmatched": [
         "Happy Horse 1.1",
