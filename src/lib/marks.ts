@@ -189,6 +189,7 @@ export const ENTITY_MARKS: readonly EntityMarkSpec[] = [
   {"id":"notebooklm","name":"NotebookLM","kind":"mono","file":"notebooklm.svg","aliases":["Google NotebookLM"]},
   {"id":"octen-deep-research","name":"Octen Deep Research","kind":"color","file":"octen-deep-research-color.svg","aliases":[]},
   {"id":"ollama","name":"Ollama","kind":"mono","file":"ollama.svg","aliases":[]},
+  {"id":"omneky","name":"Omneky","kind":"color","file":"omneky-color.svg","aliases":[]},
   {"id":"open-duet","name":"OpenDuet","kind":"color","file":"open-duet-color.svg","aliases":["OpenBot"],"rounded":true},
   {"id":"openclaw","name":"OpenClaw","kind":"color","file":"openclaw-color.svg","aliases":["OpenClaw v3.2.6","OpenClaw vv2026.6.11"]},
   {"id":"opencode","name":"OpenCode","kind":"mono","file":"opencode.svg","aliases":["OpenCode Harness","OpenCode 1.19.5","OpenCode 1.19.3"]},
