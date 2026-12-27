@@ -361660,6 +361660,69 @@
     ]
   },
   {
+    "id": "omneky-taste-bench-image",
+    "name": "Taste Bench Image (Omneky)",
+    "aliases": [
+      "Taste Bench Model Evals"
+    ],
+    "category": "multimodal-vision",
+    "subcategory": "image-generation",
+    "level": "expert",
+    "scoring": "model-judged",
+    "format": "open-ended",
+    "org": "Omneky",
+    "access": "unknown",
+    "better": "higher",
+    "confidence": "verified",
+    "added": "2026-12-27",
+    "description": "Omneky supplies brand assets and art direction to image models for 59 advertising briefs across five languages. Three AI judges review the ads without seeing the model names.",
+    "released": "2026-09-25",
+    "links": {
+      "site": "https://www.omneky.com/tastebench/model-evals",
+      "leaderboard": "https://www.omneky.com/tastebench/model-evals#leaderboard"
+    },
+    "note": "In November, 16 models each had one attempt with Omneky’s review step off. Omneky reports 59 requests for Muse Image, but marks two individual outputs as unscored. The September announcement covers eight models.",
+    "unit": "score",
+    "metric": "Ad score out of 10",
+    "evidence": [
+      "https://www.omneky.com/tastebench/model-evals",
+      "https://www.omneky.com/newsroom/omneky-introduces-taste-bench-ai-creative-quality",
+      "https://www.omneky.com/reports/ai-ad-creative-benchmarks"
+    ]
+  },
+  {
+    "id": "omneky-taste-bench-harness",
+    "name": "Taste Bench Harness Evals (Omneky)",
+    "aliases": [
+      "Taste Bench Harness Evals"
+    ],
+    "category": "multimodal-vision",
+    "subcategory": "image-generation",
+    "level": "expert",
+    "scoring": "model-judged",
+    "format": "open-ended",
+    "org": "Omneky",
+    "access": "unknown",
+    "better": "higher",
+    "confidence": "verified",
+    "added": "2026-12-27",
+    "description": "Three blind AI judges checked 364 ads from seven configurations on the same 52 advertising requests in five languages. An ad passes only if it clears every applicable check.",
+    "released": "2026-10-08",
+    "links": {
+      "site": "https://www.omneky.com/tastebench",
+      "leaderboard": "https://www.omneky.com/tastebench#leaderboard"
+    },
+    "note": "Omneky ran the comparison and entered its own app. The six ChatGPT and Gemini configurations used APIs with web search and image generation. Omneky checked the native apps separately.",
+    "unit": "%",
+    "metric": "Ads ready to run",
+    "harnessScope": "agent-harness",
+    "evidence": [
+      "https://www.omneky.com/tastebench",
+      "https://www.omneky.com/reports/ai-ad-creative-benchmarks",
+      "https://www.omneky.com/newsroom/omneky-harness-outperforms-chatgpt-gemini-tastebench"
+    ]
+  },
+  {
     "id": "omneky-taste-bench-video",
     "name": "Taste Bench Video (Omneky)",
     "category": "audio-video",

@@ -3826,5 +3826,22 @@
       }
     ],
     "boardOnly": true
+  },
+  {
+    "id": "omneky",
+    "name": "Omneky",
+    "aliases": [],
+    "boardOnly": true,
+    "boardAliases": [
+      {
+        "benchmark": "omneky-taste-bench-harness",
+        "name": "Omneky"
+      }
+    ],
+    "maker": "Omneky",
+    "kind": "general-agent",
+    "backing": "routed",
+    "url": "https://www.omneky.com/",
+    "note": "Omneky selects an image generator and supplies brand assets and art direction. The company evaluated its app alongside six API configurations in Taste Bench Harness Evals."
   }
 ]

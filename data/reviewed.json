@@ -38806,6 +38806,16 @@
       "via": "Discovered queue backfill (OmitBench / HF)"
     },
     {
+      "id": "omneky-taste-bench-harness",
+      "date": "2026-12-27",
+      "via": "Omneky compared its app with six ChatGPT and Gemini configurations on the same 52 ad requests. Three blind AI judges evaluated 364 ads."
+    },
+    {
+      "id": "omneky-taste-bench-image",
+      "date": "2026-12-27",
+      "via": "Omneky published ad scores and readiness rates for 16 image models inside its image generation workflow."
+    },
+    {
       "id": "omneky-taste-bench-video",
       "date": "2026-12-23",
       "via": "Omneky launch and results"
