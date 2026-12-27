@@ -134276,6 +134276,37 @@
     "added": "2026-12-21"
   },
   {
+    "id": "footmr-bench",
+    "name": "FootMR-Bench",
+    "category": "audio-video",
+    "subcategory": "video-long",
+    "level": "everyday",
+    "scoring": "verified",
+    "format": "prediction",
+    "description": "Given a text query, a model ranks short video clips from one football match. Some queries ask which event happened first or which events occurred before a goal.",
+    "org": "Alexandru-Mihai Apostu, Valentin-Nicolae Danciu and Radu Tudor Ionescu",
+    "released": "2026-10-28",
+    "links": {
+      "repo": "https://github.com/alexandrumapostu/FootMR-Bench",
+      "dataset": "https://github.com/alexandrumapostu/FootMR-Bench/tree/main/dataset"
+    },
+    "access": "registration",
+    "note": "The authors released 48,938 queries for 500 matches. The test split contains 11,182 queries for 100 matches. Five of the 18 query categories appear only in validation and testing. The annotations are public. SoccerNet requires an access agreement for the match videos.",
+    "metric": "Mean average precision",
+    "unit": "score",
+    "better": "higher",
+    "confidence": "verified",
+    "evidence": [
+      "https://github.com/alexandrumapostu/FootMR-Bench/blob/c4f24da56ff4988ac58f097176e5b3a02f8f4154/README.md#L61-L88",
+      "https://github.com/alexandrumapostu/FootMR-Bench/blob/c4f24da56ff4988ac58f097176e5b3a02f8f4154/configs/README.md#L17-L26",
+      "https://github.com/alexandrumapostu/FootMR-Bench/commit/4088fc562506f508e45227973186d812762ddbd5",
+      "https://www.soccer-net.org/data",
+      "https://www.soccer-net.org/faq",
+      "https://raduionescu.herokuapp.com/"
+    ],
+    "added": "2026-12-26"
+  },
+  {
     "id": "foqa",
     "name": "FoQA",
     "category": "multilingual",
