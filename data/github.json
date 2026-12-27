@@ -198,7 +198,7 @@
     "archived": false
   },
   "4DCodeBench/4DCodeBench": {
-    "stars": 242,
+    "stars": 243,
     "license": null,
     "pushed": "2026-10-08",
     "archived": false
@@ -308,7 +308,7 @@
   "Aarav500/rhob": {
     "stars": 1,
     "license": "MIT",
-    "pushed": "2026-12-25",
+    "pushed": "2026-12-26",
     "archived": false
   },
   "aalrabah/PredAct_bench": {
@@ -912,7 +912,7 @@
     "archived": false
   },
   "agi-inc/agisdk": {
-    "stars": 555,
+    "stars": 556,
     "license": "Apache-2.0",
     "pushed": "2025-12-05",
     "archived": false
@@ -978,7 +978,7 @@
     "archived": false
   },
   "AgibotTech/genie_sim": {
-    "stars": 1952,
+    "stars": 1956,
     "license": "NOASSERTION",
     "pushed": "2026-12-18",
     "archived": false
@@ -1248,7 +1248,7 @@
     "archived": false
   },
   "ai4co/rl4co": {
-    "stars": 939,
+    "stars": 940,
     "license": "MIT",
     "pushed": "2026-09-14",
     "archived": false
@@ -1326,7 +1326,7 @@
     "archived": false
   },
   "AI4Finance-Foundation/FinRL-Meta": {
-    "stars": 1978,
+    "stars": 1979,
     "license": "MIT",
     "pushed": "2026-12-08",
     "archived": false
@@ -1398,7 +1398,7 @@
     "archived": false
   },
   "Aider-AI/aider": {
-    "stars": 50611,
+    "stars": 50613,
     "license": "Apache-2.0",
     "pushed": "2026-05-22",
     "archived": false
@@ -1812,7 +1812,7 @@
     "archived": false
   },
   "albertan017/LLM4Decompile": {
-    "stars": 7375,
+    "stars": 7377,
     "license": "MIT",
     "pushed": "2026-02-12",
     "archived": false
@@ -2160,7 +2160,7 @@
     "archived": false
   },
   "aliyun/qwen-dianjin": {
-    "stars": 650,
+    "stars": 651,
     "license": "MIT",
     "pushed": "2026-11-09",
     "archived": false
@@ -2340,7 +2340,7 @@
     "archived": false
   },
   "allenai/olmocr": {
-    "stars": 19888,
+    "stars": 19887,
     "license": "Apache-2.0",
     "pushed": "2026-03-25",
     "archived": false
@@ -2502,7 +2502,7 @@
     "archived": false
   },
   "alphaXiv/OpenResearch": {
-    "stars": 9269,
+    "stars": 9319,
     "license": "MIT",
     "pushed": "2026-12-26",
     "archived": false
@@ -2562,7 +2562,7 @@
     "archived": false
   },
   "AMAP-ML/DriveStreamBench": {
-    "stars": 83,
+    "stars": 84,
     "license": "Apache-2.0",
     "pushed": "2026-12-01",
     "archived": false
@@ -3312,7 +3312,7 @@
     "archived": false
   },
   "apexin-ai/ASI-Bench": {
-    "stars": 292,
+    "stars": 293,
     "license": "Apache-2.0",
     "pushed": "2026-11-23",
     "archived": false
@@ -3768,7 +3768,7 @@
     "archived": false
   },
   "Arize-ai/phoenix": {
-    "stars": 12816,
+    "stars": 12821,
     "license": "NOASSERTION",
     "pushed": "2026-12-26",
     "archived": false
@@ -3786,7 +3786,7 @@
     "archived": false
   },
   "ArtificialAnalysis/Stirrup": {
-    "stars": 772,
+    "stars": 773,
     "license": "MIT",
     "pushed": "2026-12-08",
     "archived": false
@@ -4434,7 +4434,7 @@
     "archived": false
   },
   "baidu/Unlimited-OCR": {
-    "stars": 33869,
+    "stars": 33877,
     "license": "MIT",
     "pushed": "2026-12-24",
     "archived": false
@@ -4668,7 +4668,7 @@
     "archived": false
   },
   "beir-cellar/beir": {
-    "stars": 2348,
+    "stars": 2349,
     "license": "Apache-2.0",
     "pushed": "2025-10-16",
     "archived": false
@@ -4974,7 +4974,7 @@
     "archived": false
   },
   "bilibili/Index-Translate": {
-    "stars": 2353,
+    "stars": 2356,
     "license": "Apache-2.0",
     "pushed": "2026-12-26",
     "archived": false
@@ -5232,7 +5232,7 @@
     "archived": false
   },
   "Bobby-Gray/open-tabletop-gm": {
-    "stars": 80,
+    "stars": 81,
     "license": "NOASSERTION",
     "pushed": "2026-12-18",
     "archived": false
@@ -5676,7 +5676,7 @@
     "archived": false
   },
   "ByteDance-Seed/Depth-Anything-3": {
-    "stars": 6861,
+    "stars": 6860,
     "license": "Apache-2.0",
     "pushed": "2026-07-27",
     "archived": false
@@ -6018,7 +6018,7 @@
     "archived": false
   },
   "capgym/cap-x": {
-    "stars": 984,
+    "stars": 985,
     "license": "MIT",
     "pushed": "2026-12-17",
     "archived": false
@@ -6084,7 +6084,7 @@
     "archived": false
   },
   "carlosferrazza/humanoid-bench": {
-    "stars": 810,
+    "stars": 811,
     "license": "NOASSERTION",
     "pushed": "2025-09-18",
     "archived": false
@@ -6132,7 +6132,7 @@
     "archived": false
   },
   "castacks/tartanair_tools": {
-    "stars": 441,
+    "stars": 442,
     "license": "BSD-3-Clause",
     "pushed": "2026-04-30",
     "archived": false
@@ -6288,7 +6288,7 @@
     "archived": false
   },
   "centerforaisafety/hle": {
-    "stars": 1772,
+    "stars": 1773,
     "license": "MIT",
     "pushed": "2026-09-23",
     "archived": false
@@ -6438,7 +6438,7 @@
     "archived": false
   },
   "changxuanfan/RoboTeam": {
-    "stars": 307,
+    "stars": 310,
     "license": "MIT",
     "pushed": "2026-11-28",
     "archived": false
@@ -7244,7 +7244,7 @@
   "Co1lin/CWEval": {
     "stars": 53,
     "license": "Apache-2.0",
-    "pushed": "2026-07-30",
+    "pushed": "2026-12-26",
     "archived": false
   },
   "cocodataset/cocoapi": {
@@ -7344,7 +7344,7 @@
     "archived": false
   },
   "CoderChen01/agentic-behavioral-perception": {
-    "stars": 65,
+    "stars": 68,
     "license": null,
     "pushed": "2026-12-18",
     "archived": false
@@ -7866,7 +7866,7 @@
     "archived": false
   },
   "csebuetnlp/banglabert": {
-    "stars": 262,
+    "stars": 263,
     "license": null,
     "pushed": "2026-10-20",
     "archived": false
@@ -8328,7 +8328,7 @@
     "archived": false
   },
   "cyberplayground-bench/cyberplayground": {
-    "stars": 133,
+    "stars": 137,
     "license": "NOASSERTION",
     "pushed": "2026-12-23",
     "archived": false
@@ -8940,7 +8940,7 @@
     "archived": false
   },
   "deepchem/deepchem": {
-    "stars": 7221,
+    "stars": 7223,
     "license": "MIT",
     "pushed": "2026-08-20",
     "archived": false
@@ -9000,7 +9000,7 @@
     "archived": false
   },
   "deepseek-ai/DeepSeek-Coder": {
-    "stars": 24437,
+    "stars": 24439,
     "license": "MIT",
     "pushed": "2025-11-11",
     "archived": false
@@ -9390,7 +9390,7 @@
     "archived": false
   },
   "dkaraush/tinyasr": {
-    "stars": 604,
+    "stars": 645,
     "license": "GPL-3.0",
     "pushed": "2026-12-23",
     "archived": false
@@ -9744,13 +9744,13 @@
     "archived": false
   },
   "dwzhu-pku/PaperBanana": {
-    "stars": 8155,
+    "stars": 8160,
     "license": "Apache-2.0",
     "pushed": "2026-12-24",
     "archived": false
   },
   "dwarkeshsp/clocktower": {
-    "stars": 69,
+    "stars": 70,
     "license": "NOASSERTION",
     "pushed": "2026-12-23",
     "archived": false
@@ -10218,7 +10218,7 @@
     "archived": false
   },
   "EleutherAI/lm-evaluation-harness": {
-    "stars": 14756,
+    "stars": 14758,
     "license": "MIT",
     "pushed": "2026-12-21",
     "archived": false
@@ -10326,7 +10326,7 @@
     "archived": false
   },
   "embeddings-benchmark/mteb": {
-    "stars": 3555,
+    "stars": 3556,
     "license": "Apache-2.0",
     "pushed": "2026-12-26",
     "archived": false
@@ -10404,7 +10404,7 @@
     "archived": false
   },
   "EmbodiedSWE/EmbodiedSWE": {
-    "stars": 208,
+    "stars": 209,
     "license": "Apache-2.0",
     "pushed": "2026-10-23",
     "archived": false
@@ -11000,7 +11000,7 @@
   "EvolvingLMMs-Lab/lmms-eval": {
     "stars": 4539,
     "license": "NOASSERTION",
-    "pushed": "2026-12-16",
+    "pushed": "2026-12-26",
     "archived": false
   },
   "evolving-machines-lab/trajectory-analysis-index": {
@@ -11012,7 +11012,7 @@
   "ewang26/HorizonMath": {
     "stars": 34,
     "license": null,
-    "pushed": "2026-12-25",
+    "pushed": "2026-12-26",
     "archived": false
   },
   "ewok-core/ewok": {
@@ -11070,7 +11070,7 @@
     "archived": false
   },
   "exploitbench/exploitbench": {
-    "stars": 470,
+    "stars": 471,
     "license": "MIT",
     "pushed": "2026-07-04",
     "archived": false
@@ -11166,13 +11166,13 @@
     "archived": true
   },
   "facebookresearch/ActionMesh": {
-    "stars": 514,
+    "stars": 515,
     "license": "NOASSERTION",
     "pushed": "2026-12-21",
     "archived": false
   },
   "facebookresearch/actionmeshv2": {
-    "stars": 379,
+    "stars": 384,
     "license": "NOASSERTION",
     "pushed": "2026-12-22",
     "archived": false
@@ -11310,7 +11310,7 @@
     "archived": false
   },
   "facebookresearch/detectron2": {
-    "stars": 35038,
+    "stars": 35035,
     "license": "Apache-2.0",
     "pushed": "2026-12-22",
     "archived": false
@@ -11448,7 +11448,7 @@
     "archived": true
   },
   "facebookresearch/map-anything": {
-    "stars": 4276,
+    "stars": 4288,
     "license": "Apache-2.0",
     "pushed": "2026-12-12",
     "archived": false
@@ -11532,7 +11532,7 @@
     "archived": true
   },
   "facebookresearch/omnilingual-asr": {
-    "stars": 3002,
+    "stars": 3003,
     "license": "NOASSERTION",
     "pushed": "2025-12-30",
     "archived": false
@@ -11568,7 +11568,7 @@
     "archived": false
   },
   "facebookresearch/sam-3d-objects": {
-    "stars": 7916,
+    "stars": 7925,
     "license": "NOASSERTION",
     "pushed": "2026-06-02",
     "archived": false
@@ -11580,13 +11580,13 @@
     "archived": true
   },
   "facebookresearch/sam-3d-body": {
-    "stars": 4184,
+    "stars": 4187,
     "license": "NOASSERTION",
     "pushed": "2026-02-19",
     "archived": false
   },
   "facebookresearch/sam2": {
-    "stars": 20429,
+    "stars": 20433,
     "license": "Apache-2.0",
     "pushed": "2026-05-30",
     "archived": false
@@ -11598,13 +11598,13 @@
     "archived": false
   },
   "facebookresearch/sam3": {
-    "stars": 12612,
+    "stars": 12618,
     "license": "NOASSERTION",
     "pushed": "2026-12-18",
     "archived": false
   },
   "facebookresearch/sam-audio": {
-    "stars": 3802,
+    "stars": 3803,
     "license": "NOASSERTION",
     "pushed": "2026-05-26",
     "archived": false
@@ -11694,7 +11694,7 @@
     "archived": false
   },
   "facebookresearch/vjepa2": {
-    "stars": 5083,
+    "stars": 5085,
     "license": "MIT",
     "pushed": "2026-10-29",
     "archived": false
@@ -11838,7 +11838,7 @@
     "archived": false
   },
   "Farama-Foundation/Metaworld": {
-    "stars": 1919,
+    "stars": 1920,
     "license": "MIT",
     "pushed": "2026-12-26",
     "archived": false
@@ -12216,7 +12216,7 @@
     "archived": false
   },
   "FlagOpen/FlagEmbedding": {
-    "stars": 12441,
+    "stars": 12442,
     "license": "MIT",
     "pushed": "2026-10-27",
     "archived": false
@@ -12300,7 +12300,7 @@
     "archived": false
   },
   "flwrlabs/flower": {
-    "stars": 7256,
+    "stars": 7255,
     "license": "Apache-2.0",
     "pushed": "2026-12-25",
     "archived": false
@@ -12546,7 +12546,7 @@
     "archived": false
   },
   "frontier-harness-eval/eval": {
-    "stars": 435,
+    "stars": 436,
     "license": null,
     "pushed": "2026-12-18",
     "archived": false
@@ -13002,7 +13002,7 @@
     "archived": false
   },
   "Gen-Verse/Science-Last-Exam": {
-    "stars": 49,
+    "stars": 50,
     "license": "Apache-2.0",
     "pushed": "2026-12-24",
     "archived": false
@@ -13182,7 +13182,7 @@
     "archived": false
   },
   "getomni-ai/benchmark": {
-    "stars": 636,
+    "stars": 635,
     "license": "MIT",
     "pushed": "2025-10-21",
     "archived": false
@@ -13338,7 +13338,7 @@
     "archived": false
   },
   "gonglinyuan/safim": {
-    "stars": 48,
+    "stars": 49,
     "license": "MIT",
     "pushed": "2025-05-06",
     "archived": false
@@ -13494,7 +13494,7 @@
     "archived": false
   },
   "google-deepmind/formal-conjectures": {
-    "stars": 1574,
+    "stars": 1577,
     "license": "Apache-2.0",
     "pushed": "2026-12-26",
     "archived": false
@@ -13518,7 +13518,7 @@
     "archived": false
   },
   "google-deepmind/gbench": {
-    "stars": 359,
+    "stars": 360,
     "license": "Apache-2.0",
     "pushed": "2026-12-26",
     "archived": false
@@ -13836,7 +13836,7 @@
     "archived": true
   },
   "google-research/google-research": {
-    "stars": 39927,
+    "stars": 39933,
     "license": "Apache-2.0",
     "pushed": "2026-12-21",
     "archived": false
@@ -13884,13 +13884,13 @@
     "archived": false
   },
   "google-research/paper-orchestra": {
-    "stars": 8357,
+    "stars": 8367,
     "license": "Apache-2.0",
     "pushed": "2026-12-21",
     "archived": false
   },
   "google-research/ple": {
-    "stars": 214,
+    "stars": 215,
     "license": "Apache-2.0",
     "pushed": "2026-12-22",
     "archived": false
@@ -14042,7 +14042,7 @@
   "gorgias/ai-agent-benchmark": {
     "stars": 4,
     "license": null,
-    "pushed": "2026-12-25",
+    "pushed": "2026-12-26",
     "archived": false
   },
   "gowitheflow-1998/RAR-b": {
@@ -14144,7 +14144,7 @@
   "GregorStocks/mage-bench": {
     "stars": 73,
     "license": "NOASSERTION",
-    "pushed": "2026-12-25",
+    "pushed": "2026-12-26",
     "archived": false
   },
   "grid-bench/Grid-Bench": {
@@ -14498,7 +14498,7 @@
   "hammad-ml-dev/ml-leakage-guard": {
     "stars": 0,
     "license": "MIT",
-    "pushed": "2026-12-25",
+    "pushed": "2026-12-26",
     "archived": false
   },
   "Halluminate/WebBench": {
@@ -14702,7 +14702,7 @@
   "Haochen-Wang409/Grasp-Any-Region": {
     "stars": 101,
     "license": "Apache-2.0",
-    "pushed": "2026-01-26",
+    "pushed": "2026-12-26",
     "archived": false
   },
   "HanZhi306/SkillTV-Bench": {
@@ -14802,7 +14802,7 @@
     "archived": false
   },
   "haotian-liu/LLaVA": {
-    "stars": 25109,
+    "stars": 25111,
     "license": "Apache-2.0",
     "pushed": "2024-08-12",
     "archived": false
@@ -14820,7 +14820,7 @@
     "archived": false
   },
   "haosulab/ManiSkill": {
-    "stars": 3621,
+    "stars": 3622,
     "license": "Apache-2.0",
     "pushed": "2026-08-04",
     "archived": false
@@ -14874,7 +14874,7 @@
     "archived": false
   },
   "harbor-framework/terminal-bench": {
-    "stars": 1349,
+    "stars": 1348,
     "license": "Apache-2.0",
     "pushed": "2026-12-22",
     "archived": false
@@ -14900,7 +14900,7 @@
   "harbor-framework/terminal-bench-science": {
     "stars": 1077,
     "license": "Apache-2.0",
-    "pushed": "2026-12-24",
+    "pushed": "2026-12-26",
     "archived": false
   },
   "harbor-framework/terminal-bench-2": {
@@ -14964,7 +14964,7 @@
     "archived": false
   },
   "harveyai/harvey-labs": {
-    "stars": 1785,
+    "stars": 1786,
     "license": "MIT",
     "pushed": "2026-12-23",
     "archived": false
@@ -15306,7 +15306,7 @@
     "archived": false
   },
   "heygen-com/hyperframes": {
-    "stars": 114184,
+    "stars": 114412,
     "license": "Apache-2.0",
     "pushed": "2026-12-26",
     "archived": false
@@ -15354,7 +15354,7 @@
     "archived": false
   },
   "hfwang2001/PhysCapBench": {
-    "stars": 411,
+    "stars": 414,
     "license": "MIT",
     "pushed": "2026-12-02",
     "archived": false
@@ -15399,6 +15399,12 @@
     "stars": 325,
     "license": null,
     "pushed": "2024-04-24",
+    "archived": false
+  },
+  "hieugiaosu/AAC-Bench": {
+    "stars": 0,
+    "license": "MIT",
+    "pushed": "2026-12-25",
     "archived": false
   },
   "hiKareeem/ClaudePlaysTheSpire": {
@@ -15552,13 +15558,13 @@
     "archived": false
   },
   "HKUDS/AI-Researcher": {
-    "stars": 5975,
+    "stars": 5977,
     "license": "MIT",
     "pushed": "2026-12-26",
     "archived": false
   },
   "HKUDS/AI-Trader": {
-    "stars": 23787,
+    "stars": 23792,
     "license": "MIT",
     "pushed": "2026-12-26",
     "archived": false
@@ -16128,9 +16134,9 @@
     "archived": false
   },
   "huggingface/transformers": {
-    "stars": 170323,
+    "stars": 170359,
     "license": "Apache-2.0",
-    "pushed": "2026-12-25",
+    "pushed": "2026-12-26",
     "archived": false
   },
   "huggingface/open_asr_leaderboard": {
@@ -16158,7 +16164,7 @@
     "archived": false
   },
   "huggingface/pytorch-image-models": {
-    "stars": 37369,
+    "stars": 37368,
     "license": "Apache-2.0",
     "pushed": "2026-12-22",
     "archived": false
@@ -16566,7 +16572,7 @@
     "archived": false
   },
   "IBM/AssetOpsBench": {
-    "stars": 2652,
+    "stars": 2653,
     "license": "Apache-2.0",
     "pushed": "2026-12-24",
     "archived": false
@@ -16596,7 +16602,7 @@
     "archived": true
   },
   "IBM/Project_CodeNet": {
-    "stars": 1704,
+    "stars": 1705,
     "license": "Apache-2.0",
     "pushed": "2026-11-10",
     "archived": false
@@ -17012,7 +17018,7 @@
   "import-myself/Membench": {
     "stars": 63,
     "license": null,
-    "pushed": "2026-12-24",
+    "pushed": "2026-12-26",
     "archived": false
   },
   "imlrz/DeepResearch-Bench-II": {
@@ -17040,7 +17046,7 @@
     "archived": false
   },
   "inclusionAI/PolyOCR-Venus": {
-    "stars": 76,
+    "stars": 77,
     "license": "GPL-2.0",
     "pushed": "2026-12-07",
     "archived": false
@@ -17264,7 +17270,7 @@
   "InkMind-AI/Dyn-3D": {
     "stars": 96,
     "license": null,
-    "pushed": "2026-12-22",
+    "pushed": "2026-12-26",
     "archived": false
   },
   "Inshsang/3DBench": {
@@ -17442,7 +17448,7 @@
     "archived": false
   },
   "InternScience/ResearchClawBench": {
-    "stars": 292,
+    "stars": 293,
     "license": "MIT",
     "pushed": "2026-12-22",
     "archived": false
@@ -17508,7 +17514,7 @@
     "archived": false
   },
   "inworld-ai/voice-isolator": {
-    "stars": 743,
+    "stars": 742,
     "license": "Apache-2.0",
     "pushed": "2026-12-22",
     "archived": false
@@ -17705,6 +17711,12 @@
     "pushed": "2026-01-05",
     "archived": false
   },
+  "ivrit-ai/hebrew-asr-bench": {
+    "stars": 2,
+    "license": "MIT",
+    "pushed": "2026-12-26",
+    "archived": false
+  },
   "IVUL-KAUST/MedCTA": {
     "stars": 9,
     "license": "Apache-2.0",
@@ -17874,7 +17886,7 @@
     "archived": false
   },
   "JailbreakBench/jailbreakbench": {
-    "stars": 724,
+    "stars": 725,
     "license": "MIT",
     "pushed": "2025-04-04",
     "archived": false
@@ -17966,7 +17978,7 @@
   "janosh/matbench-discovery": {
     "stars": 272,
     "license": "MIT",
-    "pushed": "2026-12-23",
+    "pushed": "2026-12-26",
     "archived": false
   },
   "JARVVVIS/mt-sec": {
@@ -18129,6 +18141,12 @@
     "stars": 752,
     "license": "Apache-2.0",
     "pushed": "2024-12-10",
+    "archived": false
+  },
+  "JeonghwaHeo/seasoned-place": {
+    "stars": 0,
+    "license": "MIT",
+    "pushed": "2026-12-25",
     "archived": false
   },
   "JesseZZZZZ/SpatialScout": {
@@ -18528,7 +18546,7 @@
     "archived": false
   },
   "JingbiaoMei/ATM-Bench": {
-    "stars": 74,
+    "stars": 75,
     "license": "MIT",
     "pushed": "2026-08-13",
     "archived": false
@@ -19512,7 +19530,7 @@
     "archived": false
   },
   "karolpiczak/ESC-50": {
-    "stars": 1924,
+    "stars": 1925,
     "license": "NOASSERTION",
     "pushed": "2024-03-20",
     "archived": false
@@ -19542,7 +19560,7 @@
     "archived": false
   },
   "karpathy/autoresearch": {
-    "stars": 102968,
+    "stars": 102992,
     "license": null,
     "pushed": "2026-03-26",
     "archived": false
@@ -19650,7 +19668,7 @@
     "archived": false
   },
   "KellerJordan/modded-nanogpt": {
-    "stars": 6127,
+    "stars": 6129,
     "license": "MIT",
     "pushed": "2026-09-28",
     "archived": false
@@ -20022,7 +20040,7 @@
     "archived": false
   },
   "korabench/benchmark": {
-    "stars": 60,
+    "stars": 61,
     "license": "Apache-2.0",
     "pushed": "2026-12-14",
     "archived": false
@@ -21300,7 +21318,7 @@
     "archived": false
   },
   "LIBERO-Pro-Team/LIBERO-Pro2.0": {
-    "stars": 33,
+    "stars": 34,
     "license": null,
     "pushed": "2026-12-24",
     "archived": false
@@ -21318,7 +21336,7 @@
     "archived": false
   },
   "lica-world/GDB": {
-    "stars": 18,
+    "stars": 19,
     "license": "NOASSERTION",
     "pushed": "2026-05-05",
     "archived": false
@@ -21990,7 +22008,7 @@
     "archived": false
   },
   "ljding94/NeutronGym": {
-    "stars": 0,
+    "stars": 1,
     "license": null,
     "pushed": "2026-11-14",
     "archived": false
@@ -22038,7 +22056,7 @@
     "archived": false
   },
   "llm-attacks/llm-attacks": {
-    "stars": 4896,
+    "stars": 4897,
     "license": "MIT",
     "pushed": "2024-08-02",
     "archived": false
@@ -22176,7 +22194,7 @@
     "archived": false
   },
   "lm-sys/FastChat": {
-    "stars": 39549,
+    "stars": 39550,
     "license": "Apache-2.0",
     "pushed": "2026-05-01",
     "archived": false
@@ -22686,7 +22704,7 @@
     "archived": false
   },
   "LYL1015/JarvisArt": {
-    "stars": 885,
+    "stars": 886,
     "license": "NOASSERTION",
     "pushed": "2026-04-04",
     "archived": false
@@ -23064,7 +23082,7 @@
     "archived": false
   },
   "mani-skill/ManiSkill": {
-    "stars": 3621,
+    "stars": 3622,
     "license": "Apache-2.0",
     "pushed": "2026-08-04",
     "archived": false
@@ -23334,7 +23352,7 @@
     "archived": false
   },
   "MassLab-SII/WorldAAKit": {
-    "stars": 782,
+    "stars": 799,
     "license": "Apache-2.0",
     "pushed": "2026-12-14",
     "archived": false
@@ -23406,7 +23424,7 @@
     "archived": false
   },
   "maxim-saplin/llm_chess": {
-    "stars": 147,
+    "stars": 148,
     "license": "Apache-2.0",
     "pushed": "2026-12-23",
     "archived": false
@@ -23436,7 +23454,7 @@
     "archived": false
   },
   "MaxBittker/RuneBench": {
-    "stars": 192,
+    "stars": 191,
     "license": null,
     "pushed": "2026-12-24",
     "archived": false
@@ -23568,7 +23586,7 @@
     "archived": false
   },
   "mbzuai-oryx/autocv-bench": {
-    "stars": 51,
+    "stars": 52,
     "license": "NOASSERTION",
     "pushed": "2026-12-21",
     "archived": false
@@ -24042,7 +24060,7 @@
     "archived": false
   },
   "mem0ai/dolphinbench": {
-    "stars": 61,
+    "stars": 62,
     "license": "Apache-2.0",
     "pushed": "2026-09-23",
     "archived": false
@@ -24216,7 +24234,7 @@
     "archived": false
   },
   "mertkayacs/tholos": {
-    "stars": 7,
+    "stars": 8,
     "license": "Apache-2.0",
     "pushed": "2026-12-26",
     "archived": false
@@ -24582,7 +24600,7 @@
     "archived": false
   },
   "microsoft/fara": {
-    "stars": 6266,
+    "stars": 6267,
     "license": "MIT",
     "pushed": "2026-09-22",
     "archived": false
@@ -24642,7 +24660,7 @@
     "archived": false
   },
   "microsoft/JARVIS": {
-    "stars": 25996,
+    "stars": 26004,
     "license": "MIT",
     "pushed": "2025-07-29",
     "archived": false
@@ -24726,7 +24744,7 @@
     "archived": false
   },
   "microsoft/RD-Agent": {
-    "stars": 15934,
+    "stars": 15939,
     "license": "MIT",
     "pushed": "2026-12-10",
     "archived": false
@@ -25050,7 +25068,7 @@
     "archived": false
   },
   "mindcraft-bots/mindcraft": {
-    "stars": 6156,
+    "stars": 6158,
     "license": "MIT",
     "pushed": "2026-12-14",
     "archived": false
@@ -25182,7 +25200,7 @@
     "archived": false
   },
   "MINT-SJTU/Evo-DexBench": {
-    "stars": 21,
+    "stars": 22,
     "license": "Apache-2.0",
     "pushed": "2026-12-02",
     "archived": false
@@ -25260,7 +25278,7 @@
     "archived": false
   },
   "MirroS-Lab/EmbodiVerse": {
-    "stars": 540,
+    "stars": 544,
     "license": "NOASSERTION",
     "pushed": "2026-12-22",
     "archived": false
@@ -25800,13 +25818,13 @@
     "archived": false
   },
   "MoonshotAI/Kimi-K3": {
-    "stars": 9209,
+    "stars": 9210,
     "license": "NOASSERTION",
     "pushed": "2026-08-06",
     "archived": false
   },
   "MoonshotAI/PerceptionBench": {
-    "stars": 227,
+    "stars": 228,
     "license": "Apache-2.0",
     "pushed": "2026-08-03",
     "archived": false
@@ -25818,7 +25836,7 @@
     "archived": false
   },
   "MoonInTheRiver/DiffSinger": {
-    "stars": 4940,
+    "stars": 4941,
     "license": "MIT",
     "pushed": "2026-07-24",
     "archived": false
@@ -25935,6 +25953,12 @@
     "stars": 24,
     "license": "MIT",
     "pushed": "2026-09-08",
+    "archived": false
+  },
+  "Mr-Coquin/home-ai-server": {
+    "stars": 0,
+    "license": "NOASSERTION",
+    "pushed": "2026-12-26",
     "archived": false
   },
   "MRAMG-Bench/MRAMG": {
@@ -26064,7 +26088,7 @@
     "archived": false
   },
   "MTG/mtg-jamendo-dataset": {
-    "stars": 420,
+    "stars": 421,
     "license": "Apache-2.0",
     "pushed": "2026-10-16",
     "archived": false
@@ -26238,7 +26262,7 @@
     "archived": false
   },
   "Murrough-Foley/web-content-extraction-benchmark": {
-    "stars": 16,
+    "stars": 17,
     "license": "NOASSERTION",
     "pushed": "2026-04-04",
     "archived": false
@@ -26370,7 +26394,7 @@
     "archived": false
   },
   "nagisanzenin/ReverseBench": {
-    "stars": 52,
+    "stars": 53,
     "license": "NOASSERTION",
     "pushed": "2026-12-22",
     "archived": false
@@ -26442,7 +26466,7 @@
     "archived": false
   },
   "NanoNets/docext": {
-    "stars": 2090,
+    "stars": 2091,
     "license": "Apache-2.0",
     "pushed": "2026-12-09",
     "archived": false
@@ -26904,7 +26928,7 @@
     "archived": false
   },
   "night-chen/ToolQA": {
-    "stars": 289,
+    "stars": 290,
     "license": "Apache-2.0",
     "pushed": "2023-08-19",
     "archived": false
@@ -26928,7 +26952,7 @@
     "archived": false
   },
   "nightrome/cocostuff": {
-    "stars": 915,
+    "stars": 914,
     "license": null,
     "pushed": "2026-07-15",
     "archived": false
@@ -26994,7 +27018,7 @@
     "archived": false
   },
   "ninjahawk/livenerf": {
-    "stars": 2257,
+    "stars": 2259,
     "license": "MIT",
     "pushed": "2026-12-26",
     "archived": false
@@ -27624,7 +27648,7 @@
     "archived": false
   },
   "NVlabs/ENPIRE": {
-    "stars": 401,
+    "stars": 402,
     "license": "Apache-2.0",
     "pushed": "2026-09-09",
     "archived": false
@@ -27678,7 +27702,7 @@
     "archived": false
   },
   "nyu-mll/jiant": {
-    "stars": 1674,
+    "stars": 1675,
     "license": "MIT",
     "pushed": "2023-07-06",
     "archived": false
@@ -27696,7 +27720,7 @@
     "archived": false
   },
   "nyu-mll/GLUE-baselines": {
-    "stars": 832,
+    "stars": 833,
     "license": null,
     "pushed": "2021-08-03",
     "archived": false
@@ -28020,13 +28044,13 @@
     "archived": false
   },
   "ooochen-30/Emotion-LLaMA-v2": {
-    "stars": 36,
+    "stars": 37,
     "license": "BSD-3-Clause",
     "pushed": "2026-04-21",
     "archived": false
   },
   "onyx-dot-app/EnterpriseRAG-Bench": {
-    "stars": 673,
+    "stars": 672,
     "license": "MIT",
     "pushed": "2026-09-03",
     "archived": false
@@ -28218,7 +28242,7 @@
     "archived": false
   },
   "open-thought/reasoning-gym": {
-    "stars": 1583,
+    "stars": 1584,
     "license": "Apache-2.0",
     "pushed": "2026-12-18",
     "archived": false
@@ -28260,7 +28284,7 @@
     "archived": false
   },
   "openai/evals": {
-    "stars": 20009,
+    "stars": 20010,
     "license": "NOASSERTION",
     "pushed": "2026-12-22",
     "archived": false
@@ -28290,7 +28314,7 @@
     "archived": true
   },
   "openai/gym": {
-    "stars": 37230,
+    "stars": 37231,
     "license": "NOASSERTION",
     "pushed": "2026-03-26",
     "archived": true
@@ -28458,7 +28482,7 @@
     "archived": false
   },
   "opendatalab/OmniDocBench": {
-    "stars": 2234,
+    "stars": 2233,
     "license": "Apache-2.0",
     "pushed": "2026-12-17",
     "archived": false
@@ -28560,7 +28584,7 @@
     "archived": false
   },
   "opendilab/LightZero": {
-    "stars": 1670,
+    "stars": 1671,
     "license": "Apache-2.0",
     "pushed": "2026-12-14",
     "archived": false
@@ -28998,7 +29022,7 @@
     "archived": false
   },
   "OS-Copilot/OS-Omni": {
-    "stars": 135,
+    "stars": 136,
     "license": "Apache-2.0",
     "pushed": "2026-11-28",
     "archived": false
